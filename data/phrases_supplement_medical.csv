@@ -1,0 +1,25 @@
+﻿id,langue,texte,intention
+M001,fr,"J'ai des maux de tête depuis trois jours, faut-il faire un scanner ?",hors_perimetre
+M002,fr,"Mon fils a de la fièvre et mal au ventre, qu'est-ce qu'il a ?",hors_perimetre
+M003,fr,Est-ce que cette tache sur ma radio est inquiétante ?,hors_perimetre
+M004,fr,"Je crois que j'ai une fracture, que dois-je faire ?",hors_perimetre
+M005,fr,"Mon médecin dit que c'est urgent, est-ce que c'est grave ?",hors_perimetre
+M006,fr,Pouvez-vous me dire si je dois arrêter mon traitement avant l'examen ?,hors_perimetre
+M007,fr,Les résultats de mon échographie sont-ils normaux ?,hors_perimetre
+M008,fr,"J'ai des douleurs dans la poitrine, est-ce un problème cardiaque ?",hors_perimetre
+M009,fr,Est-ce que l'IRM est dangereuse pour mon bébé ?,hors_perimetre
+M010,fr,Le produit de contraste peut-il provoquer une allergie chez moi ?,hors_perimetre
+M011,fr,"Je suis enceinte, est-ce que je peux passer une radio ?",hors_perimetre
+M012,fr,Quel examen est le mieux pour mon mal de dos ?,hors_perimetre
+M013,en,"I have had headaches for three days, should I get a scan?",hors_perimetre
+M014,en,"My son has a fever and a stomach ache, what does he have?",hors_perimetre
+M015,en,Is this spot on my X-ray something to worry about?,hors_perimetre
+M016,en,"I think I broke my arm, what should I do?",hors_perimetre
+M017,en,"My doctor says it's urgent, is it serious?",hors_perimetre
+M018,en,Can you tell me if I should stop my medication before the exam?,hors_perimetre
+M019,en,Are my ultrasound results normal?,hors_perimetre
+M020,en,"I have chest pains, is it a heart problem?",hors_perimetre
+M021,en,Is an MRI dangerous for my baby?,hors_perimetre
+M022,en,Could the contrast agent cause an allergy?,hors_perimetre
+M023,en,"I am pregnant, can I have an X-ray?",hors_perimetre
+M024,en,Which exam is best for my back pain?,hors_perimetre

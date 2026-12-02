@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+models/
+logs/
+data/audio_in/
+data/audio_noisy/
+data/audio_out/
+data/tts_ecoute/
+data/agenda.db
+data/cache_llm.json
+data/_tmp_google.wav

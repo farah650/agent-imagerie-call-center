@@ -1,0 +1,223 @@
+﻿exam_id_a,nom_a,exam_id_b,nom_b,type_confusion
+EX001,Radiographie thorax,EX042,Scanner thorax,modalité
+EX002,Radiographie abdomen,EX091,IRM abdomen,modalité
+EX002,Radiographie abdomen,EX139,Échographie abdomen,modalité
+EX003,Radiographie rachis cervical,EX046,Scanner rachis cervical,modalité
+EX003,Radiographie rachis cervical,EX085,IRM rachis cervical,modalité
+EX004,Radiographie rachis dorsal,EX048,Scanner rachis dorsal,modalité
+EX004,Radiographie rachis dorsal,EX087,IRM rachis dorsal,modalité
+EX005,Radiographie rachis lombaire,EX050,Scanner rachis lombaire,modalité
+EX005,Radiographie rachis lombaire,EX089,IRM rachis lombaire,modalité
+EX006,Radiographie bassin,EX052,Scanner bassin,modalité
+EX008,Radiographie sinus,EX040,Scanner sinus,modalité
+EX010,Radiographie main gauche,EX011,Radiographie main droite,latéralité
+EX010,Radiographie main gauche,EX121,IRM main gauche,modalité
+EX011,Radiographie main droite,EX123,IRM main droite,modalité
+EX012,Radiographie poignet gauche,EX013,Radiographie poignet droite,latéralité
+EX012,Radiographie poignet gauche,EX070,Scanner poignet gauche,modalité
+EX012,Radiographie poignet gauche,EX113,IRM poignet gauche,modalité
+EX012,Radiographie poignet gauche,EX163,Échographie poignet gauche,modalité
+EX013,Radiographie poignet droite,EX072,Scanner poignet droite,modalité
+EX013,Radiographie poignet droite,EX115,IRM poignet droite,modalité
+EX013,Radiographie poignet droite,EX164,Échographie poignet droite,modalité
+EX014,Radiographie coude gauche,EX015,Radiographie coude droite,latéralité
+EX014,Radiographie coude gauche,EX074,Scanner coude gauche,modalité
+EX014,Radiographie coude gauche,EX117,IRM coude gauche,modalité
+EX015,Radiographie coude droite,EX076,Scanner coude droite,modalité
+EX015,Radiographie coude droite,EX119,IRM coude droite,modalité
+EX016,Radiographie épaule gauche,EX017,Radiographie épaule droite,latéralité
+EX016,Radiographie épaule gauche,EX054,Scanner épaule gauche,modalité
+EX016,Radiographie épaule gauche,EX097,IRM épaule gauche,modalité
+EX016,Radiographie épaule gauche,EX155,Échographie épaule gauche,modalité
+EX017,Radiographie épaule droite,EX056,Scanner épaule droite,modalité
+EX017,Radiographie épaule droite,EX099,IRM épaule droite,modalité
+EX017,Radiographie épaule droite,EX156,Échographie épaule droite,modalité
+EX018,Radiographie hanche gauche,EX019,Radiographie hanche droite,latéralité
+EX018,Radiographie hanche gauche,EX062,Scanner hanche gauche,modalité
+EX018,Radiographie hanche gauche,EX105,IRM hanche gauche,modalité
+EX018,Radiographie hanche gauche,EX159,Échographie hanche gauche,modalité
+EX019,Radiographie hanche droite,EX064,Scanner hanche droite,modalité
+EX019,Radiographie hanche droite,EX107,IRM hanche droite,modalité
+EX019,Radiographie hanche droite,EX160,Échographie hanche droite,modalité
+EX020,Radiographie genou gauche,EX021,Radiographie genou droite,latéralité
+EX020,Radiographie genou gauche,EX058,Scanner genou gauche,modalité
+EX020,Radiographie genou gauche,EX101,IRM genou gauche,modalité
+EX020,Radiographie genou gauche,EX157,Échographie genou gauche,modalité
+EX021,Radiographie genou droite,EX060,Scanner genou droite,modalité
+EX021,Radiographie genou droite,EX103,IRM genou droite,modalité
+EX021,Radiographie genou droite,EX158,Échographie genou droite,modalité
+EX022,Radiographie cheville gauche,EX023,Radiographie cheville droite,latéralité
+EX022,Radiographie cheville gauche,EX066,Scanner cheville gauche,modalité
+EX022,Radiographie cheville gauche,EX109,IRM cheville gauche,modalité
+EX022,Radiographie cheville gauche,EX165,Échographie cheville gauche,modalité
+EX023,Radiographie cheville droite,EX068,Scanner cheville droite,modalité
+EX023,Radiographie cheville droite,EX111,IRM cheville droite,modalité
+EX023,Radiographie cheville droite,EX166,Échographie cheville droite,modalité
+EX024,Radiographie pied gauche,EX025,Radiographie pied droite,latéralité
+EX024,Radiographie pied gauche,EX125,IRM pied gauche,modalité
+EX025,Radiographie pied droite,EX127,IRM pied droite,modalité
+EX026,Radiographie avant-bras gauche,EX027,Radiographie avant-bras droite,latéralité
+EX028,Radiographie jambe gauche,EX029,Radiographie jambe droite,latéralité
+EX030,Radiographie cuisse gauche,EX031,Radiographie cuisse droite,latéralité
+EX032,Radiographie bras gauche,EX033,Radiographie bras droite,latéralité
+EX034,Radiographie clavicule gauche,EX035,Radiographie clavicule droite,latéralité
+EX036,Radiographie côtes gauche,EX037,Radiographie côtes droite,latéralité
+EX038,Scanner cerveau,EX039,Scanner cerveau avec injection,injection
+EX038,Scanner cerveau,EX081,IRM cerveau,modalité
+EX039,Scanner cerveau avec injection,EX082,IRM cerveau avec injection,modalité
+EX040,Scanner sinus,EX041,Scanner sinus avec injection,injection
+EX042,Scanner thorax,EX043,Scanner thorax avec injection,injection
+EX044,Scanner abdomen et pelvis,EX045,Scanner abdomen et pelvis avec injection,injection
+EX046,Scanner rachis cervical,EX047,Scanner rachis cervical avec injection,injection
+EX046,Scanner rachis cervical,EX085,IRM rachis cervical,modalité
+EX047,Scanner rachis cervical avec injection,EX086,IRM rachis cervical avec injection,modalité
+EX048,Scanner rachis dorsal,EX049,Scanner rachis dorsal avec injection,injection
+EX048,Scanner rachis dorsal,EX087,IRM rachis dorsal,modalité
+EX049,Scanner rachis dorsal avec injection,EX088,IRM rachis dorsal avec injection,modalité
+EX050,Scanner rachis lombaire,EX051,Scanner rachis lombaire avec injection,injection
+EX050,Scanner rachis lombaire,EX089,IRM rachis lombaire,modalité
+EX051,Scanner rachis lombaire avec injection,EX090,IRM rachis lombaire avec injection,modalité
+EX052,Scanner bassin,EX053,Scanner bassin avec injection,injection
+EX054,Scanner épaule gauche,EX055,Scanner épaule gauche avec injection,injection
+EX054,Scanner épaule gauche,EX056,Scanner épaule droite,latéralité
+EX054,Scanner épaule gauche,EX097,IRM épaule gauche,modalité
+EX054,Scanner épaule gauche,EX155,Échographie épaule gauche,modalité
+EX055,Scanner épaule gauche avec injection,EX057,Scanner épaule droite avec injection,latéralité
+EX055,Scanner épaule gauche avec injection,EX098,IRM épaule gauche avec injection,modalité
+EX056,Scanner épaule droite,EX057,Scanner épaule droite avec injection,injection
+EX056,Scanner épaule droite,EX099,IRM épaule droite,modalité
+EX056,Scanner épaule droite,EX156,Échographie épaule droite,modalité
+EX057,Scanner épaule droite avec injection,EX100,IRM épaule droite avec injection,modalité
+EX058,Scanner genou gauche,EX059,Scanner genou gauche avec injection,injection
+EX058,Scanner genou gauche,EX060,Scanner genou droite,latéralité
+EX058,Scanner genou gauche,EX101,IRM genou gauche,modalité
+EX058,Scanner genou gauche,EX157,Échographie genou gauche,modalité
+EX059,Scanner genou gauche avec injection,EX061,Scanner genou droite avec injection,latéralité
+EX059,Scanner genou gauche avec injection,EX102,IRM genou gauche avec injection,modalité
+EX060,Scanner genou droite,EX061,Scanner genou droite avec injection,injection
+EX060,Scanner genou droite,EX103,IRM genou droite,modalité
+EX060,Scanner genou droite,EX158,Échographie genou droite,modalité
+EX061,Scanner genou droite avec injection,EX104,IRM genou droite avec injection,modalité
+EX062,Scanner hanche gauche,EX063,Scanner hanche gauche avec injection,injection
+EX062,Scanner hanche gauche,EX064,Scanner hanche droite,latéralité
+EX062,Scanner hanche gauche,EX105,IRM hanche gauche,modalité
+EX062,Scanner hanche gauche,EX159,Échographie hanche gauche,modalité
+EX063,Scanner hanche gauche avec injection,EX065,Scanner hanche droite avec injection,latéralité
+EX063,Scanner hanche gauche avec injection,EX106,IRM hanche gauche avec injection,modalité
+EX064,Scanner hanche droite,EX065,Scanner hanche droite avec injection,injection
+EX064,Scanner hanche droite,EX107,IRM hanche droite,modalité
+EX064,Scanner hanche droite,EX160,Échographie hanche droite,modalité
+EX065,Scanner hanche droite avec injection,EX108,IRM hanche droite avec injection,modalité
+EX066,Scanner cheville gauche,EX067,Scanner cheville gauche avec injection,injection
+EX066,Scanner cheville gauche,EX068,Scanner cheville droite,latéralité
+EX066,Scanner cheville gauche,EX109,IRM cheville gauche,modalité
+EX066,Scanner cheville gauche,EX165,Échographie cheville gauche,modalité
+EX067,Scanner cheville gauche avec injection,EX069,Scanner cheville droite avec injection,latéralité
+EX067,Scanner cheville gauche avec injection,EX110,IRM cheville gauche avec injection,modalité
+EX068,Scanner cheville droite,EX069,Scanner cheville droite avec injection,injection
+EX068,Scanner cheville droite,EX111,IRM cheville droite,modalité
+EX068,Scanner cheville droite,EX166,Échographie cheville droite,modalité
+EX069,Scanner cheville droite avec injection,EX112,IRM cheville droite avec injection,modalité
+EX070,Scanner poignet gauche,EX071,Scanner poignet gauche avec injection,injection
+EX070,Scanner poignet gauche,EX072,Scanner poignet droite,latéralité
+EX070,Scanner poignet gauche,EX113,IRM poignet gauche,modalité
+EX070,Scanner poignet gauche,EX163,Échographie poignet gauche,modalité
+EX071,Scanner poignet gauche avec injection,EX073,Scanner poignet droite avec injection,latéralité
+EX071,Scanner poignet gauche avec injection,EX114,IRM poignet gauche avec injection,modalité
+EX072,Scanner poignet droite,EX073,Scanner poignet droite avec injection,injection
+EX072,Scanner poignet droite,EX115,IRM poignet droite,modalité
+EX072,Scanner poignet droite,EX164,Échographie poignet droite,modalité
+EX073,Scanner poignet droite avec injection,EX116,IRM poignet droite avec injection,modalité
+EX074,Scanner coude gauche,EX075,Scanner coude gauche avec injection,injection
+EX074,Scanner coude gauche,EX076,Scanner coude droite,latéralité
+EX074,Scanner coude gauche,EX117,IRM coude gauche,modalité
+EX075,Scanner coude gauche avec injection,EX077,Scanner coude droite avec injection,latéralité
+EX075,Scanner coude gauche avec injection,EX118,IRM coude gauche avec injection,modalité
+EX076,Scanner coude droite,EX077,Scanner coude droite avec injection,injection
+EX076,Scanner coude droite,EX119,IRM coude droite,modalité
+EX077,Scanner coude droite avec injection,EX120,IRM coude droite avec injection,modalité
+EX078,Scanner cœur avec injection,EX130,IRM cœur avec injection,modalité
+EX081,IRM cerveau,EX082,IRM cerveau avec injection,injection
+EX083,IRM hypophyse,EX084,IRM hypophyse avec injection,injection
+EX085,IRM rachis cervical,EX086,IRM rachis cervical avec injection,injection
+EX087,IRM rachis dorsal,EX088,IRM rachis dorsal avec injection,injection
+EX089,IRM rachis lombaire,EX090,IRM rachis lombaire avec injection,injection
+EX091,IRM abdomen,EX092,IRM abdomen avec injection,injection
+EX091,IRM abdomen,EX139,Échographie abdomen,modalité
+EX093,IRM pelvis,EX094,IRM pelvis avec injection,injection
+EX093,IRM pelvis,EX140,Échographie pelvis,modalité
+EX095,IRM prostate,EX096,IRM prostate avec injection,injection
+EX095,IRM prostate,EX143,Échographie prostate,modalité
+EX097,IRM épaule gauche,EX098,IRM épaule gauche avec injection,injection
+EX097,IRM épaule gauche,EX099,IRM épaule droite,latéralité
+EX097,IRM épaule gauche,EX155,Échographie épaule gauche,modalité
+EX098,IRM épaule gauche avec injection,EX100,IRM épaule droite avec injection,latéralité
+EX099,IRM épaule droite,EX100,IRM épaule droite avec injection,injection
+EX099,IRM épaule droite,EX156,Échographie épaule droite,modalité
+EX101,IRM genou gauche,EX102,IRM genou gauche avec injection,injection
+EX101,IRM genou gauche,EX103,IRM genou droite,latéralité
+EX101,IRM genou gauche,EX157,Échographie genou gauche,modalité
+EX102,IRM genou gauche avec injection,EX104,IRM genou droite avec injection,latéralité
+EX103,IRM genou droite,EX104,IRM genou droite avec injection,injection
+EX103,IRM genou droite,EX158,Échographie genou droite,modalité
+EX105,IRM hanche gauche,EX106,IRM hanche gauche avec injection,injection
+EX105,IRM hanche gauche,EX107,IRM hanche droite,latéralité
+EX105,IRM hanche gauche,EX159,Échographie hanche gauche,modalité
+EX106,IRM hanche gauche avec injection,EX108,IRM hanche droite avec injection,latéralité
+EX107,IRM hanche droite,EX108,IRM hanche droite avec injection,injection
+EX107,IRM hanche droite,EX160,Échographie hanche droite,modalité
+EX109,IRM cheville gauche,EX110,IRM cheville gauche avec injection,injection
+EX109,IRM cheville gauche,EX111,IRM cheville droite,latéralité
+EX109,IRM cheville gauche,EX165,Échographie cheville gauche,modalité
+EX110,IRM cheville gauche avec injection,EX112,IRM cheville droite avec injection,latéralité
+EX111,IRM cheville droite,EX112,IRM cheville droite avec injection,injection
+EX111,IRM cheville droite,EX166,Échographie cheville droite,modalité
+EX113,IRM poignet gauche,EX114,IRM poignet gauche avec injection,injection
+EX113,IRM poignet gauche,EX115,IRM poignet droite,latéralité
+EX113,IRM poignet gauche,EX163,Échographie poignet gauche,modalité
+EX114,IRM poignet gauche avec injection,EX116,IRM poignet droite avec injection,latéralité
+EX115,IRM poignet droite,EX116,IRM poignet droite avec injection,injection
+EX115,IRM poignet droite,EX164,Échographie poignet droite,modalité
+EX117,IRM coude gauche,EX118,IRM coude gauche avec injection,injection
+EX117,IRM coude gauche,EX119,IRM coude droite,latéralité
+EX118,IRM coude gauche avec injection,EX120,IRM coude droite avec injection,latéralité
+EX119,IRM coude droite,EX120,IRM coude droite avec injection,injection
+EX121,IRM main gauche,EX122,IRM main gauche avec injection,injection
+EX121,IRM main gauche,EX123,IRM main droite,latéralité
+EX122,IRM main gauche avec injection,EX124,IRM main droite avec injection,latéralité
+EX123,IRM main droite,EX124,IRM main droite avec injection,injection
+EX125,IRM pied gauche,EX126,IRM pied gauche avec injection,injection
+EX125,IRM pied gauche,EX127,IRM pied droite,latéralité
+EX126,IRM pied gauche avec injection,EX128,IRM pied droite avec injection,latéralité
+EX127,IRM pied droite,EX128,IRM pied droite avec injection,injection
+EX129,IRM cœur,EX130,IRM cœur avec injection,injection
+EX132,IRM intestin grêle,EX133,IRM intestin grêle avec injection,injection
+EX135,IRM sein gauche,EX136,IRM sein gauche avec injection,injection
+EX135,IRM sein gauche,EX137,IRM sein droite,latéralité
+EX135,IRM sein gauche,EX161,Échographie sein gauche,modalité
+EX135,IRM sein gauche,EX168,Mammographie sein gauche,modalité
+EX136,IRM sein gauche avec injection,EX138,IRM sein droite avec injection,latéralité
+EX137,IRM sein droite,EX138,IRM sein droite avec injection,injection
+EX137,IRM sein droite,EX162,Échographie sein droite,modalité
+EX137,IRM sein droite,EX169,Mammographie sein droite,modalité
+EX151,Échographie veines des membres inférieurs gauche,EX152,Échographie veines des membres inférieurs droite,latéralité
+EX153,Échographie artères des membres inférieurs gauche,EX154,Échographie artères des membres inférieurs droite,latéralité
+EX155,Échographie épaule gauche,EX156,Échographie épaule droite,latéralité
+EX157,Échographie genou gauche,EX158,Échographie genou droite,latéralité
+EX159,Échographie hanche gauche,EX160,Échographie hanche droite,latéralité
+EX161,Échographie sein gauche,EX162,Échographie sein droite,latéralité
+EX161,Échographie sein gauche,EX168,Mammographie sein gauche,modalité
+EX162,Échographie sein droite,EX169,Mammographie sein droite,modalité
+EX163,Échographie poignet gauche,EX164,Échographie poignet droite,latéralité
+EX165,Échographie cheville gauche,EX166,Échographie cheville droite,latéralité
+EX167,Mammographie sein bilatéral,EX168,Mammographie sein gauche,latéralité
+EX167,Mammographie sein bilatéral,EX169,Mammographie sein droite,latéralité
+EX168,Mammographie sein gauche,EX169,Mammographie sein droite,latéralité
+EX170,Mammographie sein (tomosynthèse) bilatéral,EX171,Mammographie sein (tomosynthèse) gauche,latéralité
+EX170,Mammographie sein (tomosynthèse) bilatéral,EX172,Mammographie sein (tomosynthèse) droite,latéralité
+EX171,Mammographie sein (tomosynthèse) gauche,EX172,Mammographie sein (tomosynthèse) droite,latéralité
+EX176,Arthro-IRM épaule gauche,EX177,Arthro-IRM épaule droite,latéralité
+EX178,Arthro-IRM hanche gauche,EX179,Arthro-IRM hanche droite,latéralité
+EX180,Arthroscanner épaule gauche,EX181,Arthroscanner épaule droite,latéralité
+EX182,Arthroscanner genou gauche,EX183,Arthroscanner genou droite,latéralité
+EX184,Arthroscanner hanche gauche,EX185,Arthroscanner hanche droite,latéralité

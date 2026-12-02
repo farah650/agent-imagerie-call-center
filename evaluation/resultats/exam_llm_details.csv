@@ -1,0 +1,357 @@
+﻿backend,jeu,langue,texte,exam_attendu,exam_pipeline,exam_final,source,statut_llm,raison,gazetteer_seul_ok,devinette_pipeline_ok,final_ok
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",EX164,EX164,EX164,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",EX029,EX029,EX029,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une radio du crâne.",EX007,EX007,EX007,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",EX071,EX071,EX071,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",EX063,EX063,EX063,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",EX058,EX058,EX058,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",EX036,EX036,EX036,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",EX027,EX027,EX027,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",EX174,EX174,EX174,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",EX140,EX140,EX140,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",EX023,EX023,EX023,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",EX152,EX152,EX152,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",EX009,EX009,EX009,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",EX008,EX008,EX008,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",EX024,EX024,EX024,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",EX056,EX056,EX056,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",EX060,EX060,EX060,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",EX130,EX130,EX130,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",EX155,EX155,EX155,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",EX183,EX183,EX183,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",EX144,EX144,EX144,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",EX051,EX051,EX051,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",EX108,EX108,EX108,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",EX057,EX057,EX057,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",EX115,EX115,EX115,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",EX151,EX151,EX151,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",EX072,EX072,EX072,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",EX002,EX002,EX002,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",EX041,EX041,EX041,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",EX088,EX088,EX088,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",EX157,EX157,EX157,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",EX169,EX169,EX169,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,EX087,EX087,EX087,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",EX178,EX178,EX178,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",EX170,EX170,EX170,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",EX025,EX025,EX025,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",EX092,EX092,EX092,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",EX089,EX089,EX089,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",EX068,EX068,EX068,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",EX012,EX012,EX012,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",EX118,EX118,EX118,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",EX138,EX138,EX138,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",EX032,EX032,EX032,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",EX097,EX097,EX097,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",EX021,EX021,EX021,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",EX076,EX076,EX076,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",EX093,EX093,EX093,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",EX050,EX050,EX050,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",EX018,EX018,EX018,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",EX141,EX141,EX141,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",EX059,EX059,EX059,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",EX075,EX075,EX075,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",EX136,EX136,EX136,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",EX110,EX110,EX110,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",EX030,EX030,EX030,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule an ultrasound of the carotid arteries for next week?,EX150,EX150,EX150,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an MRI of the right knee.",EX103,EX103,EX103,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an MRI of the pelvis, I need an appointment.",EX093,EX093,EX093,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for a CT scan of the right shoulder with contrast, please.",EX057,EX057,EX057,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an X-ray of the left ribs, please.",EX036,EX036,EX036,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",EX131,EX131,EX131,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule an MRI of the right foot for next week?,EX127,EX127,EX127,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an X-ray of the left foot, I need an appointment.",EX024,EX024,EX024,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an X-ray of the right wrist, please.",EX013,EX013,EX013,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get an X-ray of the right lower leg.",EX029,EX029,EX029,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed a CT scan of the sinuses, I need an appointment.",EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",EX161,EX161,EX161,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule a CT scan of the sinuses with contrast for next week?,EX041,EX041,EX041,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the left ankle, please.",EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an ultrasound of the left lower limb arteries, I need an appointment.",EX153,EX153,EX153,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an X-ray of the right shoulder as soon as possible.",EX017,EX017,EX017,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",EX099,EX099,EX099,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",EX171,EX171,EX171,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get an MRI of the right elbow with contrast.",EX120,EX120,EX120,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule an MRI of the left breast with contrast for next week?,EX136,EX136,EX136,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for a CT scan of the right hip with contrast as soon as possible.",EX065,EX065,EX065,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an ultrasound of the neck as soon as possible.",EX142,EX142,EX142,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get an X-ray of the cervical spine.",EX003,EX003,EX003,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule an X-ray of the left thigh for next week?,EX030,EX030,EX030,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",EX138,EX138,EX138,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule a CT scan of the right ankle with contrast for next week?,EX069,EX069,EX069,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",EX088,EX088,EX088,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MR arthrogram of the left shoulder, please.",EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for a CT scan of the right elbow, please.",EX076,EX076,EX076,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",EX112,EX112,EX112,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get a bone density scan of the lumbar spine.",EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an MRI of the left elbow.",EX117,EX117,EX117,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an X-ray of the chest, I need an appointment.",EX001,EX001,EX001,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed a CT scan of the right ankle, I need an appointment.",EX068,EX068,EX068,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the heart, please.",EX129,EX129,EX129,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",EX046,EX046,EX046,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the heart with contrast, please.",EX130,EX130,EX130,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",EX028,EX028,EX028,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for a CT scan of the right elbow with contrast.",EX077,EX077,EX077,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an ultrasound of the pregnancy (2nd trimester) as soon as possible.",EX148,EX148,EX148,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for a CT scan of the lumbar spine with contrast as soon as possible.",EX051,EX051,EX051,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for a bone density scan of the whole body.",EX175,EX175,EX175,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the prostate with contrast, please.",EX096,EX096,EX096,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for a CT scan of the chest.",EX042,EX042,EX042,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",EX139,EX139,EX139,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get an ultrasound of the left ankle.",EX165,EX165,EX165,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I would like to book an appointment for an ultrasound of the right lower limb veins.",EX152,EX152,EX152,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an MRI of the pituitary gland, I need an appointment.",EX083,EX083,EX083,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an MRI of the left foot with contrast, please.",EX126,EX126,EX126,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hi, I need to get an X-ray of the lumbar spine.",EX005,EX005,EX005,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for an ultrasound of the left knee as soon as possible.",EX157,EX157,EX157,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule a CT arthrogram of the right knee for next week?,EX183,EX183,EX183,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for a CT scan of the kidneys and urinary tract with contrast, please.",EX079,EX079,EX079,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",EX062,EX062,EX062,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,"I'm looking for an appointment for an X-ray of the right elbow, please.",EX015,EX015,EX015,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"Hello, I'd like an appointment for a CT arthrogram of the left shoulder as soon as possible.",EX180,EX180,EX180,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an X-ray of the right knee, I need an appointment.",EX021,EX021,EX021,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,"My doctor prescribed an X-ray of the right hand, I need an appointment.",EX011,EX011,EX011,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Can I schedule an MRI of the pelvis with contrast for next week?,EX094,EX094,EX094,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",EX063,EX063,EX063,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",EX122,EX122,EX122,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",EX105,EX105,EX105,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,EX049,EX049,EX049,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",EX025,EX025,EX025,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que une mammographie du sein, côté droite est possible demain ?",EX169,EX169,EX169,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",EX111,EX111,EX111,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,EX091,EX091,EX091,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",EX106,EX106,EX106,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",EX120,EX120,EX120,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que une radio du coude, côté gauche est possible demain ?",EX014,EX014,EX014,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",EX168,EX168,EX168,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",EX166,EX166,EX166,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",EX026,EX026,EX026,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",EX016,EX016,EX016,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",EX104,EX104,EX104,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,fr,Est-ce que une IRM du rachis dorsal est possible demain ?,EX087,EX087,EX087,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,fr,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",EX028,EX028,EX028,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you have availability for an MRI of the right hand with contrast this week?,EX124,EX124,EX124,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT scan of the left shoulder with contrast at your center?,EX055,EX055,EX055,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform an MRI of the right knee at your center?,EX103,EX103,EX103,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,When is the next available slot for an X-ray of the left shoulder?,EX016,EX016,EX016,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT scan of the chest with contrast at your center?,EX043,EX043,EX043,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform an MRI of the left shoulder with contrast at your center?,EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Is an X-ray of the chest possible tomorrow?,EX001,EX001,EX001,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you have availability for an MRI of the right shoulder with contrast this week?,EX100,EX100,EX100,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT scan of the right ankle at your center?,EX068,EX068,EX068,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform an MRI of the left elbow at your center?,EX117,EX117,EX117,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you have availability for a CT scan of the left elbow this week?,EX074,EX074,EX074,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform an MRI of the left ankle at your center?,EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform an MR arthrogram of the right hip at your center?,EX179,EX179,EX179,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you have availability for an ultrasound of the prostate this week?,EX143,EX143,EX143,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Is a mammogram of the bilateral breast (tomosynthesis) possible tomorrow?,EX170,EX170,EX170,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT arthrogram of the left hip at your center?,EX184,EX184,EX184,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you have availability for an MRI of the left foot this week?,EX125,EX125,EX125,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT scan of the sinuses at your center?,EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,propre,en,Do you perform a CT scan of the thoracic spine with contrast at your center?,EX049,EX049,EX049,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,propre,en,Is a CT scan of the right elbow possible tomorrow?,EX076,EX076,EX076,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonour, je voudrais prendre rendez-vous pour une échographie du pooignet, côté droite.",EX164,EX164,EX164,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux réservr une radio de la jambe, côté droite la semaine prochaiine ?",EX029,EX029,EX029,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Slut, j'ai besoin de passer une radio du crân.",EX007,EX007,EX007,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux rééserver un scanner du poigneet, côté gauche avec injection la semaine prochaine ?",EX071,EX071,EX071,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendez-vous pour un scannre de la hanche, côté gacuhe avec injection le plus tôt possible.",EX063,EX063,EX063,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passre un scanner du gnou, côté gauche.",EX058,EX058,,llm,demande_precision,injection_non_precisee,0,1,0
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un redez-vous pour une rdaio des côtes, côté gauche, s'il vous plaît.",EX036,EX036,EX036,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salt, j'ai besoin de passer une raido de l'avant-bras, côté droite.",EX027,EX027,EX027,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passer une densitoétrie osseuse des hanchs.",EX174,EX174,EX174,llm,ok,modalite_floue,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rendez-vous pour une échoggraphie du pelvis, s'il vous plaîît.",EX140,EX140,EX140,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjou, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possibl.e",EX023,EX023,EX023,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai beoin de passer une échographie des veines des membres inférierus, côté droite.",EX152,EX152,EX152,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendezvous pour une IRM de la chveille, côté gauche le plus tôt possible.",EX109,EX109,EX109,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un renddez-vous pour une radio de l'utérus et des trrompes le plus tôt possible.",EX009,EX009,EX009,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhiate un rendez-vous pour une radio des sinus le plus tôt possible.",EX008,EX008,EX008,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je voudrais prendre rendez-vous pour une raio du pied, côté gauuche.",EX024,EX024,EX024,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médcin m'a precsrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",EX056,EX056,EX056,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaiet un rendez-vous pour un scanner du gennou, côté droite le plus tôt possible.",EX060,EX060,EX060,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rende-vous pour une IRM du cœur avec injection, s'il vous plaî.",EX130,EX130,EX130,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médecin m'a prescirt une échographie de l'épaule, côté gauch,e je veux un rendez-vous.",EX155,EX155,EX155,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendez-vous pour un arthhroscanner du genu, côté droite le plus tôt possible.",EX183,EX183,EX183,llm,ok,modalite_floue,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cheerche un rendez-vous pour une échographie des rins, s'il vous plaît.",EX144,EX144,EX144,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rendez-vvous pour un scanner du rachis lombaire avec inejction, s'il vous plaît.",EX051,EX051,EX051,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux réserver une arthro-IRM de l'épaaule, côté gaucche la semaine prochaine ?",EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Esst-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaiine ?",EX108,EX108,EX108,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de paser un scanner de l'épaulee, côté droite avec injection.",EX057,EX057,EX057,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un renedz-vous pour une IRM du pooignet, côté droite le plus tôt possible.",EX115,EX115,EX115,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendezz-vous pour une échographie des veeines des membres inférieurs, côté gauche le plus tôt possible.",EX151,EX151,EX151,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médecin m'a prescrit un scanner du poignet, côté drite, je veux un rendezvous.",EX072,EX072,EX072,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cerche un rendez-vous pour une radio de l'abdomen, s'il vous platî.",EX002,EX002,EX002,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendz-vous pour un scanner des sinus avec injection le plus tôt posssible.",EX041,EX041,EX041,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salu, j'ai besoin de passer une densitométrie osseuse de la colonne lombairee.",EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je voudrrais prendre rendez-vous pour une IRM du rachis dorsal avec injeection.",EX088,EX088,EX088,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rendez-vouus pour une échograhie du genou, côté gauche, s'il vous plaît.",EX157,EX157,EX157,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je voudraiis prendre rendez-vous pour un scanner des sinus.",EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passr une mammgraphie du sein, côté droite.",EX169,EX169,EX169,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,Esst-ce que je peux réserver une IRM du racchis dorsal la semaine prochaine ?,EX087,EX087,EX087,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Slut, j'ai beesoin de passer une arthro-IRM de la hanche, côté gauche.",EX178,EX178,EX178,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côéts.",EX170,EX170,EX170,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauuche avec injection, s'il vous plaaît.",EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médecin m'a prescrit une radio du pied, côté droie, je veux un rendze-vous.",EX025,EX025,EX025,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjou,r je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt posisble.",EX092,EX092,EX092,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passer une IRM du raachis lombairre.",EX089,EX089,EX089,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je chercche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plat.",EX068,EX068,EX068,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souuhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possble.",EX012,EX012,EX012,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux réerver une IRM du coude, côté gauhce avec injection la semaine prochaine ?",EX118,EX118,EX118,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec ijection la semaie prochaine ?",EX138,EX138,EX138,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bojnour, je souhiate un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",EX032,EX032,EX032,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que je peux rserver une IRM de l'épaule, côté gauce la semaine prochaine ?",EX097,EX097,EX097,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je cherche un rendez-vous pour une raddio du geno,u côté droite, s'il vous plaît.",EX021,EX021,EX021,llm,ok,modalite_floue,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passer un scanner du codue, côté droie.",EX076,EX076,EX075,llm,ok,injection_non_precisee,0,1,0
+ollama:qwen2.5:3b,bruite,fr,"Je cheche un rendez-vos pour une IRM du pelvis, s'il vous plaît.",EX093,EX093,EX093,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Je chercche un rendez-vous pour un scanner du rachis lombairee, s'il vous plaît.",EX050,EX050,EX050,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bojour, je souhate un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",EX018,EX018,EX018,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon méédecin m'a prescrit une échographie de la thyroïde, je veux un rendze-vous.",EX141,EX141,EX141,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médecin m'a prescit un scanner du genou, côté guache avec injection, je veux un rendez-vous.",EX059,EX059,EX059,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Salut, j'ai besoin de passer un scanner du couude, côté gauhce avec injection.",EX075,EX075,EX075,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Bonjour, je souhaite un rendez-ous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",EX136,EX136,EX136,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Mon médecin m'a prescrit une IRM de la chevill, côté gauche avec injection, je veux un rendez-vuos.",EX110,EX110,EX110,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Et-ce que je peux réserver une radio de la cuiss, côté gauche la semaine prochaine ?",EX030,EX030,EX030,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I scehdule an ultrasound of the cartid arteries for next week?,EX150,EX150,EX150,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Helllo, I would like to book an appointmeent for an MRI of the right knee.",EX103,EX103,EX103,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My docttor prescribed an MRI of the plvis, I need an appointment.",EX093,EX093,EX093,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm lookig for an appointment for a CT scan of the riight shoulder with contrast, please.",EX057,EX057,EX057,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looking for an appoiintment for an X-ray of the left ribs, plese.",EX036,EX036,EX036,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointment for an MRI of the bile dutcs as soon as possibl.",EX131,EX131,EX131,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I schdule an MRI of the rgiht foot for next week?,EX127,EX127,EX127,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My docctor prescribeed an X-ray of the left foot, I need an appointment.",EX024,EX024,EX024,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm loooking for an appointment for an X-ray of the right wist, please.",EX013,EX013,EX013,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get an X-ray of the righht lwoer leg.",EX029,EX029,EX029,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My dcotor prescirbed a CT scan of the sinuses, I need an appointment.",EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctor prsecribed an ultrasound of the left breast, I need an appointmetn.",EX161,EX161,EX161,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I scehdule a CT scan of the sinuses with cotrast for next week?,EX041,EX041,EX041,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looikng for an appointment for an MRI of the left ankle, plaese.",EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctr prescried an ultrasound of the left lower limb arteries, I need an appointment.",EX153,EX153,EX153,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appoinmtent for an X-ray of the right shulder as soon as possible.",EX017,EX017,EX017,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hell,o I'd like an appoitment for an MRI of the right shoulder as soon as possible.",EX099,EX099,EX099,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looking for an appointment for an MRI of the left shouldeer with contrast, pleasse.",EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointment for a mamogram of the left breast (omosynthesis) as soon as possible.",EX171,EX171,EX171,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get an MRI of the right elbwo with cntrast.",EX120,EX120,EX120,llm,ok,region_incertaine,0,1,1
+ollama:qwen2.5:3b,bruite,en,Can I schedule an MRI of the left breasst with contrst for next week?,EX136,EX136,EX136,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointent for a CT scan of the right hip with conrast as soon as possible.",EX065,EX065,EX065,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointent for an ultrasound of the neck as soon as possibel.",EX142,EX142,EX142,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get an X-ray of the cervvical spinne.",EX003,EX003,EX003,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I scheedule an X-ray of the left thiigh for next week?,EX030,EX030,EX030,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctor prescribbed an MRI of the right breast with contrast, I need an appointmment.",EX138,EX138,EX138,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I schedule a CT scan of the rigth ankkle with contrast for next week?,EX069,EX069,EX069,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Helo, I would like to book an appointmment for an MRI of the thoracic spine with contrast.",EX088,EX088,EX088,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looking for an appointment for an MR arthrograam of the left shoulder, pleaes.",EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looking for an appoointment for a CT scan of the right eblow, please.",EX076,EX076,EX072,llm,ok,injection_non_precisee,0,1,0
+ollama:qwen2.5:3b,bruite,en,"Hello, I would like to book an appointment for an MRI of the right anle with contras.",EX112,EX112,EX112,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get a bone density scan of the lubar spne.",EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Helloo, I would like to book an appointment for an MRI of the left eblow.",EX117,EX117,EX113,llm,ok,injection_non_precisee,0,1,0
+ollama:qwen2.5:3b,bruite,en,"My doctor prescribed an X-ray of the ches,t I need an appointmen.",EX001,EX001,EX001,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctor pescribed a CT scan of the right ankkle, I need an appointment.",EX068,EX068,EX068,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm lookign for an appointment for an MRI of the heart, pleease.",EX129,EX129,EX129,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My dcotor precsribed a CT scan of the cervical spine, I need an appointment.",EX046,EX046,EX046,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm looking for an appointment for an MRI of the hearrt with contrast, pleasse.",EX130,EX130,EX130,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I would like to book an appointmnet for an X-ray of the left loer leg.",EX028,EX028,EX028,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I wouuld like to book an appoinntment for a CT scan of the right elbow with contrast.",EX077,EX077,EX077,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointmnt for an ultraound of the pregnancy (2nd trimester) as soon as possible.",EX148,EX148,EX148,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appointment for a CT scan of the lumbbar spine with contrast as soon as pssible.",EX051,EX051,EX051,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I wouuld like to book an appointment for a bone density scan of the whhole body.",EX175,EX175,EX175,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm lookking for an appointemnt for an MRI of the prostate with contrast, please.",EX096,EX096,EX096,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I wolud like to book an appointment for a CT scan of the cest.",EX042,EX042,EX042,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,en,"Hell, I would like to book an appointment for an ultrasound of the abdomne.",EX139,EX139,EX139,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get an ultrsaound of the left ankl.e",EX165,EX165,EX165,llm,ok,modalite_floue,0,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I wolud like to book an appointment for an ultrasound of the right lower limb veins.",EX152,EX152,EX152,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctor prescribed an MRI of the pituitry glan, I need an appointment.",EX083,EX083,EX083,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm lookinng for an apointment for an MRI of the left foot with contrast, please.",EX126,EX126,EX126,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hi, I need to get an X-ray of the lmubar spin.",EX005,EX005,EX005,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Hello, I'd like an appoinmtent for an ultrasound of the left knee as soon as possible.",EX157,EX157,EX157,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I schedule a CT arthrogarm of the rgiht knee for next week?,EX183,EX183,EX183,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm lookig for an appointment for a CT scan of the kidneys and urinary tract with conrast, please.",EX079,EX079,EX079,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My dotor prescribed a CT scan of the left hip, I need an apointment.",EX062,EX062,EX062,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,"I'm loking for an appointmeent for an X-ray of the right elbow, please.",EX015,EX015,EX015,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"Helloo, I'd like an appoitnment for a CT arthrogram of the left shoulder as soon as possible.",EX180,EX180,EX180,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctor prscribed an X-ray of the riht knee, I need an appointment.",EX021,EX021,EX021,llm,ok,cote_manquant,0,1,1
+ollama:qwen2.5:3b,bruite,en,"My doctro presribed an X-ray of the right hand, I need an appointment.",EX011,EX011,EX011,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Can I scheedule an MRI of the pelvis with coontrast for next week?,EX094,EX094,EX094,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilté pour un scanner de la hanche, côté gauche avec injection cettte semaine ?",EX063,EX063,EX063,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilité pour une IRM de la main, côté gauhe avec innjection cette semaine ?",EX122,EX122,EX122,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté guache cette semaaine ?",EX105,EX105,EX105,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,Est-ce que un scanner du rachis dorrsal avec injection est possible deamin ?,EX049,EX049,EX049,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilité pour une raido du pied, côté droite cettte semaine ?",EX025,EX025,EX025,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que une mammographie du sein, côté dorite est posible demain ?",EX169,EX169,EX169,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibiliité pour une IRM de la cheville, côté droitte cette semaine ?",EX111,EX111,EX111,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,Quand est le prochain créeau lbire pour une IRM de l'abdomen ?,EX091,EX091,EX091,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que une IRM de la cheivlle, côté gauche est posisble demain ?",EX109,EX109,EX109,llm,ok,injection_non_precisee,0,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injeection ceette semaine ?",EX106,EX106,EX106,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ec que vous faiites une IRM du coude, côté droite avec injection chez vous ?",EX120,EX120,EX120,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que une radiio du coude, côté gauche est possibel demain ?",EX014,EX014,EX014,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,Est-ce que vous faites une densitométrie oseuse de la colonne lomaire chez vous ?,EX173,EX173,EX173,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que vous faites une mammographei du sein, côté gacuhe chez vous ?",EX168,EX168,EX168,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que vous faites une échographei de la cheviille, côté droite chez vous ?",EX166,EX166,EX166,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que vous faites une raido de l'avat-bras, côté gauche chez vous ?",EX026,EX026,EX026,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avze-vous de la disponibilité pour une radio de l'épaule, côté gauche ceette semaine ?",EX016,EX016,EX016,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec inection ceette semaine ?",EX104,EX104,EX104,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,fr,Est-ce que une IRM du rachis doral est possiblle demain ?,EX087,EX087,EX087,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,fr,"Est-ce que une rdaio de la jabme, côté gauche est possible demain ?",EX028,EX028,EX028,llm,ok,modalite_floue,0,1,1
+ollama:qwen2.5:3b,bruite,en,Do you have availbility for an MRI of the right hand with coontrast this week?,EX124,EX124,EX124,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perform a CT scan of the left shoulder with conntrast at your centr?,EX055,EX055,EX055,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perfrom an MRI of the rihgt knee at your center?,EX103,EX103,EX103,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,When is the next avaliable slot for an X-ray of the left soulder?,EX016,EX016,EX016,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perform a CT scan of the chesst with contrast at your ceenter?,EX043,EX043,EX043,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perrform an MRI of the left shoulder with contrast at your cener?,EX098,EX098,EX098,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Is an X-ray of the chets possible tomorrrow?,EX001,EX001,,llm,demande_precision,region_incertaine,0,1,0
+ollama:qwen2.5:3b,bruite,en,Do you have availability for an MRI of the rihgt shoudler with contrast this week?,EX100,EX100,EX100,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perform a CT scan of the riight ankle at your centerr?,EX068,EX068,EX068,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you pefrorm an MRI of the left elbow at your cennter?,EX117,EX117,EX117,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you have avaiability for a CT scan of the left elbw this week?,EX074,EX074,,llm,demande_precision,injection_non_precisee,0,1,0
+ollama:qwen2.5:3b,bruite,en,Do you perfrom an MRI of the left ankle at your cente?r,EX109,EX109,EX109,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perfform an MR arthrogram of the rgiht hip at your center?,EX179,EX179,EX179,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you have availabilitty for an ultrsaound of the prostate this week?,EX143,EX143,EX143,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,en,Is a mammogram of the biilateral breast (tomoosynthesis) possible tomorrow?,EX170,EX170,EX170,llm,ok,cote_manquant,0,1,1
+ollama:qwen2.5:3b,bruite,en,Do you peform a CT athrogram of the left hip at your center?,EX184,EX184,EX184,gazetteer,,modalite_floue,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you have availabilitty for an MRI of the left foot this week?,EX125,EX125,EX125,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perform a CT scan of the sinusses at your centr?,EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,bruite,en,Do you perform a CT scan of the thoracic spiine with contrsat at your center?,EX049,EX049,EX049,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,bruite,en,Is a CT scan of the rigght elbow possible tomorow?,EX076,EX076,EX076,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,fr,"Bonjour, je voudrais une écho des reins",EX144,EX144,EX144,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,J'ai besoin d'un scan du cerveau avec produit de contraste,EX039,EX039,EX039,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,IRM genou gauche svp,EX101,EX101,EX101,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Je veux une mammo des deux seins,EX167,EX167,EX167,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Une radio du thorax s'il vous plaît,EX001,EX001,EX001,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Un scanner lombaire sans injection,EX050,EX050,EX050,llm,ok,region_incertaine,0,1,1
+ollama:qwen2.5:3b,manuel,fr,Je cherche une echographie de la tyroide,EX141,EX141,EX141,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,IRM de l'épaule droite avec injection,EX100,EX100,EX100,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Radio du pied gauche,EX024,EX024,EX024,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Échographie de la prostate,EX143,EX143,EX143,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Une IRM de la prostate avec contraste,EX096,EX096,EX096,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Scanner des sinus,EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Radio de la main droite,EX011,EX011,EX011,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Densitométrie osseuse du corps entier,EX175,EX175,EX175,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Échographie de grossesse 1er trimestre,EX147,EX147,EX147,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Arthro-IRM de l'épaule gauche,EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,Scanner du cœur,EX078,EX078,EX078,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,fr,IRM du poignet gauche,EX113,EX113,EX113,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,en,I need a kidney ultrasound,EX144,EX144,EX144,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,"Hi, I'd like a CT scan of the brain with contrast",EX039,EX039,EX039,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,left knee MRI please,EX101,EX101,EX101,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,en,I want a mammogram on both sides,EX167,EX167,EX167,llm,ok,hors_catalogue,0,1,1
+ollama:qwen2.5:3b,manuel,en,A chest x ray please,EX001,EX001,EX001,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Lumbar spine CT without contrast,EX050,EX050,EX050,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Ultrasound of the thyroid,EX141,EX141,EX141,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Right shoulder MRI with contrast,EX100,EX100,EX100,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,X-ray of my left foot,EX024,EX024,EX024,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Prostate ultrasound please,EX143,EX143,EX143,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,I need an MRI of the prostate with contrast,EX096,EX096,EX096,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,CT scan of the sinuses,EX040,EX040,EX040,gazetteer,,injection_non_precisee,1,1,1
+ollama:qwen2.5:3b,manuel,en,Right hand X-ray,EX011,EX011,EX011,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Whole body bone density scan,EX175,EX175,EX175,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,"Pregnancy ultrasound, 1st trimester",EX147,EX147,EX147,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,MR arthrography of the left shoulder,EX176,EX176,EX176,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,CT scan of the heart,EX078,EX078,EX078,gazetteer,,,1,1,1
+ollama:qwen2.5:3b,manuel,en,Left wrist MRI,EX113,EX113,EX113,gazetteer,,injection_non_precisee,1,1,1

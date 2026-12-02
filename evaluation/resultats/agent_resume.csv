@@ -1,0 +1,9 @@
+﻿dialogue,attendu,reussi,tours,json_invalides,latence_moyenne_s,escalade
+D1,reservation,1,6,0,3.39,0
+D2,reservation,1,5,0,3.72,0
+D3,reservation,1,6,0,24.11,0
+D4,escalade,1,2,0,0.01,1
+D5,escalade,1,1,0,0.0,1
+D6,reservation,1,6,0,2.68,0
+D7,hors_perimetre,1,1,0,0.0,1
+D8,aucun,1,1,0,0.04,0

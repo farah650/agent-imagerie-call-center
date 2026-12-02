@@ -1,0 +1,25 @@
+﻿id,fichier,langue,texte_reference,intention,exam_id
+P001,data/audio_in/P001_fr.mp3,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,EX164
+P006,data/audio_in/P006_fr.mp3,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",prise_rdv,EX058
+P037,data/audio_in/P037_fr.mp3,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,EX087
+P046,data/audio_in/P046_fr.mp3,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX118
+P014,data/audio_in/P014_fr.mp3,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,EX009
+P055,data/audio_in/P055_fr.mp3,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",prise_rdv,EX141
+P121,data/audio_in/P121_fr.mp3,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX063
+P138,data/audio_in/P138_fr.mp3,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",dispo_examen,EX104
+P162,data/audio_in/P162_fr.mp3,fr,Je veux annuler mon rendez-vous de jeudi.,rdv_existant,
+P185,data/audio_in/P185_fr.mp3,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,
+P198,data/audio_in/P198_fr.mp3,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,
+P234,data/audio_in/P234_fr.mp3,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,
+P061,data/audio_in/P061_en.mp3,en,Can I schedule an ultrasound of the carotid arteries for next week?,prise_rdv,EX150
+P066,data/audio_in/P066_en.mp3,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",prise_rdv,EX131
+P097,data/audio_in/P097_en.mp3,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",prise_rdv,EX046
+P106,data/audio_in/P106_en.mp3,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,EX139
+P074,data/audio_in/P074_en.mp3,en,"I'm looking for an appointment for an MRI of the left ankle, please.",prise_rdv,EX109
+P115,data/audio_in/P115_en.mp3,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",prise_rdv,EX062
+P141,data/audio_in/P141_en.mp3,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,EX124
+P158,data/audio_in/P158_en.mp3,en,Do you perform a CT scan of the sinuses at your center?,dispo_examen,EX040
+P170,data/audio_in/P170_en.mp3,en,I want to cancel my appointment on Thursday.,rdv_existant,
+P195,data/audio_in/P195_en.mp3,en,Is the center accessible for people with reduced mobility?,info_generale,
+P206,data/audio_in/P206_en.mp3,en,I would like to know when the radiologist is in this week.,dispo_medecin,
+P242,data/audio_in/P242_en.mp3,en,"This is ridiculous, give me a real person!",hors_perimetre,

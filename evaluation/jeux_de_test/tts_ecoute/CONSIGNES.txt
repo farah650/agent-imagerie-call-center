@@ -1,0 +1,7 @@
+Test d'écoute : voix d'un assistant de centre d'imagerie.
+
+Écoutez chaque fichier ech_XX et notez de 1 à 5 :
+  - intelligibilité : 1 = incompréhensible, 5 = parfaitement clair
+  - naturel : 1 = voix très robotique, 5 = voix humaine
+Remplissez UNE paire de colonnes (aX_intelligibilite, aX_naturel) dans la grille Excel, avec X = votre numéro d'auditeur (1 à 5).
+Ne cherchez pas à deviner quel logiciel a produit la voix.

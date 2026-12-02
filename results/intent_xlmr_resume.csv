@@ -1,0 +1,5 @@
+﻿methode,jeu,nb_phrases,accuracy,f1_macro,temps_ms_par_phrase,temps_traduction_ms
+xlmr_B_direct,test,75,0.933,0.929,36.2,0.0
+xlmr_B_direct,test_difficile,48,0.875,0.871,38.5,0.0
+xlmr_A_traduit,test,75,0.947,0.915,28.8,474.0
+xlmr_A_traduit,test_difficile,48,0.833,0.803,24.4,474.0

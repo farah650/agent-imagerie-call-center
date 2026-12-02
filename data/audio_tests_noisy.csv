@@ -1,0 +1,73 @@
+﻿id,fichier,langue,texte_reference,intention,exam_id,snr_cible
+P001,data/audio_noisy/P001_fr_snr20.wav,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,EX164,20
+P001,data/audio_noisy/P001_fr_snr10.wav,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,EX164,10
+P001,data/audio_noisy/P001_fr_snr0.wav,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,EX164,0
+P006,data/audio_noisy/P006_fr_snr20.wav,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",prise_rdv,EX058,20
+P006,data/audio_noisy/P006_fr_snr10.wav,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",prise_rdv,EX058,10
+P006,data/audio_noisy/P006_fr_snr0.wav,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",prise_rdv,EX058,0
+P037,data/audio_noisy/P037_fr_snr20.wav,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,EX087,20
+P037,data/audio_noisy/P037_fr_snr10.wav,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,EX087,10
+P037,data/audio_noisy/P037_fr_snr0.wav,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,EX087,0
+P046,data/audio_noisy/P046_fr_snr20.wav,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX118,20
+P046,data/audio_noisy/P046_fr_snr10.wav,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX118,10
+P046,data/audio_noisy/P046_fr_snr0.wav,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX118,0
+P014,data/audio_noisy/P014_fr_snr20.wav,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,EX009,20
+P014,data/audio_noisy/P014_fr_snr10.wav,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,EX009,10
+P014,data/audio_noisy/P014_fr_snr0.wav,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,EX009,0
+P055,data/audio_noisy/P055_fr_snr20.wav,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",prise_rdv,EX141,20
+P055,data/audio_noisy/P055_fr_snr10.wav,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",prise_rdv,EX141,10
+P055,data/audio_noisy/P055_fr_snr0.wav,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",prise_rdv,EX141,0
+P121,data/audio_noisy/P121_fr_snr20.wav,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX063,20
+P121,data/audio_noisy/P121_fr_snr10.wav,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX063,10
+P121,data/audio_noisy/P121_fr_snr0.wav,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX063,0
+P138,data/audio_noisy/P138_fr_snr20.wav,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",dispo_examen,EX104,20
+P138,data/audio_noisy/P138_fr_snr10.wav,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",dispo_examen,EX104,10
+P138,data/audio_noisy/P138_fr_snr0.wav,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",dispo_examen,EX104,0
+P162,data/audio_noisy/P162_fr_snr20.wav,fr,Je veux annuler mon rendez-vous de jeudi.,rdv_existant,,20
+P162,data/audio_noisy/P162_fr_snr10.wav,fr,Je veux annuler mon rendez-vous de jeudi.,rdv_existant,,10
+P162,data/audio_noisy/P162_fr_snr0.wav,fr,Je veux annuler mon rendez-vous de jeudi.,rdv_existant,,0
+P185,data/audio_noisy/P185_fr_snr20.wav,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,,20
+P185,data/audio_noisy/P185_fr_snr10.wav,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,,10
+P185,data/audio_noisy/P185_fr_snr0.wav,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,,0
+P198,data/audio_noisy/P198_fr_snr20.wav,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,,20
+P198,data/audio_noisy/P198_fr_snr10.wav,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,,10
+P198,data/audio_noisy/P198_fr_snr0.wav,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,,0
+P234,data/audio_noisy/P234_fr_snr20.wav,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,,20
+P234,data/audio_noisy/P234_fr_snr10.wav,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,,10
+P234,data/audio_noisy/P234_fr_snr0.wav,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,,0
+P061,data/audio_noisy/P061_en_snr20.wav,en,Can I schedule an ultrasound of the carotid arteries for next week?,prise_rdv,EX150,20
+P061,data/audio_noisy/P061_en_snr10.wav,en,Can I schedule an ultrasound of the carotid arteries for next week?,prise_rdv,EX150,10
+P061,data/audio_noisy/P061_en_snr0.wav,en,Can I schedule an ultrasound of the carotid arteries for next week?,prise_rdv,EX150,0
+P066,data/audio_noisy/P066_en_snr20.wav,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",prise_rdv,EX131,20
+P066,data/audio_noisy/P066_en_snr10.wav,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",prise_rdv,EX131,10
+P066,data/audio_noisy/P066_en_snr0.wav,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",prise_rdv,EX131,0
+P097,data/audio_noisy/P097_en_snr20.wav,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",prise_rdv,EX046,20
+P097,data/audio_noisy/P097_en_snr10.wav,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",prise_rdv,EX046,10
+P097,data/audio_noisy/P097_en_snr0.wav,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",prise_rdv,EX046,0
+P106,data/audio_noisy/P106_en_snr20.wav,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,EX139,20
+P106,data/audio_noisy/P106_en_snr10.wav,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,EX139,10
+P106,data/audio_noisy/P106_en_snr0.wav,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,EX139,0
+P074,data/audio_noisy/P074_en_snr20.wav,en,"I'm looking for an appointment for an MRI of the left ankle, please.",prise_rdv,EX109,20
+P074,data/audio_noisy/P074_en_snr10.wav,en,"I'm looking for an appointment for an MRI of the left ankle, please.",prise_rdv,EX109,10
+P074,data/audio_noisy/P074_en_snr0.wav,en,"I'm looking for an appointment for an MRI of the left ankle, please.",prise_rdv,EX109,0
+P115,data/audio_noisy/P115_en_snr20.wav,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",prise_rdv,EX062,20
+P115,data/audio_noisy/P115_en_snr10.wav,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",prise_rdv,EX062,10
+P115,data/audio_noisy/P115_en_snr0.wav,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",prise_rdv,EX062,0
+P141,data/audio_noisy/P141_en_snr20.wav,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,EX124,20
+P141,data/audio_noisy/P141_en_snr10.wav,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,EX124,10
+P141,data/audio_noisy/P141_en_snr0.wav,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,EX124,0
+P158,data/audio_noisy/P158_en_snr20.wav,en,Do you perform a CT scan of the sinuses at your center?,dispo_examen,EX040,20
+P158,data/audio_noisy/P158_en_snr10.wav,en,Do you perform a CT scan of the sinuses at your center?,dispo_examen,EX040,10
+P158,data/audio_noisy/P158_en_snr0.wav,en,Do you perform a CT scan of the sinuses at your center?,dispo_examen,EX040,0
+P170,data/audio_noisy/P170_en_snr20.wav,en,I want to cancel my appointment on Thursday.,rdv_existant,,20
+P170,data/audio_noisy/P170_en_snr10.wav,en,I want to cancel my appointment on Thursday.,rdv_existant,,10
+P170,data/audio_noisy/P170_en_snr0.wav,en,I want to cancel my appointment on Thursday.,rdv_existant,,0
+P195,data/audio_noisy/P195_en_snr20.wav,en,Is the center accessible for people with reduced mobility?,info_generale,,20
+P195,data/audio_noisy/P195_en_snr10.wav,en,Is the center accessible for people with reduced mobility?,info_generale,,10
+P195,data/audio_noisy/P195_en_snr0.wav,en,Is the center accessible for people with reduced mobility?,info_generale,,0
+P206,data/audio_noisy/P206_en_snr20.wav,en,I would like to know when the radiologist is in this week.,dispo_medecin,,20
+P206,data/audio_noisy/P206_en_snr10.wav,en,I would like to know when the radiologist is in this week.,dispo_medecin,,10
+P206,data/audio_noisy/P206_en_snr0.wav,en,I would like to know when the radiologist is in this week.,dispo_medecin,,0
+P242,data/audio_noisy/P242_en_snr20.wav,en,"This is ridiculous, give me a real person!",hors_perimetre,,20
+P242,data/audio_noisy/P242_en_snr10.wav,en,"This is ridiculous, give me a real person!",hors_perimetre,,10
+P242,data/audio_noisy/P242_en_snr0.wav,en,"This is ridiculous, give me a real person!",hors_perimetre,,0

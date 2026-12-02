@@ -1,0 +1,4 @@
+﻿backend,jeu,nb_phrases,accuracy_gazetteer_seul,accuracy_gazetteer_plus_llm,part_appels_llm,nb_cas_llm,llm_correct_sur_ses_cas,devinette_pipeline_sur_ces_cas,demandes_precision,json_invalides
+ollama:qwen2.5:3b,propre,160,1.0,1.0,0.0,0,0/0,0/0,0,0
+ollama:qwen2.5:3b,bruite,160,0.869,0.962,0.131,21,15/21,21/21,3,0
+ollama:qwen2.5:3b,manuel,36,0.944,1.0,0.056,2,2/2,2/2,0,0

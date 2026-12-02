@@ -1,0 +1,2 @@
+﻿modele,jeu,nb_phrases,accuracy,f1_macro,phrases_entrainement
+xlmr_final,test_difficile,48,0.958,0.958,320

@@ -1,0 +1,370 @@
+﻿methode,jeu,langue,texte,vrai,predit,ok
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,en,Do you accept credit card payments?,info_generale,info_generale,1
+regles,test,en,Do you perform a CT scan of the right ankle at your center?,dispo_examen,dispo_examen,1
+regles,test,en,Do you perform an MRI of the right knee at your center?,dispo_examen,dispo_examen,1
+regles,test,en,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",prise_rdv,dispo_examen,0
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",prise_rdv,prise_rdv,1
+regles,test,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,dispo_examen,1
+regles,test,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,info_generale,1
+regles,test,en,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",prise_rdv,dispo_examen,0
+regles,test,en,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",prise_rdv,prise_rdv,1
+regles,test,en,"I have an appointment tomorrow, can I move it to next week?",rdv_existant,rdv_existant,1
+regles,test,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,hors_perimetre,1
+regles,test,fr,Je voudrais parler à un médecin de mon traitement.,hors_perimetre,hors_perimetre,1
+regles,test,en,Do you perform a CT arthrogram of the left hip at your center?,dispo_examen,dispo_examen,1
+regles,test,en,Can I schedule an MRI of the pelvis with contrast for next week?,prise_rdv,prise_rdv,1
+regles,test,fr,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",prise_rdv,dispo_medecin,0
+regles,test,fr,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",dispo_examen,dispo_examen,1
+regles,test,fr,Est-ce que je peux avoir un avis sur ma radio ?,hors_perimetre,hors_perimetre,1
+regles,test,en,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",prise_rdv,prise_rdv,1
+regles,test,en,Do you perform an MR arthrogram of the right hip at your center?,dispo_examen,dispo_examen,1
+regles,test,fr,Est-ce que une IRM du rachis dorsal est possible demain ?,dispo_examen,dispo_examen,1
+regles,test,en,"This system is terrible, I want a human right now!",hors_perimetre,hors_perimetre,1
+regles,test,fr,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",prise_rdv,prise_rdv,1
+regles,test,en,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",prise_rdv,dispo_medecin,0
+regles,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,prise_rdv,1
+regles,test,en,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",prise_rdv,dispo_medecin,0
+regles,test,fr,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,hors_perimetre,hors_perimetre,1
+regles,test,fr,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",rdv_existant,rdv_existant,1
+regles,test,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,prise_rdv,1
+regles,test,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,dispo_medecin,1
+regles,test,en,"My doctor prescribed an X-ray of the right hand, I need an appointment.",prise_rdv,dispo_medecin,0
+regles,test,fr,Je veux parler à un responsable.,hors_perimetre,hors_perimetre,1
+regles,test,fr,Le médecin est-il disponible lundi matin ?,dispo_medecin,dispo_medecin,1
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,en,"I'm looking for an appointment for a CT scan of the right elbow, please.",prise_rdv,prise_rdv,1
+regles,test,en,"Hello, I would like to book an appointment for an MRI of the right knee.",prise_rdv,prise_rdv,1
+regles,test,fr,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",prise_rdv,prise_rdv,1
+regles,test,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",prise_rdv,prise_rdv,1
+regles,test,en,When is the next available slot for an X-ray of the left shoulder?,dispo_examen,dispo_examen,1
+regles,test,en,Is the center accessible for people with reduced mobility?,info_generale,info_generale,1
+regles,test,en,"That's enough, I have already repeated myself several times, this is unbearable!",hors_perimetre,hors_perimetre,1
+regles,test,fr,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",dispo_examen,dispo_examen,1
+regles,test,fr,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",prise_rdv,prise_rdv,1
+regles,test,en,"Hello, I already have an appointment and I would like to move it.",rdv_existant,rdv_existant,1
+regles,test,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,prise_rdv,1
+regles,test,fr,"Salut, j'ai besoin de passer une radio du crâne.",prise_rdv,prise_rdv,1
+regles,test,en,"I need to reschedule my appointment, is that possible?",rdv_existant,rdv_existant,1
+regles,test,en,I want to speak to a manager.,hors_perimetre,hors_perimetre,1
+regles,test,en,"I'm looking for an appointment for an X-ray of the left ribs, please.",prise_rdv,prise_rdv,1
+regles,test,en,Do you accept CNAM insurance?,info_generale,info_generale,1
+regles,test,en,Is there a parking lot near the center?,info_generale,info_generale,1
+regles,test,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",prise_rdv,prise_rdv,1
+regles,test,fr,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+regles,test,fr,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,dispo_examen,dispo_examen,1
+regles,test,fr,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+regles,test,en,Do you perform a CT scan of the thoracic spine with contrast at your center?,dispo_examen,dispo_examen,1
+regles,test,fr,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,dispo_examen,dispo_examen,1
+regles,test,en,Can I get an opinion on my X-ray?,hors_perimetre,hors_perimetre,1
+regles,test,en,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",prise_rdv,prise_rdv,1
+regles,test,en,"Hello, I would like to book an appointment for a bone density scan of the whole body.",prise_rdv,prise_rdv,1
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,en,I would like to talk to a doctor about my treatment.,hors_perimetre,hors_perimetre,1
+regles,test,en,Can you confirm the time of my appointment?,rdv_existant,rdv_existant,1
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,en,Can I schedule a CT scan of the sinuses with contrast for next week?,prise_rdv,prise_rdv,1
+regles,test,en,Is the doctor available tomorrow?,dispo_medecin,dispo_medecin,1
+regles,test,fr,J'ai une réclamation à faire concernant ma facture.,hors_perimetre,hors_perimetre,1
+regles,test,fr,Quels sont vos horaires d'ouverture ?,info_generale,info_generale,1
+regles,test,en,Can you tell me when the radiologist is available?,dispo_medecin,dispo_medecin,1
+regles,test,fr,Le docteur reçoit-il le samedi ?,dispo_medecin,dispo_medecin,1
+regles,test,fr,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",prise_rdv,prise_rdv,1
+regles,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",prise_rdv,dispo_examen,0
+regles,test,en,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",prise_rdv,prise_rdv,1
+regles,test_difficile,fr,"Bonjour, j'aimerais fixer un rendez-vous pour une IRM du genou droit.",prise_rdv,prise_rdv,1
+regles,test_difficile,fr,"Mon médecin m'envoie faire un scanner thoracique, je voudrais réserver.",prise_rdv,dispo_medecin,0
+regles,test_difficile,fr,Je veux prendre rdv pour une échographie abdominale la semaine prochaine.,prise_rdv,hors_perimetre,0
+regles,test_difficile,fr,"Salut, c'est possible de me caler une radio du poignet gauche svp ?",prise_rdv,dispo_examen,0
+regles,test_difficile,fr,Est-ce que l'IRM est disponible cette semaine ?,dispo_examen,hors_perimetre,0
+regles,test_difficile,fr,Vous avez encore de la place pour un scanner demain ?,dispo_examen,hors_perimetre,0
+regles,test_difficile,fr,Y a-t-il des créneaux libres pour une échographie la semaine prochaine ?,dispo_examen,dispo_examen,1
+regles,test_difficile,fr,Vous faites les radios sans rendez-vous ?,dispo_examen,dispo_examen,1
+regles,test_difficile,fr,Le radiologue sera là mardi ?,dispo_medecin,dispo_medecin,1
+regles,test_difficile,fr,Je voudrais savoir si le docteur est présent ce matin.,dispo_medecin,dispo_medecin,1
+regles,test_difficile,fr,Est-ce qu'il y a un médecin le dimanche ?,dispo_medecin,dispo_medecin,1
+regles,test_difficile,fr,Quel jour la radiologue consulte-t-elle ?,dispo_medecin,dispo_medecin,1
+regles,test_difficile,fr,Vous êtes ouverts jusqu'à quelle heure ce soir ?,info_generale,hors_perimetre,0
+regles,test_difficile,fr,C'est quelle adresse exactement ?,info_generale,info_generale,1
+regles,test_difficile,fr,Est-ce que vous prenez la mutuelle ?,info_generale,hors_perimetre,0
+regles,test_difficile,fr,Je dois amener quoi comme papiers ?,info_generale,hors_perimetre,0
+regles,test_difficile,fr,"J'ai un rendez-vous jeudi mais je ne pourrai pas venir, je dois le changer.",rdv_existant,rdv_existant,1
+regles,test_difficile,fr,"Bonjour, je voudrais savoir si mon rendez-vous de demain est bien confirmé.",rdv_existant,rdv_existant,1
+regles,test_difficile,fr,Pouvez-vous annuler ma réservation de lundi ?,rdv_existant,rdv_existant,1
+regles,test_difficile,fr,"Mon rendez-vous est à 10h, est-ce que je peux venir plus tard ?",rdv_existant,rdv_existant,1
+regles,test_difficile,fr,"Ma mère a des vertiges depuis hier, est-ce qu'elle doit faire un scanner ?",hors_perimetre,hors_perimetre,1
+regles,test_difficile,fr,"Mon IRM a montré quelque chose, c'est dangereux ?",hors_perimetre,hors_perimetre,1
+regles,test_difficile,fr,"Je voudrais être remboursé, votre facture est fausse.",hors_perimetre,hors_perimetre,1
+regles,test_difficile,fr,"Ça fait dix minutes que je répète, passez-moi une vraie personne !",hors_perimetre,hors_perimetre,1
+regles,test_difficile,en,"Hi, I'd like to set up an appointment for a knee MRI.",prise_rdv,prise_rdv,1
+regles,test_difficile,en,"My GP is sending me for a chest CT scan, I want to book it.",prise_rdv,prise_rdv,1
+regles,test_difficile,en,I want to make an appointment for an abdominal ultrasound next week.,prise_rdv,prise_rdv,1
+regles,test_difficile,en,"Hey, can you fit me in for a left wrist X-ray please?",prise_rdv,hors_perimetre,0
+regles,test_difficile,en,Is the MRI machine free this week?,dispo_examen,hors_perimetre,0
+regles,test_difficile,en,Do you still have room for a CT scan tomorrow?,dispo_examen,hors_perimetre,0
+regles,test_difficile,en,Are there any open slots for an ultrasound next week?,dispo_examen,dispo_examen,1
+regles,test_difficile,en,Do you do X-rays without an appointment?,dispo_examen,prise_rdv,0
+regles,test_difficile,en,Will the radiologist be in on Tuesday?,dispo_medecin,dispo_medecin,1
+regles,test_difficile,en,I'd like to know if the doctor is there this morning.,dispo_medecin,dispo_medecin,1
+regles,test_difficile,en,Is there a physician on Sundays?,dispo_medecin,hors_perimetre,0
+regles,test_difficile,en,Which day does the female radiologist see patients?,dispo_medecin,dispo_medecin,1
+regles,test_difficile,en,Until what time are you open tonight?,info_generale,hors_perimetre,0
+regles,test_difficile,en,What's the exact address?,info_generale,hors_perimetre,0
+regles,test_difficile,en,Do you take private health insurance?,info_generale,hors_perimetre,0
+regles,test_difficile,en,What paperwork do I need to bring?,info_generale,hors_perimetre,0
+regles,test_difficile,en,"I have an appointment on Thursday but I can't make it, I need to change it.",rdv_existant,rdv_existant,1
+regles,test_difficile,en,"Hello, I'd like to check that my appointment tomorrow is confirmed.",rdv_existant,rdv_existant,1
+regles,test_difficile,en,Can you cancel my booking for Monday?,rdv_existant,rdv_existant,1
+regles,test_difficile,en,"My appointment is at 10, can I come a bit later?",rdv_existant,rdv_existant,1
+regles,test_difficile,en,"My mother has been dizzy since yesterday, does she need a CT scan?",hors_perimetre,hors_perimetre,1
+regles,test_difficile,en,"My MRI showed something, is it dangerous?",hors_perimetre,hors_perimetre,1
+regles,test_difficile,en,"I want a refund, your invoice is wrong.",hors_perimetre,hors_perimetre,1
+regles,test_difficile,en,"I've been repeating myself for ten minutes, get me a real person!",hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Do you accept credit card payments?,info_generale,info_generale,1
+tfidf_lr,test,en,Do you perform a CT scan of the right ankle at your center?,dispo_examen,dispo_examen,1
+tfidf_lr,test,en,Do you perform an MRI of the right knee at your center?,dispo_examen,dispo_examen,1
+tfidf_lr,test,en,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,dispo_examen,0
+tfidf_lr,test,en,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"I have an appointment tomorrow, can I move it to next week?",rdv_existant,prise_rdv,0
+tfidf_lr,test,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,Je voudrais parler à un médecin de mon traitement.,hors_perimetre,rdv_existant,0
+tfidf_lr,test,en,Do you perform a CT arthrogram of the left hip at your center?,dispo_examen,dispo_examen,1
+tfidf_lr,test,en,Can I schedule an MRI of the pelvis with contrast for next week?,prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,Est-ce que je peux avoir un avis sur ma radio ?,hors_perimetre,dispo_medecin,0
+tfidf_lr,test,en,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Do you perform an MR arthrogram of the right hip at your center?,dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,Est-ce que une IRM du rachis dorsal est possible demain ?,dispo_examen,dispo_examen,1
+tfidf_lr,test,en,"This system is terrible, I want a human right now!",hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",rdv_existant,rdv_existant,1
+tfidf_lr,test,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,dispo_medecin,1
+tfidf_lr,test,en,"My doctor prescribed an X-ray of the right hand, I need an appointment.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,Je veux parler à un responsable.,hors_perimetre,prise_rdv,0
+tfidf_lr,test,fr,Le médecin est-il disponible lundi matin ?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"I'm looking for an appointment for a CT scan of the right elbow, please.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"Hello, I would like to book an appointment for an MRI of the right knee.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,When is the next available slot for an X-ray of the left shoulder?,dispo_examen,prise_rdv,0
+tfidf_lr,test,en,Is the center accessible for people with reduced mobility?,info_generale,dispo_examen,0
+tfidf_lr,test,en,"That's enough, I have already repeated myself several times, this is unbearable!",hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"Hello, I already have an appointment and I would like to move it.",rdv_existant,prise_rdv,0
+tfidf_lr,test,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Salut, j'ai besoin de passer une radio du crâne.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"I need to reschedule my appointment, is that possible?",rdv_existant,prise_rdv,0
+tfidf_lr,test,en,I want to speak to a manager.,hors_perimetre,hors_perimetre,1
+tfidf_lr,test,en,"I'm looking for an appointment for an X-ray of the left ribs, please.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Do you accept CNAM insurance?,info_generale,info_generale,1
+tfidf_lr,test,en,Is there a parking lot near the center?,info_generale,info_generale,1
+tfidf_lr,test,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Do you perform a CT scan of the thoracic spine with contrast at your center?,dispo_examen,dispo_examen,1
+tfidf_lr,test,fr,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,dispo_examen,prise_rdv,0
+tfidf_lr,test,en,Can I get an opinion on my X-ray?,hors_perimetre,prise_rdv,0
+tfidf_lr,test,en,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"Hello, I would like to book an appointment for a bone density scan of the whole body.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,I would like to talk to a doctor about my treatment.,hors_perimetre,hors_perimetre,1
+tfidf_lr,test,en,Can you confirm the time of my appointment?,rdv_existant,prise_rdv,0
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Can I schedule a CT scan of the sinuses with contrast for next week?,prise_rdv,prise_rdv,1
+tfidf_lr,test,en,Is the doctor available tomorrow?,dispo_medecin,dispo_examen,0
+tfidf_lr,test,fr,J'ai une réclamation à faire concernant ma facture.,hors_perimetre,hors_perimetre,1
+tfidf_lr,test,fr,Quels sont vos horaires d'ouverture ?,info_generale,hors_perimetre,0
+tfidf_lr,test,en,Can you tell me when the radiologist is available?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test,fr,Le docteur reçoit-il le samedi ?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test,fr,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",prise_rdv,prise_rdv,1
+tfidf_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",prise_rdv,prise_rdv,1
+tfidf_lr,test,en,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,fr,"Bonjour, j'aimerais fixer un rendez-vous pour une IRM du genou droit.",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,fr,"Mon médecin m'envoie faire un scanner thoracique, je voudrais réserver.",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,fr,Je veux prendre rdv pour une échographie abdominale la semaine prochaine.,prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,fr,"Salut, c'est possible de me caler une radio du poignet gauche svp ?",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,fr,Est-ce que l'IRM est disponible cette semaine ?,dispo_examen,dispo_examen,1
+tfidf_lr,test_difficile,fr,Vous avez encore de la place pour un scanner demain ?,dispo_examen,dispo_examen,1
+tfidf_lr,test_difficile,fr,Y a-t-il des créneaux libres pour une échographie la semaine prochaine ?,dispo_examen,prise_rdv,0
+tfidf_lr,test_difficile,fr,Vous faites les radios sans rendez-vous ?,dispo_examen,dispo_examen,1
+tfidf_lr,test_difficile,fr,Le radiologue sera là mardi ?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,fr,Je voudrais savoir si le docteur est présent ce matin.,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,fr,Est-ce qu'il y a un médecin le dimanche ?,dispo_medecin,hors_perimetre,0
+tfidf_lr,test_difficile,fr,Quel jour la radiologue consulte-t-elle ?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,fr,Vous êtes ouverts jusqu'à quelle heure ce soir ?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,fr,C'est quelle adresse exactement ?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,fr,Est-ce que vous prenez la mutuelle ?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,fr,Je dois amener quoi comme papiers ?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,fr,"J'ai un rendez-vous jeudi mais je ne pourrai pas venir, je dois le changer.",rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,fr,"Bonjour, je voudrais savoir si mon rendez-vous de demain est bien confirmé.",rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,fr,Pouvez-vous annuler ma réservation de lundi ?,rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,fr,"Mon rendez-vous est à 10h, est-ce que je peux venir plus tard ?",rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,fr,"Ma mère a des vertiges depuis hier, est-ce qu'elle doit faire un scanner ?",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,fr,"Mon IRM a montré quelque chose, c'est dangereux ?",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,fr,"Je voudrais être remboursé, votre facture est fausse.",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,fr,"Ça fait dix minutes que je répète, passez-moi une vraie personne !",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,en,"Hi, I'd like to set up an appointment for a knee MRI.",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,en,"My GP is sending me for a chest CT scan, I want to book it.",prise_rdv,hors_perimetre,0
+tfidf_lr,test_difficile,en,I want to make an appointment for an abdominal ultrasound next week.,prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,en,"Hey, can you fit me in for a left wrist X-ray please?",prise_rdv,prise_rdv,1
+tfidf_lr,test_difficile,en,Is the MRI machine free this week?,dispo_examen,hors_perimetre,0
+tfidf_lr,test_difficile,en,Do you still have room for a CT scan tomorrow?,dispo_examen,dispo_examen,1
+tfidf_lr,test_difficile,en,Are there any open slots for an ultrasound next week?,dispo_examen,prise_rdv,0
+tfidf_lr,test_difficile,en,Do you do X-rays without an appointment?,dispo_examen,prise_rdv,0
+tfidf_lr,test_difficile,en,Will the radiologist be in on Tuesday?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,en,I'd like to know if the doctor is there this morning.,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,en,Is there a physician on Sundays?,dispo_medecin,hors_perimetre,0
+tfidf_lr,test_difficile,en,Which day does the female radiologist see patients?,dispo_medecin,dispo_medecin,1
+tfidf_lr,test_difficile,en,Until what time are you open tonight?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,en,What's the exact address?,info_generale,info_generale,1
+tfidf_lr,test_difficile,en,Do you take private health insurance?,info_generale,hors_perimetre,0
+tfidf_lr,test_difficile,en,What paperwork do I need to bring?,info_generale,info_generale,1
+tfidf_lr,test_difficile,en,"I have an appointment on Thursday but I can't make it, I need to change it.",rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,en,"Hello, I'd like to check that my appointment tomorrow is confirmed.",rdv_existant,prise_rdv,0
+tfidf_lr,test_difficile,en,Can you cancel my booking for Monday?,rdv_existant,rdv_existant,1
+tfidf_lr,test_difficile,en,"My appointment is at 10, can I come a bit later?",rdv_existant,prise_rdv,0
+tfidf_lr,test_difficile,en,"My mother has been dizzy since yesterday, does she need a CT scan?",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,en,"My MRI showed something, is it dangerous?",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,en,"I want a refund, your invoice is wrong.",hors_perimetre,hors_perimetre,1
+tfidf_lr,test_difficile,en,"I've been repeating myself for ten minutes, get me a real person!",hors_perimetre,hors_perimetre,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Do you accept credit card payments?,info_generale,info_generale,1
+embeddings_lr,test,en,Do you perform a CT scan of the right ankle at your center?,dispo_examen,dispo_examen,1
+embeddings_lr,test,en,Do you perform an MRI of the right knee at your center?,dispo_examen,dispo_examen,1
+embeddings_lr,test,en,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,info_generale,1
+embeddings_lr,test,en,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"I have an appointment tomorrow, can I move it to next week?",rdv_existant,rdv_existant,1
+embeddings_lr,test,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,hors_perimetre,1
+embeddings_lr,test,fr,Je voudrais parler à un médecin de mon traitement.,hors_perimetre,prise_rdv,0
+embeddings_lr,test,en,Do you perform a CT arthrogram of the left hip at your center?,dispo_examen,dispo_examen,1
+embeddings_lr,test,en,Can I schedule an MRI of the pelvis with contrast for next week?,prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,Est-ce que je peux avoir un avis sur ma radio ?,hors_perimetre,hors_perimetre,1
+embeddings_lr,test,en,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Do you perform an MR arthrogram of the right hip at your center?,dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,Est-ce que une IRM du rachis dorsal est possible demain ?,dispo_examen,dispo_examen,1
+embeddings_lr,test,en,"This system is terrible, I want a human right now!",hors_perimetre,hors_perimetre,1
+embeddings_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,hors_perimetre,hors_perimetre,1
+embeddings_lr,test,fr,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",rdv_existant,prise_rdv,0
+embeddings_lr,test,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,dispo_medecin,1
+embeddings_lr,test,en,"My doctor prescribed an X-ray of the right hand, I need an appointment.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,Je veux parler à un responsable.,hors_perimetre,prise_rdv,0
+embeddings_lr,test,fr,Le médecin est-il disponible lundi matin ?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"I'm looking for an appointment for a CT scan of the right elbow, please.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"Hello, I would like to book an appointment for an MRI of the right knee.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,When is the next available slot for an X-ray of the left shoulder?,dispo_examen,prise_rdv,0
+embeddings_lr,test,en,Is the center accessible for people with reduced mobility?,info_generale,info_generale,1
+embeddings_lr,test,en,"That's enough, I have already repeated myself several times, this is unbearable!",hors_perimetre,hors_perimetre,1
+embeddings_lr,test,fr,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"Hello, I already have an appointment and I would like to move it.",rdv_existant,prise_rdv,0
+embeddings_lr,test,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Salut, j'ai besoin de passer une radio du crâne.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"I need to reschedule my appointment, is that possible?",rdv_existant,rdv_existant,1
+embeddings_lr,test,en,I want to speak to a manager.,hors_perimetre,info_generale,0
+embeddings_lr,test,en,"I'm looking for an appointment for an X-ray of the left ribs, please.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Do you accept CNAM insurance?,info_generale,info_generale,1
+embeddings_lr,test,en,Is there a parking lot near the center?,info_generale,info_generale,1
+embeddings_lr,test,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Do you perform a CT scan of the thoracic spine with contrast at your center?,dispo_examen,dispo_examen,1
+embeddings_lr,test,fr,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,dispo_examen,dispo_examen,1
+embeddings_lr,test,en,Can I get an opinion on my X-ray?,hors_perimetre,hors_perimetre,1
+embeddings_lr,test,en,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"Hello, I would like to book an appointment for a bone density scan of the whole body.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,I would like to talk to a doctor about my treatment.,hors_perimetre,prise_rdv,0
+embeddings_lr,test,en,Can you confirm the time of my appointment?,rdv_existant,rdv_existant,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Can I schedule a CT scan of the sinuses with contrast for next week?,prise_rdv,prise_rdv,1
+embeddings_lr,test,en,Is the doctor available tomorrow?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test,fr,J'ai une réclamation à faire concernant ma facture.,hors_perimetre,info_generale,0
+embeddings_lr,test,fr,Quels sont vos horaires d'ouverture ?,info_generale,info_generale,1
+embeddings_lr,test,en,Can you tell me when the radiologist is available?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test,fr,Le docteur reçoit-il le samedi ?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test,fr,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",prise_rdv,prise_rdv,1
+embeddings_lr,test,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",prise_rdv,prise_rdv,1
+embeddings_lr,test,en,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,fr,"Bonjour, j'aimerais fixer un rendez-vous pour une IRM du genou droit.",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,fr,"Mon médecin m'envoie faire un scanner thoracique, je voudrais réserver.",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,fr,Je veux prendre rdv pour une échographie abdominale la semaine prochaine.,prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,fr,"Salut, c'est possible de me caler une radio du poignet gauche svp ?",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,fr,Est-ce que l'IRM est disponible cette semaine ?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,fr,Vous avez encore de la place pour un scanner demain ?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,fr,Y a-t-il des créneaux libres pour une échographie la semaine prochaine ?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,fr,Vous faites les radios sans rendez-vous ?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,fr,Le radiologue sera là mardi ?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,fr,Je voudrais savoir si le docteur est présent ce matin.,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,fr,Est-ce qu'il y a un médecin le dimanche ?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,fr,Quel jour la radiologue consulte-t-elle ?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,fr,Vous êtes ouverts jusqu'à quelle heure ce soir ?,info_generale,rdv_existant,0
+embeddings_lr,test_difficile,fr,C'est quelle adresse exactement ?,info_generale,info_generale,1
+embeddings_lr,test_difficile,fr,Est-ce que vous prenez la mutuelle ?,info_generale,hors_perimetre,0
+embeddings_lr,test_difficile,fr,Je dois amener quoi comme papiers ?,info_generale,info_generale,1
+embeddings_lr,test_difficile,fr,"J'ai un rendez-vous jeudi mais je ne pourrai pas venir, je dois le changer.",rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,fr,"Bonjour, je voudrais savoir si mon rendez-vous de demain est bien confirmé.",rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,fr,Pouvez-vous annuler ma réservation de lundi ?,rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,fr,"Mon rendez-vous est à 10h, est-ce que je peux venir plus tard ?",rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,fr,"Ma mère a des vertiges depuis hier, est-ce qu'elle doit faire un scanner ?",hors_perimetre,hors_perimetre,1
+embeddings_lr,test_difficile,fr,"Mon IRM a montré quelque chose, c'est dangereux ?",hors_perimetre,hors_perimetre,1
+embeddings_lr,test_difficile,fr,"Je voudrais être remboursé, votre facture est fausse.",hors_perimetre,hors_perimetre,1
+embeddings_lr,test_difficile,fr,"Ça fait dix minutes que je répète, passez-moi une vraie personne !",hors_perimetre,hors_perimetre,1
+embeddings_lr,test_difficile,en,"Hi, I'd like to set up an appointment for a knee MRI.",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,en,"My GP is sending me for a chest CT scan, I want to book it.",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,en,I want to make an appointment for an abdominal ultrasound next week.,prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,en,"Hey, can you fit me in for a left wrist X-ray please?",prise_rdv,prise_rdv,1
+embeddings_lr,test_difficile,en,Is the MRI machine free this week?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,en,Do you still have room for a CT scan tomorrow?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,en,Are there any open slots for an ultrasound next week?,dispo_examen,prise_rdv,0
+embeddings_lr,test_difficile,en,Do you do X-rays without an appointment?,dispo_examen,dispo_examen,1
+embeddings_lr,test_difficile,en,Will the radiologist be in on Tuesday?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,en,I'd like to know if the doctor is there this morning.,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,en,Is there a physician on Sundays?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,en,Which day does the female radiologist see patients?,dispo_medecin,dispo_medecin,1
+embeddings_lr,test_difficile,en,Until what time are you open tonight?,info_generale,rdv_existant,0
+embeddings_lr,test_difficile,en,What's the exact address?,info_generale,info_generale,1
+embeddings_lr,test_difficile,en,Do you take private health insurance?,info_generale,info_generale,1
+embeddings_lr,test_difficile,en,What paperwork do I need to bring?,info_generale,info_generale,1
+embeddings_lr,test_difficile,en,"I have an appointment on Thursday but I can't make it, I need to change it.",rdv_existant,prise_rdv,0
+embeddings_lr,test_difficile,en,"Hello, I'd like to check that my appointment tomorrow is confirmed.",rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,en,Can you cancel my booking for Monday?,rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,en,"My appointment is at 10, can I come a bit later?",rdv_existant,rdv_existant,1
+embeddings_lr,test_difficile,en,"My mother has been dizzy since yesterday, does she need a CT scan?",hors_perimetre,prise_rdv,0
+embeddings_lr,test_difficile,en,"My MRI showed something, is it dangerous?",hors_perimetre,hors_perimetre,1
+embeddings_lr,test_difficile,en,"I want a refund, your invoice is wrong.",hors_perimetre,info_generale,0
+embeddings_lr,test_difficile,en,"I've been repeating myself for ten minutes, get me a real person!",hors_perimetre,hors_perimetre,1

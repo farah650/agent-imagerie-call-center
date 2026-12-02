@@ -1,0 +1,4 @@
+﻿moteur,top1_multilingue,top3_multilingue,top1_meme_langue,top2_meme_langue,bonne_langue_top1,seuil_refus,accuracy_avec_refus,faux_acceptes,faux_refuses,temps_ms_par_question
+tfidf,0.95,1.0,0.925,0.975,0.975,0.229,0.808,7,0,0.1
+minilm,0.9,0.975,0.9,0.975,0.6,0.501,0.846,0,8,16.2
+e5_small,0.95,1.0,0.95,1.0,1.0,0.842,0.865,3,2,7.6

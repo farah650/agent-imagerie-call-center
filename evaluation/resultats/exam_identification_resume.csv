@@ -1,0 +1,13 @@
+﻿methode,jeu,nb_phrases,accuracy_top1,accuracy_si_reponse,accuracy_meilleur_choix,part_clarification_ou_llm,temps_ms_par_phrase
+flou_token_set_ratio,propre,160,0.662,0.662,0.662,0.0,0.73
+flou_token_set_ratio,bruite,160,0.394,0.394,0.394,0.0,1.03
+flou_token_set_ratio,manuel,36,0.611,0.611,0.611,0.0,0.62
+flou_WRatio,propre,160,0.025,0.025,0.025,0.0,2.76
+flou_WRatio,bruite,160,0.05,0.05,0.05,0.0,2.82
+flou_WRatio,manuel,36,0.611,0.611,0.611,0.0,1.36
+flou_token_sort_ratio,propre,160,0.406,0.406,0.406,0.0,0.39
+flou_token_sort_ratio,bruite,160,0.362,0.362,0.362,0.0,0.71
+flou_token_sort_ratio,manuel,36,0.806,0.806,0.806,0.0,0.36
+pipeline_gazetteer,propre,160,1.0,1.0,1.0,0.0,2.81
+pipeline_gazetteer,bruite,160,0.869,1.0,1.0,0.131,2.56
+pipeline_gazetteer,manuel,36,0.944,1.0,1.0,0.056,1.87

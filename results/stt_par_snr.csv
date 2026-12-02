@@ -1,0 +1,9 @@
+﻿moteur,taille,langue,0,10,20
+google,api,en,0.053,0.0,0.0
+google,api,fr,0.161,0.032,0.0
+whisper,base,en,0.194,0.032,0.022
+whisper,base,fr,1.009,0.399,0.084
+whisper,small,en,0.04,0.016,0.016
+whisper,small,fr,0.933,0.159,0.028
+whisper,tiny,en,0.327,0.057,0.054
+whisper,tiny,fr,1.0,0.942,0.239

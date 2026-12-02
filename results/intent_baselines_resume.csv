@@ -1,0 +1,7 @@
+﻿methode,jeu,nb_phrases,accuracy,f1_macro,temps_ms_par_phrase
+regles,test,75,0.827,0.87,0.1
+regles,test_difficile,48,0.646,0.624,0.1
+tfidf_lr,test,75,0.813,0.698,0.3
+tfidf_lr,test_difficile,48,0.688,0.683,0.2
+embeddings_lr,test,75,0.893,0.865,6.7
+embeddings_lr,test_difficile,48,0.854,0.852,5.8

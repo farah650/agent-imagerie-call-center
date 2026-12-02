@@ -1,0 +1,9 @@
+﻿moteur,taille,langue,wer_moyen,confiance,temps_moyen_s,langue_ok
+google,api,en,0.018,0.95,3.64,
+google,api,fr,0.064,0.921,3.929,
+whisper,base,en,0.082,0.725,1.626,1.0
+whisper,base,fr,0.497,0.384,4.346,0.694
+whisper,small,en,0.024,0.8,4.664,1.0
+whisper,small,fr,0.373,0.526,12.856,0.806
+whisper,tiny,en,0.146,0.671,0.775,1.0
+whisper,tiny,fr,0.727,0.263,3.804,0.639

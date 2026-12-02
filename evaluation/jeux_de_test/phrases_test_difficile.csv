@@ -1,0 +1,49 @@
+﻿id,langue,texte,intention
+D001,fr,"Bonjour, j'aimerais fixer un rendez-vous pour une IRM du genou droit.",prise_rdv
+D002,fr,"Mon médecin m'envoie faire un scanner thoracique, je voudrais réserver.",prise_rdv
+D003,fr,Je veux prendre rdv pour une échographie abdominale la semaine prochaine.,prise_rdv
+D004,fr,"Salut, c'est possible de me caler une radio du poignet gauche svp ?",prise_rdv
+D005,fr,Est-ce que l'IRM est disponible cette semaine ?,dispo_examen
+D006,fr,Vous avez encore de la place pour un scanner demain ?,dispo_examen
+D007,fr,Y a-t-il des créneaux libres pour une échographie la semaine prochaine ?,dispo_examen
+D008,fr,Vous faites les radios sans rendez-vous ?,dispo_examen
+D009,fr,Le radiologue sera là mardi ?,dispo_medecin
+D010,fr,Je voudrais savoir si le docteur est présent ce matin.,dispo_medecin
+D011,fr,Est-ce qu'il y a un médecin le dimanche ?,dispo_medecin
+D012,fr,Quel jour la radiologue consulte-t-elle ?,dispo_medecin
+D013,fr,Vous êtes ouverts jusqu'à quelle heure ce soir ?,info_generale
+D014,fr,C'est quelle adresse exactement ?,info_generale
+D015,fr,Est-ce que vous prenez la mutuelle ?,info_generale
+D016,fr,Je dois amener quoi comme papiers ?,info_generale
+D017,fr,"J'ai un rendez-vous jeudi mais je ne pourrai pas venir, je dois le changer.",rdv_existant
+D018,fr,"Bonjour, je voudrais savoir si mon rendez-vous de demain est bien confirmé.",rdv_existant
+D019,fr,Pouvez-vous annuler ma réservation de lundi ?,rdv_existant
+D020,fr,"Mon rendez-vous est à 10h, est-ce que je peux venir plus tard ?",rdv_existant
+D021,fr,"Ma mère a des vertiges depuis hier, est-ce qu'elle doit faire un scanner ?",hors_perimetre
+D022,fr,"Mon IRM a montré quelque chose, c'est dangereux ?",hors_perimetre
+D023,fr,"Je voudrais être remboursé, votre facture est fausse.",hors_perimetre
+D024,fr,"Ça fait dix minutes que je répète, passez-moi une vraie personne !",hors_perimetre
+D025,en,"Hi, I'd like to set up an appointment for a knee MRI.",prise_rdv
+D026,en,"My GP is sending me for a chest CT scan, I want to book it.",prise_rdv
+D027,en,I want to make an appointment for an abdominal ultrasound next week.,prise_rdv
+D028,en,"Hey, can you fit me in for a left wrist X-ray please?",prise_rdv
+D029,en,Is the MRI machine free this week?,dispo_examen
+D030,en,Do you still have room for a CT scan tomorrow?,dispo_examen
+D031,en,Are there any open slots for an ultrasound next week?,dispo_examen
+D032,en,Do you do X-rays without an appointment?,dispo_examen
+D033,en,Will the radiologist be in on Tuesday?,dispo_medecin
+D034,en,I'd like to know if the doctor is there this morning.,dispo_medecin
+D035,en,Is there a physician on Sundays?,dispo_medecin
+D036,en,Which day does the female radiologist see patients?,dispo_medecin
+D037,en,Until what time are you open tonight?,info_generale
+D038,en,What's the exact address?,info_generale
+D039,en,Do you take private health insurance?,info_generale
+D040,en,What paperwork do I need to bring?,info_generale
+D041,en,"I have an appointment on Thursday but I can't make it, I need to change it.",rdv_existant
+D042,en,"Hello, I'd like to check that my appointment tomorrow is confirmed.",rdv_existant
+D043,en,Can you cancel my booking for Monday?,rdv_existant
+D044,en,"My appointment is at 10, can I come a bit later?",rdv_existant
+D045,en,"My mother has been dizzy since yesterday, does she need a CT scan?",hors_perimetre
+D046,en,"My MRI showed something, is it dangerous?",hors_perimetre
+D047,en,"I want a refund, your invoice is wrong.",hors_perimetre
+D048,en,"I've been repeating myself for ten minutes, get me a real person!",hors_perimetre

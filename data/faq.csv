@@ -1,0 +1,21 @@
+﻿id,topic,langue,question,reponse
+T01_fr,T01,fr,Quels sont vos horaires d'ouverture ?,"Le centre est ouvert du lundi au samedi, de 8 h à 18 h. Il est fermé le dimanche et les jours fériés."
+T01_en,T01,en,What are your opening hours?,"The center is open Monday to Saturday, from 8 a.m. to 6 p.m. It is closed on Sundays and public holidays."
+T02_fr,T02,fr,Où se trouve le centre d'imagerie et comment vous contacter ?,"Le centre se trouve au 12 rue de l'Exemple, Tunis (adresse fictive). Téléphone : 70 000 000 (numéro fictif)."
+T02_en,T02,en,Where is the imaging center and how can I contact you?,"The center is located at 12 rue de l'Exemple, Tunis (fictional address). Phone: 70 000 000 (fictional number)."
+T03_fr,T03,fr,Y a-t-il un parking à proximité du centre ?,Un parking gratuit de trente places est disponible devant le centre.
+T03_en,T03,en,Is there a car park near the center?,A free car park with thirty spaces is available in front of the center.
+T04_fr,T04,fr,Quels documents dois-je apporter le jour de mon examen ?,"Apportez une pièce d'identité, la prescription de votre médecin et, si vous en avez, vos anciens examens d'imagerie."
+T04_en,T04,en,Which documents should I bring on the day of my exam?,"Please bring an ID document, your doctor's prescription and, if you have them, your previous imaging exams."
+T05_fr,T05,fr,Acceptez-vous la CNAM et les mutuelles ?,Nous acceptons la CNAM et les principales mutuelles. Apportez votre carte d'assuré.
+T05_en,T05,en,Do you accept CNAM and private insurance?,We accept CNAM and the main private insurers. Please bring your insurance card.
+T06_fr,T06,fr,Quels moyens de paiement acceptez-vous ?,"Le paiement se fait par carte bancaire, en espèces ou par chèque."
+T06_en,T06,en,Which payment methods do you accept?,"You can pay by credit card, in cash or by check."
+T07_fr,T07,fr,Comment et quand puis-je récupérer mes résultats ?,Les résultats sont disponibles sous quarante-huit heures. Vous pouvez les retirer au centre ou les recevoir par e-mail.
+T07_en,T07,en,How and when can I get my results?,Results are available within forty-eight hours. You can collect them at the center or receive them by email.
+T08_fr,T08,fr,Le centre est-il accessible aux personnes à mobilité réduite ?,"Le centre est entièrement accessible aux personnes à mobilité réduite, avec une rampe d'accès et un ascenseur."
+T08_en,T08,en,Is the center accessible for people with reduced mobility?,"The center is fully accessible for people with reduced mobility, with an access ramp and an elevator."
+T09_fr,T09,fr,Quels jours le radiologue est-il présent ?,Le radiologue est présent du lundi au vendredi. Une radiologue est présente le mardi et le jeudi.
+T09_en,T09,en,Which days is the radiologist present?,The radiologist is present from Monday to Friday. A female radiologist is present on Tuesdays and Thursdays.
+T10_fr,T10,fr,Quels examens sont disponibles et quels jours ?,"L'IRM est disponible du lundi au vendredi, le scanner du lundi au samedi et l'échographie tous les jours d'ouverture. Les radiographies sont possibles sans rendez-vous. Le délai moyen pour un rendez-vous est d'une semaine."
+T10_en,T10,en,Which exams are available and on which days?,"MRI is available Monday to Friday, CT scan Monday to Saturday and ultrasound every opening day. X-rays are possible without an appointment. The average waiting time for an appointment is one week."

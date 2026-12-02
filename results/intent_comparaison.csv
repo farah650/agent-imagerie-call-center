@@ -1,0 +1,11 @@
+﻿methode,jeu,nb_phrases,accuracy,f1_macro,temps_ms_par_phrase,temps_traduction_ms
+xlmr_A_traduit,test,75,0.947,0.915,28.8,474.0
+xlmr_B_direct,test,75,0.933,0.929,36.2,0.0
+embeddings_lr,test,75,0.893,0.865,6.7,0.0
+regles,test,75,0.827,0.87,0.1,0.0
+tfidf_lr,test,75,0.813,0.698,0.3,0.0
+xlmr_B_direct,test_difficile,48,0.875,0.871,38.5,0.0
+embeddings_lr,test_difficile,48,0.854,0.852,5.8,0.0
+xlmr_A_traduit,test_difficile,48,0.833,0.803,24.4,474.0
+tfidf_lr,test_difficile,48,0.688,0.683,0.2,0.0
+regles,test_difficile,48,0.646,0.624,0.1,0.0

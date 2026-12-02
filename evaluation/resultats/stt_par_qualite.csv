@@ -1,0 +1,9 @@
+﻿moteur,taille,langue,bon,dégradé,inexploitable
+google,api,en,0.0,0.0,0.053
+google,api,fr,0.0,0.032,0.161
+whisper,base,en,0.02,0.035,0.194
+whisper,base,fr,0.084,0.399,1.009
+whisper,small,en,0.015,0.018,0.04
+whisper,small,fr,0.028,0.159,0.933
+whisper,tiny,en,0.049,0.062,0.327
+whisper,tiny,fr,0.239,0.942,1.0

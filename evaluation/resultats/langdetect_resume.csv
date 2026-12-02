@@ -1,0 +1,7 @@
+﻿detecteur,jeu,nb_textes,accuracy,acc_fr,acc_en,temps_ms_moyen
+langdetect,phrases,248,0.992,0.992,0.992,3.9
+langdetect,transcriptions,288,0.892,0.785,1.0,2.7
+langid,phrases,248,1.0,1.0,1.0,0.1
+langid,transcriptions,288,0.903,0.806,1.0,0.1
+xlm-roberta,phrases,248,1.0,1.0,1.0,44.6
+xlm-roberta,transcriptions,288,0.92,0.84,1.0,44.6

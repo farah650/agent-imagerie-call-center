@@ -1,0 +1,49 @@
+﻿id,langue,texte,intention
+S001,fr,Y a-t-il un créneau libre pour un scanner demain matin ?,dispo_examen
+S002,fr,"Quand pourrais-je passer une échographie, vous avez des disponibilités ?",dispo_examen
+S003,fr,Vous avez encore des places pour une mammographie vendredi ?,dispo_examen
+S004,fr,Est-ce possible de faire une radio aujourd'hui ?,dispo_examen
+S005,fr,Je voudrais savoir si l'IRM du genou est disponible la semaine prochaine.,dispo_examen
+S006,fr,Vous pouvez faire une densitométrie osseuse ce mois-ci ?,dispo_examen
+S007,en,Is there a free slot for a CT scan tomorrow morning?,dispo_examen
+S008,en,"When could I get an ultrasound, do you have any openings?",dispo_examen
+S009,en,Do you still have spots for a mammogram on Friday?,dispo_examen
+S010,en,Can I have an X-ray done today?,dispo_examen
+S011,en,I'd like to know if the knee MRI is available next week.,dispo_examen
+S012,en,Are you able to do a bone density scan this month?,dispo_examen
+S013,fr,Vous fermez à quelle heure le samedi ?,info_generale
+S014,fr,Je peux me garer où ?,info_generale
+S015,fr,Il faut apporter quoi le jour de l'examen ?,info_generale
+S016,fr,Vous acceptez quelles assurances ?,info_generale
+S017,fr,Combien de temps pour avoir les résultats ?,info_generale
+S018,fr,Le centre est-il adapté aux fauteuils roulants ?,info_generale
+S019,en,What time do you close on Saturdays?,info_generale
+S020,en,Where can I park?,info_generale
+S021,en,What should I bring on the day of the exam?,info_generale
+S022,en,Which insurance plans do you accept?,info_generale
+S023,en,How long do I wait for the results?,info_generale
+S024,en,Is the center suitable for wheelchairs?,info_generale
+S025,fr,Le docteur reçoit quels jours cette semaine ?,dispo_medecin
+S026,fr,Y a-t-il un radiologue disponible jeudi ?,dispo_medecin
+S027,fr,"Je voudrais voir une femme radiologue, quand est-elle là ?",dispo_medecin
+S028,fr,Le médecin est-il présent samedi matin ?,dispo_medecin
+S029,en,Which days does the doctor see patients this week?,dispo_medecin
+S030,en,Is a radiologist available on Thursday?,dispo_medecin
+S031,en,"I'd like to see a female radiologist, when is she in?",dispo_medecin
+S032,en,Is the doctor in on Saturday morning?,dispo_medecin
+S033,fr,Je dois annuler le rendez-vous que j'ai pris pour demain.,rdv_existant
+S034,fr,Pouvez-vous reporter mon examen de mercredi à vendredi ?,rdv_existant
+S035,fr,"J'ai réservé une IRM, je voudrais vérifier la date.",rdv_existant
+S036,fr,Je voudrais confirmer mon rendez-vous de lundi.,rdv_existant
+S037,en,I need to cancel the appointment I booked for tomorrow.,rdv_existant
+S038,en,Can you move my exam from Wednesday to Friday?,rdv_existant
+S039,en,I booked an MRI and I would like to check the date.,rdv_existant
+S040,en,I want to confirm my appointment on Monday.,rdv_existant
+S041,fr,Est-ce que mes résultats montrent quelque chose d'anormal ?,hors_perimetre
+S042,fr,"Je ressens une douleur au genou, que dois-je faire ?",hors_perimetre
+S043,fr,Je veux contester le montant de ma facture.,hors_perimetre
+S044,fr,Passez-moi un responsable immédiatement.,hors_perimetre
+S045,en,Do my results show anything abnormal?,hors_perimetre
+S046,en,"I feel pain in my knee, what should I do?",hors_perimetre
+S047,en,I want to dispute the amount on my invoice.,hors_perimetre
+S048,en,Put me through to a manager right away.,hors_perimetre

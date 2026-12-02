@@ -1,0 +1,373 @@
+﻿moteur,jeu,fr,reference,traduction,mod_ok,region_ok,side_ok
+marian,A,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.","Hello, I already have an appointment and I would like to move it.","Hello, I already have an appointment and I'd like to move it.",,,
+marian,A,Je veux annuler mon rendez-vous de jeudi.,I want to cancel my appointment on Thursday.,I want to cancel my Thursday date.,,,
+marian,A,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,Can you confirm the time of my appointment?,Can you confirm the time of my appointment?,,,
+marian,A,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?","I have an appointment tomorrow, can I move it to next week?","I have an appointment tomorrow, can I move it to next week?",,,
+marian,A,Je voudrais modifier la date de mon examen déjà réservé.,I would like to change the date of my booked exam.,I would like to change the date of my examination already reserved.,,,
+marian,A,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.","Hi, I have an appointment on Monday, what time exactly is it?","Hello, I have an appointment Monday, I would like to know exactly what time.",,,
+marian,A,"Je dois reporter mon rendez-vous, c'est possible ?","I need to reschedule my appointment, is that possible?","I have to postpone my appointment, is that possible?",,,
+marian,A,"J'ai réservé hier, je voudrais changer l'horaire.",I booked yesterday and I would like to change the time.,"I booked yesterday, I'd like to change the schedule.",,,
+marian,A,Quels sont vos horaires d'ouverture ?,What are your opening hours?,What are your opening hours?,,,
+marian,A,Où se trouve le centre d'imagerie ?,Where is the imaging center located?,Where's the imaging center?,,,
+marian,A,Est-ce qu'il y a un parking près du centre ?,Is there a parking lot near the center?,Is there a parking lot near the center?,,,
+marian,A,Quels documents dois-je apporter le jour de l'examen ?,Which documents should I bring on the day of the exam?,What documents should I bring on the day of the examination?,,,
+marian,A,Acceptez-vous la carte CNAM ?,Do you accept CNAM insurance?,Do you accept the CNAM card?,,,
+marian,A,Est-ce que je dois apporter ma prescription ?,Do I need to bring my prescription?,Do I have to bring my prescription?,,,
+marian,A,Quel est le numéro de téléphone du centre ?,What is the phone number of the center?,What's the center's phone number?,,,
+marian,A,Comment puis-je récupérer mes résultats ?,How can I collect my results?,How can I recover my results?,,,
+marian,A,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,Is the center accessible for people with reduced mobility?,Is the centre accessible to people with reduced mobility?,,,
+marian,A,Acceptez-vous le paiement par carte bancaire ?,Do you accept credit card payments?,Do you accept payment by credit card?,,,
+marian,A,Est-ce que le docteur est disponible demain ?,Is the doctor available tomorrow?,Is the doctor available tomorrow?,,,
+marian,A,Je voudrais savoir quand le radiologue est présent cette semaine.,I would like to know when the radiologist is in this week.,I'd like to know when the radiologist is here this week.,,,
+marian,A,Y a-t-il une femme radiologue au centre ?,Is there a female radiologist at the center?,Is there a woman radiologist in the center?,,,
+marian,A,Le médecin est-il disponible lundi matin ?,Is the doctor available on Monday morning?,Is the doctor available Monday morning?,,,
+marian,A,Quels sont les jours de présence du radiologue ?,Which days is the radiologist present?,What are the days of the radiologist's presence?,,,
+marian,A,Est-ce que je peux voir le médecin aujourd'hui ?,Can I see the doctor today?,Can I see the doctor today?,,,
+marian,A,Le docteur reçoit-il le samedi ?,Does the doctor see patients on Saturday?,Does the doctor get on Saturdays?,,,
+marian,A,Pouvez-vous me dire quand le radiologue est disponible ?,Can you tell me when the radiologist is available?,Can you tell me when the radiologist is available?,,,
+marian,A,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?","I have had severe chest pain since this morning, is it serious?","I've had a lot of chest pain since this morning, is it serious?",,,
+marian,A,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,Is my exam really necessary for my problem?,Is my exam really necessary for my problem?,,,
+marian,A,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?","What is the result of my CT scan, should I be worried?","What's the result of my scanner, is that disturbing?",,,
+marian,A,Je voudrais parler à un médecin de mon traitement.,I would like to talk to a doctor about my treatment.,I'd like to talk to a doctor about my treatment.,,,
+marian,A,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,Can you tell me if I should take my medication before the exam?,Can you tell me if I have to take my medication before the exam?,,,
+marian,A,J'ai une réclamation à faire concernant ma facture.,I have a complaint about my invoice.,I have a complaint to make about my bill.,,,
+marian,A,Je veux parler à un responsable.,I want to speak to a manager.,I want to talk to someone in charge.,,,
+marian,A,Est-ce que je peux avoir un avis sur ma radio ?,Can I get an opinion on my X-ray?,Can I get an opinion on my radio?,,,
+marian,A,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?","I don't feel well, should I go to the emergency room?","I don't feel well, do I have to go to the E.R.?",,,
+marian,A,Pouvez-vous interpréter mes résultats d'IRM ?,Can you interpret my MRI results?,Can you interpret my MRI results?,,,
+marian,A,"Vous ne comprenez rien, je vous ai déjà dit trois fois !","You don't understand anything, I already told you three times!","You don't understand anything, I've told you three times already!",,,
+marian,A,"C'est n'importe quoi, passez-moi quelqu'un de réel !","This is ridiculous, give me a real person!","That's bullshit, give me someone real!",,,
+marian,A,J'en ai marre de répéter la même chose à cette machine.,I'm tired of repeating the same thing to this machine.,I'm tired of repeating the same thing to this machine.,,,
+marian,A,"Ce système est nul, je veux un humain tout de suite !","This system is terrible, I want a human right now!","This system sucks, I want a human right now!",,,
+marian,A,"Vous êtes inutile, ça ne marche jamais !","You are useless, it never works!","You're useless, it never works!",,,
+marian,A,"Je perds mon temps avec ce robot, passez-moi un agent.","I'm wasting my time with this robot, give me an agent.",I'm wasting my time with this robot. Give me an agent.,,,
+marian,A,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !","That's enough, I have already repeated myself several times, this is unbearable!","That's enough, I've already repeated several times, it's unbearable!",,,
+marian,A,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !","Stop asking me the same questions, this is ridiculously slow!","Stop asking me the same questions, it's ridiculously slow!",,,
+marian,B,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",,"Hello, I'd like to make an appointment for an ultrasound of the wrist, right side.",True,True,True
+marian,B,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",,Can I book a leg radio on the right side next week?,False,False,True
+marian,B,"Salut, j'ai besoin de passer une radio du crâne.",,"Hey, I need a skull radio.",False,True,True
+marian,B,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",,"Can I book a wrist scanner, left side with injection next week?",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",,"Hello, I wish for an appointment for a hip scanner, left side with injection as soon as possible.",True,True,True
+marian,B,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",,"Hi, I need a knee scan on the left side.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for a rib radio, left side, please.",False,False,True
+marian,B,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",,"Hi, I need to run a radio on the forearm, right side.",False,True,True
+marian,B,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",,"Hi, I need a bone densitometry of the hips.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the pelvis, please.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for an ankle radio, right side as soon as possible.",False,True,True
+marian,B,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",,"Hi, I need an ultrasound of the veins of the lower limbs, right side.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",,"Hello, I want an appointment for an MRI of the ankle, left side as soon as possible.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",,"Hello, I wish for an appointment for a uterus and tube radio as soon as possible.",False,False,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",,"Hello, I wish for an appointment for a sinus radio as soon as possible.",False,True,True
+marian,B,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",,"Hello, I'd like to make an appointment for a radio on the left side.",False,False,True
+marian,B,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a shoulder scanner, right side, I want an appointment.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for a knee scanner, right side as soon as possible.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",,"I'm looking for an appointment for a heart MRI with an injection, please.",True,True,True
+marian,B,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",,"My doctor prescribed me an ultrasound of the shoulder, left side, I want an appointment.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for a knee arthroscanner, right side as soon as possible.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the kidneys, please.",True,True,True
+marian,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",,"I'm looking for an appointment for a lumbar spine scanner with injection, please.",True,True,True
+marian,B,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder arthro-mRI on the left side next week?,True,True,True
+marian,B,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",,"Can I book a hip MRI, right side with injection next week?",True,True,True
+marian,B,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",,"Hi, I need to pass a shoulder scanner, right side with injection.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",,"Hello, I wish for an MRI of the wrist, right side as soon as possible.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",,"Hello, I wish an appointment for an ultrasound of the veins of the lower limbs, left side as soon as possible.",True,True,True
+marian,B,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a wrist scanner, right side, I want an appointment.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",,"I'm looking for an appointment for an abdominal radio, please.",False,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",,"Hello, I wish for an appointment for a sine scanner with injection as soon as possible.",True,False,True
+marian,B,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",,"Hi, I need to pass a bone densitometry of the lumbar column.",True,False,True
+marian,B,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",,"Hello, I'd like to make an appointment for an MRI of the dorsal spine with injection.",True,False,True
+marian,B,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for a knee ultrasound, left side, please.",True,True,True
+marian,B,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",,"Hello, I'd like to make an appointment for a sinus scanner.",True,True,True
+marian,B,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",,"Hi, I need to pass a breast mammogram on the right side.",True,True,True
+marian,B,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,,Can I book a dorsal spine MRI next week?,True,False,True
+marian,B,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",,"Hi, I need an arthro-mRI from the hip, left side.",True,True,True
+marian,B,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",,"Hello, I would like to make an appointment for a breast mammography (tomosynthesis) on both sides.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",,"I'm looking for an appointment for a shoulder MRI, left side with injection, please.",True,True,True
+marian,B,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a radio on my foot, right side, I want an appointment.",False,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",,"Hello, I wish for an appointment for an MRI of the abdomen with injection as soon as possible.",True,True,True
+marian,B,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",,"Hi, I need an MRI from the lumbar spine.",True,True,True
+marian,B,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",,"I'm looking for an appointment for an ankle scanner, right side, please.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",,"Hello, I wish for an appointment for a wrist radio, left side as soon as possible.",False,True,True
+marian,B,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",,"Can I book an MRI of the elbow, left side with injection next week?",True,True,True
+marian,B,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",,"Can I book a breast MRI, right side with injection next week?",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",,"Hello, I wish for an appointment for an arm radio, left side as soon as possible.",False,False,True
+marian,B,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder MRI on the left side next week?,True,True,True
+marian,B,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",,"I'm looking for an appointment for a knee radio, right side, please.",False,True,True
+marian,B,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",,"Hey, I need to run a elbow scan on the right side.",True,True,True
+marian,B,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",,"I'm looking for an appointment for an MRI of the pelvis, please.",True,True,True
+marian,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",,"I'm looking for an appointment for a lumbar spine scanner, please.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",,"Hello, I wish for an appointment for a hip radio, left side as soon as possible.",False,True,True
+marian,B,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",,"My doctor prescribed me an ultrasound of the thyroid, I want an appointment.",True,True,True
+marian,B,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed me a knee scanner, left side with injection, I want an appointment.",True,True,True
+marian,B,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",,"Hi, I need to go through an elbow scanner, left side with injection.",True,True,True
+marian,B,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",,"Hello, I want an appointment for a breast MRI, left side with injection as soon as possible.",True,True,True
+marian,B,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed me an MRI of the ankle, left side with injection, I want an appointment.",True,True,True
+marian,B,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",,Can I book a left-hand thigh radio next week?,False,True,True
+marian,B,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",,"Do you have any availability for a hip scanner, left side with injection this week?",True,True,True
+marian,B,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",,"Do you have any availability for a hand MRI, left side with injection this week?",True,True,True
+marian,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",,"Do you have any availability for hip MRI, left side this week?",True,True,True
+marian,B,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,,Is a back-to-back spine scanner with injection possible tomorrow?,True,False,True
+marian,B,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",,Do you have any availability for a foot radio on the right side this week?,False,True,True
+marian,B,"Est-ce que une mammographie du sein, côté droite est possible demain ?",,Is breast mammography possible on the right side tomorrow?,True,True,True
+marian,B,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",,"Do you have any availability for an MRI of the ankle, right side this week?",True,True,True
+marian,B,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,,When's the next free slot for an MRI of the abdomen?,True,True,True
+marian,B,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",,"Is an MRI of the ankle, left side possible tomorrow?",True,True,True
+marian,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",,"Do you have any availability for hip MRI, left side with injection this week?",True,True,True
+marian,B,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",,"Are you doing an MRI of the elbow, right side with an injection in your home?",True,True,True
+marian,B,"Est-ce que une radio du coude, côté gauche est possible demain ?",,"Is a radio on the elbow, left side possible tomorrow?",False,True,True
+marian,B,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,,Are you doing a bone densitometry of the lumbar column in your home?,True,False,True
+marian,B,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",,Are you doing a breast mammogram on your left side at home?,True,True,True
+marian,B,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",,Are you doing an ultrasound of your ankle on the right side of your house?,True,True,True
+marian,B,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",,"Are you doing a radio on the forearm, on the left side of your house?",False,True,True
+marian,B,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",,Do you have any availability for a shoulder radio on the left side this week?,False,True,True
+marian,B,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",,"Do you have any availability for knee MRI, right side with injection this week?",True,True,True
+marian,B,Est-ce que une IRM du rachis dorsal est possible demain ?,,Is an MRI of the dorsal spine possible tomorrow?,True,False,True
+marian,B,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",,Is a left-hand leg radio possible tomorrow?,False,False,True
+marian_norm,A,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.","Hello, I already have an appointment and I would like to move it.","Hello, I already have an appointment and I'd like to move it.",,,
+marian_norm,A,Je veux annuler mon rendez-vous de jeudi.,I want to cancel my appointment on Thursday.,I want to cancel my Thursday date.,,,
+marian_norm,A,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,Can you confirm the time of my appointment?,Can you confirm the time of my appointment?,,,
+marian_norm,A,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?","I have an appointment tomorrow, can I move it to next week?","I have an appointment tomorrow, can I move it to next week?",,,
+marian_norm,A,Je voudrais modifier la date de mon examen déjà réservé.,I would like to change the date of my booked exam.,I would like to change the date of my examination already reserved.,,,
+marian_norm,A,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.","Hi, I have an appointment on Monday, what time exactly is it?","Hello, I have an appointment Monday, I would like to know exactly what time.",,,
+marian_norm,A,"Je dois reporter mon rendez-vous, c'est possible ?","I need to reschedule my appointment, is that possible?","I have to postpone my appointment, is that possible?",,,
+marian_norm,A,"J'ai réservé hier, je voudrais changer l'horaire.",I booked yesterday and I would like to change the time.,"I booked yesterday, I'd like to change the schedule.",,,
+marian_norm,A,Quels sont vos horaires d'ouverture ?,What are your opening hours?,What are your opening hours?,,,
+marian_norm,A,Où se trouve le centre d'imagerie ?,Where is the imaging center located?,Where's the imaging center?,,,
+marian_norm,A,Est-ce qu'il y a un parking près du centre ?,Is there a parking lot near the center?,Is there a parking lot near the center?,,,
+marian_norm,A,Quels documents dois-je apporter le jour de l'examen ?,Which documents should I bring on the day of the exam?,What documents should I bring on the day of the examination?,,,
+marian_norm,A,Acceptez-vous la carte CNAM ?,Do you accept CNAM insurance?,Do you accept the CNAM card?,,,
+marian_norm,A,Est-ce que je dois apporter ma prescription ?,Do I need to bring my prescription?,Do I have to bring my prescription?,,,
+marian_norm,A,Quel est le numéro de téléphone du centre ?,What is the phone number of the center?,What's the center's phone number?,,,
+marian_norm,A,Comment puis-je récupérer mes résultats ?,How can I collect my results?,How can I recover my results?,,,
+marian_norm,A,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,Is the center accessible for people with reduced mobility?,Is the centre accessible to people with reduced mobility?,,,
+marian_norm,A,Acceptez-vous le paiement par carte bancaire ?,Do you accept credit card payments?,Do you accept payment by credit card?,,,
+marian_norm,A,Est-ce que le docteur est disponible demain ?,Is the doctor available tomorrow?,Is the doctor available tomorrow?,,,
+marian_norm,A,Je voudrais savoir quand le radiologue est présent cette semaine.,I would like to know when the radiologist is in this week.,I'd like to know when the radiologist is here this week.,,,
+marian_norm,A,Y a-t-il une femme radiologue au centre ?,Is there a female radiologist at the center?,Is there a woman radiologist in the center?,,,
+marian_norm,A,Le médecin est-il disponible lundi matin ?,Is the doctor available on Monday morning?,Is the doctor available Monday morning?,,,
+marian_norm,A,Quels sont les jours de présence du radiologue ?,Which days is the radiologist present?,What are the days of the radiologist's presence?,,,
+marian_norm,A,Est-ce que je peux voir le médecin aujourd'hui ?,Can I see the doctor today?,Can I see the doctor today?,,,
+marian_norm,A,Le docteur reçoit-il le samedi ?,Does the doctor see patients on Saturday?,Does the doctor get on Saturdays?,,,
+marian_norm,A,Pouvez-vous me dire quand le radiologue est disponible ?,Can you tell me when the radiologist is available?,Can you tell me when the radiologist is available?,,,
+marian_norm,A,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?","I have had severe chest pain since this morning, is it serious?","I've had a lot of chest pain since this morning, is it serious?",,,
+marian_norm,A,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,Is my exam really necessary for my problem?,Is my exam really necessary for my problem?,,,
+marian_norm,A,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?","What is the result of my CT scan, should I be worried?","What's the result of my scanner, is that disturbing?",,,
+marian_norm,A,Je voudrais parler à un médecin de mon traitement.,I would like to talk to a doctor about my treatment.,I'd like to talk to a doctor about my treatment.,,,
+marian_norm,A,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,Can you tell me if I should take my medication before the exam?,Can you tell me if I have to take my medication before the exam?,,,
+marian_norm,A,J'ai une réclamation à faire concernant ma facture.,I have a complaint about my invoice.,I have a complaint to make about my bill.,,,
+marian_norm,A,Je veux parler à un responsable.,I want to speak to a manager.,I want to talk to someone in charge.,,,
+marian_norm,A,Est-ce que je peux avoir un avis sur ma radio ?,Can I get an opinion on my X-ray?,Can I get an opinion on my x-ray?,,,
+marian_norm,A,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?","I don't feel well, should I go to the emergency room?","I don't feel well, do I have to go to the E.R.?",,,
+marian_norm,A,Pouvez-vous interpréter mes résultats d'IRM ?,Can you interpret my MRI results?,Can you interpret my MRI results?,,,
+marian_norm,A,"Vous ne comprenez rien, je vous ai déjà dit trois fois !","You don't understand anything, I already told you three times!","You don't understand anything, I've told you three times already!",,,
+marian_norm,A,"C'est n'importe quoi, passez-moi quelqu'un de réel !","This is ridiculous, give me a real person!","That's bullshit, give me someone real!",,,
+marian_norm,A,J'en ai marre de répéter la même chose à cette machine.,I'm tired of repeating the same thing to this machine.,I'm tired of repeating the same thing to this machine.,,,
+marian_norm,A,"Ce système est nul, je veux un humain tout de suite !","This system is terrible, I want a human right now!","This system sucks, I want a human right now!",,,
+marian_norm,A,"Vous êtes inutile, ça ne marche jamais !","You are useless, it never works!","You're useless, it never works!",,,
+marian_norm,A,"Je perds mon temps avec ce robot, passez-moi un agent.","I'm wasting my time with this robot, give me an agent.",I'm wasting my time with this robot. Give me an agent.,,,
+marian_norm,A,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !","That's enough, I have already repeated myself several times, this is unbearable!","That's enough, I've already repeated several times, it's unbearable!",,,
+marian_norm,A,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !","Stop asking me the same questions, this is ridiculously slow!","Stop asking me the same questions, it's ridiculously slow!",,,
+marian_norm,B,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",,"Hello, I'd like to make an appointment for an ultrasound of the wrist, right side.",True,True,True
+marian_norm,B,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",,Can I book an X-ray of the leg on the right side next week?,True,False,True
+marian_norm,B,"Salut, j'ai besoin de passer une radio du crâne.",,"Hi, I need a X-ray of the skull.",True,True,True
+marian_norm,B,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",,"Can I book a wrist scanner, left side with injection next week?",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",,"Hello, I wish for an appointment for a hip scanner, left side with injection as soon as possible.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",,"Hi, I need a knee scan on the left side.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for a X-ray of the ribs, left side, please.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",,"Hi, I need a radiograph from the forearm, right side.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",,"Hi, I need a bone densitometry of the hips.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the pelvis, please.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for an x-ray of the ankle, right side as soon as possible.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",,"Hi, I need an ultrasound of the veins of the lower limbs, right side.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",,"Hello, I want an appointment for an MRI of the ankle, left side as soon as possible.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",,"Hello, I wish you an appointment for an X-ray of the uterus and the tubes as soon as possible.",True,False,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",,"Hello, I wish you an appointment for an X-ray of the sinuses as soon as possible.",True,True,True
+marian_norm,B,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",,"Hello, I'd like to make an appointment for an X-ray on the left side.",True,False,True
+marian_norm,B,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a shoulder scanner, right side, I want an appointment.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for a knee scanner, right side as soon as possible.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",,"I'm looking for an appointment for a heart MRI with an injection, please.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",,"My doctor prescribed me an ultrasound of the shoulder, left side, I want an appointment.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",,"Hello, I wish for an appointment for a knee arthroscanner, right side as soon as possible.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the kidneys, please.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",,"I'm looking for an appointment for a lumbar spine scanner with injection, please.",True,True,True
+marian_norm,B,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder arthro-mRI on the left side next week?,True,True,True
+marian_norm,B,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",,"Can I book a hip MRI, right side with injection next week?",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",,"Hi, I need to pass a shoulder scanner, right side with injection.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",,"Hello, I wish for an MRI of the wrist, right side as soon as possible.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",,"Hello, I wish an appointment for an ultrasound of the veins of the lower limbs, left side as soon as possible.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a wrist scanner, right side, I want an appointment.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",,"I'm looking for an appointment for an X-ray of the abdomen, please.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",,"Hello, I wish for an appointment for a sine scanner with injection as soon as possible.",True,False,True
+marian_norm,B,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",,"Hi, I need to pass a bone densitometry of the lumbar column.",True,False,True
+marian_norm,B,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",,"Hello, I'd like to make an appointment for an MRI of the dorsal spine with injection.",True,False,True
+marian_norm,B,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for a knee ultrasound, left side, please.",True,True,True
+marian_norm,B,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",,"Hello, I'd like to make an appointment for a sinus scanner.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",,"Hi, I need to pass a breast mammogram on the right side.",True,True,True
+marian_norm,B,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,,Can I book a dorsal spine MRI next week?,True,False,True
+marian_norm,B,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",,"Hi, I need an arthro-mRI from the hip, left side.",True,True,True
+marian_norm,B,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",,"Hello, I would like to make an appointment for a breast mammography (tomosynthesis) on both sides.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",,"I'm looking for an appointment for a shoulder MRI, left side with injection, please.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",,"My doctor prescribed me a X-ray of my foot, right side, I want an appointment.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",,"Hello, I wish for an appointment for an MRI of the abdomen with injection as soon as possible.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",,"Hi, I need an MRI from the lumbar spine.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",,"I'm looking for an appointment for an ankle scanner, right side, please.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",,"Hello, I want an appointment for an X-ray of the wrist, left side as soon as possible.",True,True,True
+marian_norm,B,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",,"Can I book an MRI of the elbow, left side with injection next week?",True,True,True
+marian_norm,B,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",,"Can I book a breast MRI, right side with injection next week?",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",,"Hello, I wish for an appointment for an X-ray of the arm, left side as soon as possible.",True,False,True
+marian_norm,B,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder MRI on the left side next week?,True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",,"I'm looking for an appointment for a knee x-ray, right side, please.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",,"Hey, I need to run a elbow scan on the right side.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",,"I'm looking for an appointment for an MRI of the pelvis, please.",True,True,True
+marian_norm,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",,"I'm looking for an appointment for a lumbar spine scanner, please.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",,"Hello, I wish for an appointment for a hip X-ray, left side as soon as possible.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",,"My doctor prescribed me an ultrasound of the thyroid, I want an appointment.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed me a knee scanner, left side with injection, I want an appointment.",True,True,True
+marian_norm,B,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",,"Hi, I need to go through an elbow scanner, left side with injection.",True,True,True
+marian_norm,B,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",,"Hello, I want an appointment for a breast MRI, left side with injection as soon as possible.",True,True,True
+marian_norm,B,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed me an MRI of the ankle, left side with injection, I want an appointment.",True,True,True
+marian_norm,B,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",,Can I book an X-ray of the thigh on the left side next week?,True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",,"Do you have any availability for a hip scanner, left side with injection this week?",True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",,"Do you have any availability for a hand MRI, left side with injection this week?",True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",,"Do you have any availability for hip MRI, left side this week?",True,True,True
+marian_norm,B,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,,Is a back-to-back spine scanner with injection possible tomorrow?,True,False,True
+marian_norm,B,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",,"Do you have any availability for a foot x-ray, right side this week?",True,True,True
+marian_norm,B,"Est-ce que une mammographie du sein, côté droite est possible demain ?",,Is breast mammography possible on the right side tomorrow?,True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",,"Do you have any availability for an MRI of the ankle, right side this week?",True,True,True
+marian_norm,B,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,,When's the next free slot for an MRI of the abdomen?,True,True,True
+marian_norm,B,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",,"Is an MRI of the ankle, left side possible tomorrow?",True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",,"Do you have any availability for hip MRI, left side with injection this week?",True,True,True
+marian_norm,B,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",,"Are you doing an MRI of the elbow, right side with an injection in your home?",True,True,True
+marian_norm,B,"Est-ce que une radio du coude, côté gauche est possible demain ?",,"Is an X-ray of the elbow, left side possible tomorrow?",True,True,True
+marian_norm,B,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,,Are you doing a bone densitometry of the lumbar column in your home?,True,False,True
+marian_norm,B,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",,Are you doing a breast mammogram on your left side at home?,True,True,True
+marian_norm,B,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",,Are you doing an ultrasound of your ankle on the right side of your house?,True,True,True
+marian_norm,B,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",,"Are you doing an x-ray of the forearm, left side of your house?",True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",,Do you have any availability for a shoulder x-ray on the left side this week?,True,True,True
+marian_norm,B,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",,"Do you have any availability for knee MRI, right side with injection this week?",True,True,True
+marian_norm,B,Est-ce que une IRM du rachis dorsal est possible demain ?,,Is an MRI of the dorsal spine possible tomorrow?,True,False,True
+marian_norm,B,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",,"Is an X-ray of the leg, left side possible tomorrow?",True,False,True
+nllb,A,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.","Hello, I already have an appointment and I would like to move it.","Hello, I already have an appointment and I'd like to move it.",,,
+nllb,A,Je veux annuler mon rendez-vous de jeudi.,I want to cancel my appointment on Thursday.,I want to cancel my appointment on Thursday.,,,
+nllb,A,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,Can you confirm the time of my appointment?,Can you confirm the time of my appointment?,,,
+nllb,A,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?","I have an appointment tomorrow, can I move it to next week?","I have an appointment tomorrow, can I postpone it to next week?",,,
+nllb,A,Je voudrais modifier la date de mon examen déjà réservé.,I would like to change the date of my booked exam.,I'd like to change the date of my already booked exam.,,,
+nllb,A,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.","Hi, I have an appointment on Monday, what time exactly is it?","Hello, I have an appointment on Monday, I'd like to know what time exactly.",,,
+nllb,A,"Je dois reporter mon rendez-vous, c'est possible ?","I need to reschedule my appointment, is that possible?","I have to postpone my appointment, is it possible?",,,
+nllb,A,"J'ai réservé hier, je voudrais changer l'horaire.",I booked yesterday and I would like to change the time.,"I booked yesterday, I'd like to change the schedule.",,,
+nllb,A,Quels sont vos horaires d'ouverture ?,What are your opening hours?,What are your opening hours?,,,
+nllb,A,Où se trouve le centre d'imagerie ?,Where is the imaging center located?,Where's the imaging center?,,,
+nllb,A,Est-ce qu'il y a un parking près du centre ?,Is there a parking lot near the center?,Is there a parking lot near the center?,,,
+nllb,A,Quels documents dois-je apporter le jour de l'examen ?,Which documents should I bring on the day of the exam?,What documents do I have to bring on the day of the exam?,,,
+nllb,A,Acceptez-vous la carte CNAM ?,Do you accept CNAM insurance?,Do you accept the CNAM card?,,,
+nllb,A,Est-ce que je dois apporter ma prescription ?,Do I need to bring my prescription?,Do I have to bring my prescription?,,,
+nllb,A,Quel est le numéro de téléphone du centre ?,What is the phone number of the center?,What's the center's phone number?,,,
+nllb,A,Comment puis-je récupérer mes résultats ?,How can I collect my results?,How can I get my results back?,,,
+nllb,A,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,Is the center accessible for people with reduced mobility?,Is the centre accessible to people with reduced mobility?,,,
+nllb,A,Acceptez-vous le paiement par carte bancaire ?,Do you accept credit card payments?,Do you accept payment by bank card?,,,
+nllb,A,Est-ce que le docteur est disponible demain ?,Is the doctor available tomorrow?,Is the doctor available tomorrow?,,,
+nllb,A,Je voudrais savoir quand le radiologue est présent cette semaine.,I would like to know when the radiologist is in this week.,I'd like to know when the radiologist is present this week.,,,
+nllb,A,Y a-t-il une femme radiologue au centre ?,Is there a female radiologist at the center?,Is there a female radiologist in the center?,,,
+nllb,A,Le médecin est-il disponible lundi matin ?,Is the doctor available on Monday morning?,Is the doctor available Monday morning?,,,
+nllb,A,Quels sont les jours de présence du radiologue ?,Which days is the radiologist present?,What are the days of the radiologist 's visit ?,,,
+nllb,A,Est-ce que je peux voir le médecin aujourd'hui ?,Can I see the doctor today?,Can I see the doctor today?,,,
+nllb,A,Le docteur reçoit-il le samedi ?,Does the doctor see patients on Saturday?,Is the doctor on Saturday?,,,
+nllb,A,Pouvez-vous me dire quand le radiologue est disponible ?,Can you tell me when the radiologist is available?,Can you tell me when the radiologist is available?,,,
+nllb,A,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?","I have had severe chest pain since this morning, is it serious?","I've had a lot of chest pain since this morning, is it serious?",,,
+nllb,A,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,Is my exam really necessary for my problem?,Is my examination really necessary for my problem?,,,
+nllb,A,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?","What is the result of my CT scan, should I be worried?","What's the result of my scanner, is it worrying?",,,
+nllb,A,Je voudrais parler à un médecin de mon traitement.,I would like to talk to a doctor about my treatment.,I'd like to talk to a doctor about my treatment.,,,
+nllb,A,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,Can you tell me if I should take my medication before the exam?,Can you tell me if I should take my medication before the exam?,,,
+nllb,A,J'ai une réclamation à faire concernant ma facture.,I have a complaint about my invoice.,I have a claim to make regarding my bill.,,,
+nllb,A,Je veux parler à un responsable.,I want to speak to a manager.,I want to talk to someone in charge.,,,
+nllb,A,Est-ce que je peux avoir un avis sur ma radio ?,Can I get an opinion on my X-ray?,Can I have an opinion on my radio?,,,
+nllb,A,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?","I don't feel well, should I go to the emergency room?",I'm not feeling well. Do I have to go to the emergency room?,,,
+nllb,A,Pouvez-vous interpréter mes résultats d'IRM ?,Can you interpret my MRI results?,Can you interpret my MRI results?,,,
+nllb,A,"Vous ne comprenez rien, je vous ai déjà dit trois fois !","You don't understand anything, I already told you three times!",You don't understand. I've already told you three times.,,,
+nllb,A,"C'est n'importe quoi, passez-moi quelqu'un de réel !","This is ridiculous, give me a real person!","That's crazy, give me a real one!",,,
+nllb,A,J'en ai marre de répéter la même chose à cette machine.,I'm tired of repeating the same thing to this machine.,I'm tired of repeating the same thing to this machine.,,,
+nllb,A,"Ce système est nul, je veux un humain tout de suite !","This system is terrible, I want a human right now!","This system sucks, I want a human right now!",,,
+nllb,A,"Vous êtes inutile, ça ne marche jamais !","You are useless, it never works!","You're useless, it never works!",,,
+nllb,A,"Je perds mon temps avec ce robot, passez-moi un agent.","I'm wasting my time with this robot, give me an agent.",I'm wasting my time with this robot. Give me an agent.,,,
+nllb,A,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !","That's enough, I have already repeated myself several times, this is unbearable!","That's enough, I've said it many times, it's unbearable!",,,
+nllb,A,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !","Stop asking me the same questions, this is ridiculously slow!","Stop asking me the same questions, it's ridiculously slow!",,,
+nllb,B,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",,"Hi, I'd like to make an appointment for an ultrasound of the wrist on the right side.",True,True,True
+nllb,B,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",,Can I book a leg radio on the right side next week?,False,False,True
+nllb,B,"Salut, j'ai besoin de passer une radio du crâne.",,"Hi, I need to get a head radio.",False,False,True
+nllb,B,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",,Can I reserve a wrist scanner on the left side with injection next week?,True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",,"Hi, I'd like an appointment for a hip scan, left side with injection as soon as possible.",True,True,True
+nllb,B,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",,"Hi, I need to run a knee scan on the left side.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for a coastal radio station on the left, please.",False,False,True
+nllb,B,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",,"Hi, I need to get a radio on the right side of the forearm.",False,True,True
+nllb,B,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",,"Hi, I need to do a bone density scan of the hips.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the pelvis, please.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",,"Hello, I'd like to make an appointment for an ankle radio on the right side as soon as possible.",False,True,True
+nllb,B,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",,"Hi, I need an ultrasound of the veins of the lower limbs on the right side.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",,"Hi, I'd like an appointment for an MRI of the ankle on the left side as soon as possible.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",,"Hi, I'd like an appointment for a womb and fallopian tube radio as soon as possible.",False,False,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",,"Hi, I'd like an appointment for a sinus radio as soon as possible.",False,True,True
+nllb,B,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",,"Hi, I'd like to make an appointment for a foot radio on the left side.",False,True,True
+nllb,B,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",,"My doctor prescribed a shoulder scanner on the right side, I want an appointment.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",,"Hi, I'd like an appointment for a knee scan on the right side as soon as possible.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",,"I'm looking for an appointment for a heart MRI with injection, please.",True,True,True
+nllb,B,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",,"My doctor prescribed an ultrasound of my shoulder, left side, I want an appointment.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",,"Hi, I'd like an appointment for a knee arthroscanner on the right side as soon as possible.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",,"I'm looking for an appointment for a kidney ultrasound, please.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",,"I'm looking for an appointment for an injectable lumbar spine scan, please.",True,True,True
+nllb,B,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder arthroscopy on the left side next week?,True,True,True
+nllb,B,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",,Can I reserve a right hip MRI with injection next week?,True,True,True
+nllb,B,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",,"Hi, I need to run a shoulder scan, right side with injection.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",,"Hi, I want an appointment for a wrist MRI on the right side as soon as possible.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",,"Hello, I'd like an appointment for an ultrasound of the veins of the lower limbs on the left side as soon as possible.",True,True,True
+nllb,B,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",,"My doctor prescribed a wrist scanner on the right side, I want an appointment.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",,"I'm looking for an appointment for an abdominal radio, please.",False,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",,"Hi, I'd like an appointment for a sinus scan with injection as soon as possible.",True,True,True
+nllb,B,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",,"Hi, I need to do a bone density scan of the lumbar spine.",True,True,True
+nllb,B,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",,"Hi, I'd like to make an appointment for a spinal cord MRI with injection.",True,False,True
+nllb,B,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",,"I'm looking for an appointment for an ultrasound of the knee, left side, please.",True,True,True
+nllb,B,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",,"Hi, I'd like to make an appointment for a sinus scan.",True,True,True
+nllb,B,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",,"Hi, I need to get a breast mammogram on the right side.",True,True,True
+nllb,B,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,,Can I book an MRI of the spinal cord next week?,True,False,True
+nllb,B,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",,"Hi, I need an MRI of the hip on the left side.",False,True,True
+nllb,B,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",,"Hi, I'd like to make an appointment for a mammogram on both sides.",True,False,True
+nllb,B,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",,"I'm looking for an appointment for a shoulder MRI, left side with injection, please.",True,True,True
+nllb,B,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",,"My doctor prescribed a foot radio on the right side, I want an appointment.",False,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",,"Hi, I'd like an appointment for an abdominal MRI with injection as soon as possible.",True,True,True
+nllb,B,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",,"Hi, I need an MRI of the lumbar spine.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",,"I'm looking for an appointment for an ankle scanner, right side, please.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",,"Hi, I'd like an appointment for a wrist radio on the left side as soon as possible.",False,True,True
+nllb,B,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",,"Can I reserve an MRI of the elbow, left side with injection next week?",True,True,True
+nllb,B,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",,Can I book a right-side chest MRI with injection next week?,True,False,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",,"Hello, I'd like to make an appointment for an arm radio on the left side as soon as possible.",False,False,True
+nllb,B,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",,Can I book a shoulder MRI on the left side next week?,True,True,True
+nllb,B,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",,"I'm looking for an appointment for a knee radio, right side, please.",False,True,True
+nllb,B,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",,"Hi, I need to run an elbow scan on the right side.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",,"I'm looking for an appointment for a pelvic MRI, please.",True,True,True
+nllb,B,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",,"I'm looking for an appointment for a lumbar spine scan, please.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",,"Hi, I'd like an appointment for a hip radio on the left side as soon as possible.",False,True,True
+nllb,B,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",,"My doctor prescribed an ultrasound of my thyroid, I want an appointment.",True,True,True
+nllb,B,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed a knee scan, left side with injection, I want an appointment.",True,True,True
+nllb,B,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",,"Hi, I need to run an elbow scan on the left side with injection.",True,True,True
+nllb,B,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",,"Hi, I'd like an appointment for a chest MRI, left side with injection as soon as possible.",True,False,True
+nllb,B,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",,"My doctor prescribed an MRI of my ankle, left side with injection, I want an appointment.",True,True,True
+nllb,B,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",,Can I book a thigh radio on the left side next week?,False,True,True
+nllb,B,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",,Do you have any availability for a hip scanner on the left side with injection this week?,True,True,True
+nllb,B,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",,Are you available for an MRI of the left hand side with injection this week?,True,True,True
+nllb,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",,Do you have time for a hip MRI on the left side this week?,True,True,True
+nllb,B,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,,Is a scan of the spinal cord with an injection possible tomorrow?,True,False,True
+nllb,B,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",,Do you have any availability for a foot radio on the right side this week?,False,True,True
+nllb,B,"Est-ce que une mammographie du sein, côté droite est possible demain ?",,Is a mammogram on the right side possible tomorrow?,True,False,True
+nllb,B,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",,Do you have time for an MRI of the ankle on the right side this week?,True,True,True
+nllb,B,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,,When's the next free slot for an abdominal MRI?,True,True,True
+nllb,B,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",,Is an MRI of the ankle on the left side possible tomorrow?,True,True,True
+nllb,B,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",,"Are you available for an MRI of the hip, left side with injection this week?",True,True,True
+nllb,B,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",,"Do you do an MRI of the elbow, right side with injection at home?",True,True,True
+nllb,B,"Est-ce que une radio du coude, côté gauche est possible demain ?",,Is an elbow radio on the left side possible tomorrow?,False,True,True
+nllb,B,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,,Do you do a bone densitometry of the lumbar spine at home?,True,True,True
+nllb,B,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",,Do you have a mammogram on your left side of your home?,True,False,True
+nllb,B,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",,Do you take an ultrasound of the ankle on the right side of your house?,True,True,True
+nllb,B,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",,Do you make a front-arm radio on the left side of your house?,False,False,True
+nllb,B,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",,Do you have any availability for a left-handed shoulder radio this week?,False,True,True
+nllb,B,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",,Are you available for a right knee MRI with injection this week?,True,True,True
+nllb,B,Est-ce que une IRM du rachis dorsal est possible demain ?,,Is an MRI of the spinal cord possible tomorrow?,True,False,True
+nllb,B,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",,Is there a leg radio on the left side possible tomorrow?,False,False,True

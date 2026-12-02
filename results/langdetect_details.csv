@@ -1,0 +1,1609 @@
+﻿detecteur,jeu,texte,langue_vraie,langue_predite,confiance,ok,temps_ms
+langdetect,phrases,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",fr,fr,1.0,1,340.8
+langdetect,phrases,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",fr,fr,1.0,1,1.9
+langdetect,phrases,"Salut, j'ai besoin de passer une radio du crâne.",fr,fr,1.0,1,5.4
+langdetect,phrases,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,3.0
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",fr,fr,1.0,1,3.2
+langdetect,phrases,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,3.2
+langdetect,phrases,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",fr,fr,1.0,1,2.4
+langdetect,phrases,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",fr,fr,1.0,1,3.0
+langdetect,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",fr,fr,1.0,1,3.4
+langdetect,phrases,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",fr,fr,1.0,1,2.2
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",fr,fr,1.0,1,1.6
+langdetect,phrases,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",fr,fr,1.0,1,1.8
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",fr,fr,1.0,1,2.1
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,1.0,1,1.8
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",fr,fr,1.0,1,1.9
+langdetect,phrases,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",fr,fr,1.0,1,2.9
+langdetect,phrases,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,2.8
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",fr,fr,1.0,1,2.0
+langdetect,phrases,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",fr,fr,1.0,1,2.5
+langdetect,phrases,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",fr,fr,1.0,1,2.3
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",fr,fr,1.0,1,2.0
+langdetect,phrases,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",fr,fr,1.0,1,2.4
+langdetect,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",fr,fr,1.0,1,2.8
+langdetect,phrases,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,1.0,1,1.8
+langdetect,phrases,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",fr,fr,1.0,1,2.0
+langdetect,phrases,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",fr,fr,1.0,1,2.1
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",fr,fr,1.0,1,1.5
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",fr,fr,1.0,1,2.3
+langdetect,phrases,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,2.3
+langdetect,phrases,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",fr,fr,1.0,1,3.7
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",fr,fr,1.0,1,2.4
+langdetect,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",fr,fr,1.0,1,2.3
+langdetect,phrases,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",fr,fr,1.0,1,2.9
+langdetect,phrases,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",fr,fr,1.0,1,2.0
+langdetect,phrases,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",fr,fr,1.0,1,2.9
+langdetect,phrases,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",fr,fr,1.0,1,2.1
+langdetect,phrases,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,fr,fr,1.0,1,2.0
+langdetect,phrases,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",fr,fr,1.0,1,3.1
+langdetect,phrases,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",fr,fr,1.0,1,1.8
+langdetect,phrases,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",fr,fr,1.0,1,1.9
+langdetect,phrases,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,2.8
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",fr,fr,1.0,1,2.0
+langdetect,phrases,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",fr,fr,1.0,1,5.0
+langdetect,phrases,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",fr,fr,1.0,1,2.2
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",fr,fr,1.0,1,1.9
+langdetect,phrases,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,1.8
+langdetect,phrases,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",fr,fr,1.0,1,1.6
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",fr,fr,1.0,1,1.7
+langdetect,phrases,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,1.0,1,1.6
+langdetect,phrases,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",fr,fr,1.0,1,2.3
+langdetect,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",fr,fr,1.0,1,2.5
+langdetect,phrases,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",fr,fr,1.0,1,2.0
+langdetect,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",fr,fr,1.0,1,2.5
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",fr,fr,1.0,1,1.6
+langdetect,phrases,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",fr,fr,1.0,1,3.0
+langdetect,phrases,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",fr,fr,1.0,1,2.4
+langdetect,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",fr,fr,1.0,1,4.5
+langdetect,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",fr,fr,1.0,1,3.6
+langdetect,phrases,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",fr,fr,1.0,1,2.5
+langdetect,phrases,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",fr,fr,1.0,1,1.6
+langdetect,phrases,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,2.1
+langdetect,phrases,"Hello, I would like to book an appointment for an MRI of the right knee.",en,en,1.0,1,2.1
+langdetect,phrases,"My doctor prescribed an MRI of the pelvis, I need an appointment.",en,en,1.0,1,2.4
+langdetect,phrases,"I'm looking for an appointment for a CT scan of the right shoulder with contrast, please.",en,en,1.0,1,1.4
+langdetect,phrases,"I'm looking for an appointment for an X-ray of the left ribs, please.",en,en,1.0,1,2.6
+langdetect,phrases,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,4.2
+langdetect,phrases,Can I schedule an MRI of the right foot for next week?,en,en,1.0,1,1.9
+langdetect,phrases,"My doctor prescribed an X-ray of the left foot, I need an appointment.",en,en,1.0,1,1.8
+langdetect,phrases,"I'm looking for an appointment for an X-ray of the right wrist, please.",en,en,1.0,1,1.7
+langdetect,phrases,"Hi, I need to get an X-ray of the right lower leg.",en,en,1.0,1,2.4
+langdetect,phrases,"My doctor prescribed a CT scan of the sinuses, I need an appointment.",en,en,1.0,1,2.3
+langdetect,phrases,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",en,en,1.0,1,2.3
+langdetect,phrases,Can I schedule a CT scan of the sinuses with contrast for next week?,en,en,1.0,1,1.6
+langdetect,phrases,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,phrases,"My doctor prescribed an ultrasound of the left lower limb arteries, I need an appointment.",en,en,1.0,1,3.3
+langdetect,phrases,"Hello, I'd like an appointment for an X-ray of the right shoulder as soon as possible.",en,en,1.0,1,3.2
+langdetect,phrases,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",en,en,1.0,1,3.4
+langdetect,phrases,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",en,en,1.0,1,1.9
+langdetect,phrases,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",en,en,1.0,1,2.6
+langdetect,phrases,"Hi, I need to get an MRI of the right elbow with contrast.",en,en,1.0,1,1.8
+langdetect,phrases,Can I schedule an MRI of the left breast with contrast for next week?,en,en,1.0,1,1.6
+langdetect,phrases,"Hello, I'd like an appointment for a CT scan of the right hip with contrast as soon as possible.",en,en,1.0,1,1.8
+langdetect,phrases,"Hello, I'd like an appointment for an ultrasound of the neck as soon as possible.",en,en,1.0,1,3.3
+langdetect,phrases,"Hi, I need to get an X-ray of the cervical spine.",en,en,1.0,1,1.8
+langdetect,phrases,Can I schedule an X-ray of the left thigh for next week?,en,en,1.0,1,1.4
+langdetect,phrases,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",en,en,1.0,1,1.8
+langdetect,phrases,Can I schedule a CT scan of the right ankle with contrast for next week?,en,en,1.0,1,1.7
+langdetect,phrases,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",en,en,1.0,1,1.8
+langdetect,phrases,"I'm looking for an appointment for an MR arthrogram of the left shoulder, please.",en,en,1.0,1,2.1
+langdetect,phrases,"I'm looking for an appointment for a CT scan of the right elbow, please.",en,en,1.0,1,1.8
+langdetect,phrases,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",en,en,1.0,1,1.9
+langdetect,phrases,"Hi, I need to get a bone density scan of the lumbar spine.",en,en,1.0,1,3.4
+langdetect,phrases,"Hello, I would like to book an appointment for an MRI of the left elbow.",en,en,1.0,1,2.8
+langdetect,phrases,"My doctor prescribed an X-ray of the chest, I need an appointment.",en,en,1.0,1,2.3
+langdetect,phrases,"My doctor prescribed a CT scan of the right ankle, I need an appointment.",en,en,1.0,1,2.0
+langdetect,phrases,"I'm looking for an appointment for an MRI of the heart, please.",en,en,1.0,1,2.0
+langdetect,phrases,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,1.0,1,2.3
+langdetect,phrases,"I'm looking for an appointment for an MRI of the heart with contrast, please.",en,en,1.0,1,1.9
+langdetect,phrases,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",en,en,1.0,1,1.7
+langdetect,phrases,"Hello, I would like to book an appointment for a CT scan of the right elbow with contrast.",en,en,1.0,1,2.1
+langdetect,phrases,"Hello, I'd like an appointment for an ultrasound of the pregnancy (2nd trimester) as soon as possible.",en,en,1.0,1,4.1
+langdetect,phrases,"Hello, I'd like an appointment for a CT scan of the lumbar spine with contrast as soon as possible.",en,en,1.0,1,2.7
+langdetect,phrases,"Hello, I would like to book an appointment for a bone density scan of the whole body.",en,en,1.0,1,1.9
+langdetect,phrases,"I'm looking for an appointment for an MRI of the prostate with contrast, please.",en,en,1.0,1,1.8
+langdetect,phrases,"Hello, I would like to book an appointment for a CT scan of the chest.",en,en,1.0,1,1.8
+langdetect,phrases,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,2.1
+langdetect,phrases,"Hi, I need to get an ultrasound of the left ankle.",en,en,1.0,1,2.0
+langdetect,phrases,"Hello, I would like to book an appointment for an ultrasound of the right lower limb veins.",en,en,1.0,1,2.6
+langdetect,phrases,"My doctor prescribed an MRI of the pituitary gland, I need an appointment.",en,en,1.0,1,2.0
+langdetect,phrases,"I'm looking for an appointment for an MRI of the left foot with contrast, please.",en,en,1.0,1,1.7
+langdetect,phrases,"Hi, I need to get an X-ray of the lumbar spine.",en,en,1.0,1,1.7
+langdetect,phrases,"Hello, I'd like an appointment for an ultrasound of the left knee as soon as possible.",en,en,1.0,1,3.2
+langdetect,phrases,Can I schedule a CT arthrogram of the right knee for next week?,en,en,1.0,1,1.8
+langdetect,phrases,"I'm looking for an appointment for a CT scan of the kidneys and urinary tract with contrast, please.",en,en,1.0,1,1.6
+langdetect,phrases,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,1.0,1,2.3
+langdetect,phrases,"I'm looking for an appointment for an X-ray of the right elbow, please.",en,en,1.0,1,2.1
+langdetect,phrases,"Hello, I'd like an appointment for a CT arthrogram of the left shoulder as soon as possible.",en,en,1.0,1,2.8
+langdetect,phrases,"My doctor prescribed an X-ray of the right knee, I need an appointment.",en,en,1.0,1,1.7
+langdetect,phrases,"My doctor prescribed an X-ray of the right hand, I need an appointment.",en,en,1.0,1,1.6
+langdetect,phrases,Can I schedule an MRI of the pelvis with contrast for next week?,en,en,1.0,1,2.5
+langdetect,phrases,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,2.3
+langdetect,phrases,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,2.2
+langdetect,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",fr,fr,1.0,1,2.5
+langdetect,phrases,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,fr,fr,1.0,1,3.1
+langdetect,phrases,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",fr,fr,1.0,1,2.7
+langdetect,phrases,"Est-ce que une mammographie du sein, côté droite est possible demain ?",fr,fr,1.0,1,1.9
+langdetect,phrases,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",fr,fr,1.0,1,1.9
+langdetect,phrases,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,fr,fr,1.0,1,2.0
+langdetect,phrases,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",fr,fr,1.0,1,1.9
+langdetect,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,1.9
+langdetect,phrases,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",fr,fr,1.0,1,1.8
+langdetect,phrases,"Est-ce que une radio du coude, côté gauche est possible demain ?",fr,fr,1.0,1,2.1
+langdetect,phrases,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,fr,fr,1.0,1,2.2
+langdetect,phrases,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",fr,fr,1.0,1,1.7
+langdetect,phrases,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",fr,fr,1.0,1,2.0
+langdetect,phrases,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",fr,fr,1.0,1,2.5
+langdetect,phrases,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",fr,fr,1.0,1,1.9
+langdetect,phrases,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,2.3
+langdetect,phrases,Est-ce que une IRM du rachis dorsal est possible demain ?,fr,fr,1.0,1,2.6
+langdetect,phrases,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",fr,fr,1.0,1,3.2
+langdetect,phrases,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.5
+langdetect,phrases,Do you perform a CT scan of the left shoulder with contrast at your center?,en,en,1.0,1,2.0
+langdetect,phrases,Do you perform an MRI of the right knee at your center?,en,en,1.0,1,1.8
+langdetect,phrases,When is the next available slot for an X-ray of the left shoulder?,en,en,1.0,1,2.3
+langdetect,phrases,Do you perform a CT scan of the chest with contrast at your center?,en,en,1.0,1,1.8
+langdetect,phrases,Do you perform an MRI of the left shoulder with contrast at your center?,en,en,1.0,1,1.7
+langdetect,phrases,Is an X-ray of the chest possible tomorrow?,en,en,1.0,1,1.2
+langdetect,phrases,Do you have availability for an MRI of the right shoulder with contrast this week?,en,en,1.0,1,1.7
+langdetect,phrases,Do you perform a CT scan of the right ankle at your center?,en,en,1.0,1,2.1
+langdetect,phrases,Do you perform an MRI of the left elbow at your center?,en,en,1.0,1,2.9
+langdetect,phrases,Do you have availability for a CT scan of the left elbow this week?,en,en,1.0,1,1.6
+langdetect,phrases,Do you perform an MRI of the left ankle at your center?,en,en,1.0,1,2.8
+langdetect,phrases,Do you perform an MR arthrogram of the right hip at your center?,en,en,1.0,1,1.9
+langdetect,phrases,Do you have availability for an ultrasound of the prostate this week?,en,en,1.0,1,2.0
+langdetect,phrases,Is a mammogram of the bilateral breast (tomosynthesis) possible tomorrow?,en,en,1.0,1,2.2
+langdetect,phrases,Do you perform a CT arthrogram of the left hip at your center?,en,en,1.0,1,2.2
+langdetect,phrases,Do you have availability for an MRI of the left foot this week?,en,en,1.0,1,2.0
+langdetect,phrases,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,2.2
+langdetect,phrases,Do you perform a CT scan of the thoracic spine with contrast at your center?,en,en,1.0,1,1.8
+langdetect,phrases,Is a CT scan of the right elbow possible tomorrow?,en,en,1.0,1,1.5
+langdetect,phrases,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",fr,fr,1.0,1,2.0
+langdetect,phrases,Je veux annuler mon rendez-vous de jeudi.,fr,fr,1.0,1,3.1
+langdetect,phrases,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,fr,fr,1.0,1,3.2
+langdetect,phrases,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?",fr,fr,1.0,1,1.4
+langdetect,phrases,Je voudrais modifier la date de mon examen déjà réservé.,fr,fr,1.0,1,3.1
+langdetect,phrases,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.",fr,fr,1.0,1,2.2
+langdetect,phrases,"Je dois reporter mon rendez-vous, c'est possible ?",fr,fr,1.0,1,4.3
+langdetect,phrases,"J'ai réservé hier, je voudrais changer l'horaire.",fr,fr,1.0,1,2.7
+langdetect,phrases,"Hello, I already have an appointment and I would like to move it.",en,en,1.0,1,3.1
+langdetect,phrases,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.5
+langdetect,phrases,Can you confirm the time of my appointment?,en,en,1.0,1,1.9
+langdetect,phrases,"I have an appointment tomorrow, can I move it to next week?",en,en,1.0,1,2.7
+langdetect,phrases,I would like to change the date of my booked exam.,en,en,1.0,1,2.3
+langdetect,phrases,"Hi, I have an appointment on Monday, what time exactly is it?",en,en,1.0,1,1.8
+langdetect,phrases,"I need to reschedule my appointment, is that possible?",en,en,1.0,1,2.6
+langdetect,phrases,I booked yesterday and I would like to change the time.,en,en,1.0,1,2.2
+langdetect,phrases,Quels sont vos horaires d'ouverture ?,fr,fr,1.0,1,2.7
+langdetect,phrases,Où se trouve le centre d'imagerie ?,fr,fr,1.0,1,4.0
+langdetect,phrases,Est-ce qu'il y a un parking près du centre ?,fr,fr,1.0,1,5.7
+langdetect,phrases,Quels documents dois-je apporter le jour de l'examen ?,fr,fr,1.0,1,3.8
+langdetect,phrases,Acceptez-vous la carte CNAM ?,fr,autre,0.0,0,3.4
+langdetect,phrases,Est-ce que je dois apporter ma prescription ?,fr,fr,1.0,1,4.5
+langdetect,phrases,Quel est le numéro de téléphone du centre ?,fr,fr,1.0,1,1.7
+langdetect,phrases,Comment puis-je récupérer mes résultats ?,fr,fr,1.0,1,2.0
+langdetect,phrases,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,1.7
+langdetect,phrases,Acceptez-vous le paiement par carte bancaire ?,fr,fr,1.0,1,4.3
+langdetect,phrases,What are your opening hours?,en,en,1.0,1,2.9
+langdetect,phrases,Where is the imaging center located?,en,en,1.0,1,1.8
+langdetect,phrases,Is there a parking lot near the center?,en,en,1.0,1,1.3
+langdetect,phrases,Which documents should I bring on the day of the exam?,en,en,1.0,1,1.3
+langdetect,phrases,Do you accept CNAM insurance?,en,fr,0.571,0,16.6
+langdetect,phrases,Do I need to bring my prescription?,en,en,1.0,1,4.0
+langdetect,phrases,What is the phone number of the center?,en,en,1.0,1,1.0
+langdetect,phrases,How can I collect my results?,en,en,1.0,1,2.6
+langdetect,phrases,Is the center accessible for people with reduced mobility?,en,en,1.0,1,1.7
+langdetect,phrases,Do you accept credit card payments?,en,en,0.571,1,8.7
+langdetect,phrases,Est-ce que le docteur est disponible demain ?,fr,fr,1.0,1,2.4
+langdetect,phrases,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,1.7
+langdetect,phrases,Y a-t-il une femme radiologue au centre ?,fr,fr,1.0,1,4.5
+langdetect,phrases,Le médecin est-il disponible lundi matin ?,fr,fr,0.857,1,3.5
+langdetect,phrases,Quels sont les jours de présence du radiologue ?,fr,fr,1.0,1,1.8
+langdetect,phrases,Est-ce que je peux voir le médecin aujourd'hui ?,fr,fr,1.0,1,1.6
+langdetect,phrases,Le docteur reçoit-il le samedi ?,fr,fr,1.0,1,3.1
+langdetect,phrases,Pouvez-vous me dire quand le radiologue est disponible ?,fr,fr,1.0,1,2.8
+langdetect,phrases,Is the doctor available tomorrow?,en,en,1.0,1,2.2
+langdetect,phrases,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.2
+langdetect,phrases,Is there a female radiologist at the center?,en,en,1.0,1,1.7
+langdetect,phrases,Is the doctor available on Monday morning?,en,en,1.0,1,2.3
+langdetect,phrases,Which days is the radiologist present?,en,en,1.0,1,2.0
+langdetect,phrases,Can I see the doctor today?,en,en,1.0,1,1.9
+langdetect,phrases,Does the doctor see patients on Saturday?,en,en,1.0,1,2.5
+langdetect,phrases,Can you tell me when the radiologist is available?,en,en,1.0,1,2.4
+langdetect,phrases,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?",fr,fr,1.0,1,2.3
+langdetect,phrases,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,fr,fr,1.0,1,2.1
+langdetect,phrases,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?",fr,fr,1.0,1,2.3
+langdetect,phrases,Je voudrais parler à un médecin de mon traitement.,fr,fr,1.0,1,1.9
+langdetect,phrases,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,fr,fr,1.0,1,3.7
+langdetect,phrases,J'ai une réclamation à faire concernant ma facture.,fr,fr,1.0,1,2.1
+langdetect,phrases,Je veux parler à un responsable.,fr,fr,1.0,1,1.8
+langdetect,phrases,Est-ce que je peux avoir un avis sur ma radio ?,fr,fr,1.0,1,2.7
+langdetect,phrases,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?",fr,fr,1.0,1,1.6
+langdetect,phrases,Pouvez-vous interpréter mes résultats d'IRM ?,fr,fr,1.0,1,2.3
+langdetect,phrases,"I have had severe chest pain since this morning, is it serious?",en,en,1.0,1,1.8
+langdetect,phrases,Is my exam really necessary for my problem?,en,en,1.0,1,2.5
+langdetect,phrases,"What is the result of my CT scan, should I be worried?",en,en,1.0,1,1.4
+langdetect,phrases,I would like to talk to a doctor about my treatment.,en,en,1.0,1,2.8
+langdetect,phrases,Can you tell me if I should take my medication before the exam?,en,en,1.0,1,2.3
+langdetect,phrases,I have a complaint about my invoice.,en,en,1.0,1,3.5
+langdetect,phrases,I want to speak to a manager.,en,en,1.0,1,3.2
+langdetect,phrases,Can I get an opinion on my X-ray?,en,en,1.0,1,3.8
+langdetect,phrases,"I don't feel well, should I go to the emergency room?",en,en,1.0,1,2.8
+langdetect,phrases,Can you interpret my MRI results?,en,en,0.857,1,21.3
+langdetect,phrases,"Vous ne comprenez rien, je vous ai déjà dit trois fois !",fr,fr,1.0,1,2.3
+langdetect,phrases,"C'est n'importe quoi, passez-moi quelqu'un de réel !",fr,fr,1.0,1,2.2
+langdetect,phrases,J'en ai marre de répéter la même chose à cette machine.,fr,fr,1.0,1,1.8
+langdetect,phrases,"Ce système est nul, je veux un humain tout de suite !",fr,fr,1.0,1,1.5
+langdetect,phrases,"Vous êtes inutile, ça ne marche jamais !",fr,fr,1.0,1,4.6
+langdetect,phrases,"Je perds mon temps avec ce robot, passez-moi un agent.",fr,fr,1.0,1,4.8
+langdetect,phrases,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !",fr,fr,1.0,1,1.5
+langdetect,phrases,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !",fr,fr,1.0,1,2.1
+langdetect,phrases,"You don't understand anything, I already told you three times!",en,en,1.0,1,2.8
+langdetect,phrases,"This is ridiculous, give me a real person!",en,en,1.0,1,2.9
+langdetect,phrases,I'm tired of repeating the same thing to this machine.,en,en,1.0,1,1.1
+langdetect,phrases,"This system is terrible, I want a human right now!",en,en,1.0,1,2.9
+langdetect,phrases,"You are useless, it never works!",en,en,1.0,1,8.2
+langdetect,phrases,"I'm wasting my time with this robot, give me an agent.",en,en,1.0,1,2.1
+langdetect,phrases,"That's enough, I have already repeated myself several times, this is unbearable!",en,en,1.0,1,2.5
+langdetect,phrases,"Stop asking me the same questions, this is ridiculously slow!",en,en,1.0,1,1.7
+langdetect,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,1.8
+langdetect,transcriptions,"Mon jour, je voudais promrer le monde des vieux formimiques amer Rogus de Fornier fortune de Ottawa's Fungs",fr,fr,1.0,1,3.1
+langdetect,transcriptions,üzerineトモをね足が大変な образですか。,fr,autre,0.0,0,0.6
+langdetect,transcriptions,"Salut, j'ai besoin de passer un scanner du genu, côté gauche.",fr,fr,1.0,1,3.6
+langdetect,transcriptions,tenha une piece d'avance pour témoire la,fr,fr,1.0,1,4.1
+langdetect,transcriptions,まぁ姐 Notre Dameでετεくれるのな fluidではないのでBig Baby,fr,autre,0.0,0,1.6
+langdetect,transcriptions,Est-ce que je peux réserver une irème du racie d'orsale la semaine prochaine ?,fr,fr,1.0,1,4.5
+langdetect,transcriptions,Cette surplus tombe,fr,fr,1.0,1,5.3
+langdetect,transcriptions,Parkero физではには 今では 死は開いてあった burgerでは役丸をラッシュしてない,fr,autre,0.0,0,0.5
+langdetect,transcriptions,Est-ce que je peux réserver une iraime du coup de côté gauche avec un gestion la semaine prochaine ?,fr,fr,1.0,1,2.0
+langdetect,transcriptions,"Est-ce que je peux vous aider et irer à une du poudre? Coupébouch, elle est un gestion la semaine prochaine?",fr,fr,1.0,1,1.6
+langdetect,transcriptions,一度手に伴う意味ができる一度手に伴ってきてる一度手に伴ってきてる,fr,autre,0.0,0,0.5
+langdetect,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littéroucée des tromples plutôt possibles.",fr,fr,1.0,1,1.7
+langdetect,transcriptions,"Bonjour, je 몰� righte, dont zip hororin. La",fr,en,0.143,0,8.4
+langdetect,transcriptions,足りないからわかりBut my heart cannot be trustless,fr,en,0.857,0,3.0
+langdetect,transcriptions,Mon m'est de ça ma prescrit une écographie de la tiroides. Je veux un rendez-vous.,fr,fr,1.0,1,2.4
+langdetect,transcriptions,Moi regardez ça ma précie une necographie de la Too-RoyDetse. Je vaisvent avoir đivé.,fr,fr,1.0,1,4.4
+langdetect,transcriptions,あの子私もあるフレス subconscious,fr,autre,0.0,0,3.3
+langdetect,transcriptions,Avez-vous de la disponibilité pour un scanner de la enche? Côté gauche avec un géction cette semaine?,fr,fr,1.0,1,2.0
+langdetect,transcriptions,En début de la distance girlu опومétique au reste à main de l'âsch fellowfi gooch avec un j Wednesday mence,fr,fr,1.0,1,2.7
+langdetect,transcriptions,"先ほどでダheaded when I sleep, couldn't stand in a sleep触る時が先ほど一つ Split",fr,en,1.0,0,3.2
+langdetect,transcriptions,Avez-vous de la disponibilité pour une hierème du genou ? Côté droite avec un gestion cette semaine ?,fr,fr,1.0,1,1.8
+langdetect,transcriptions,"En visu de la disconnaie d'un petit pour une iraine d'un petit, que tu dois t'avais conjections cette semaine.",fr,fr,1.0,1,3.0
+langdetect,transcriptions,試合で編集する波の果れる,fr,autre,0.0,0,0.6
+langdetect,transcriptions,Je veux améliorer mon rendez-vous de jeudi.,fr,fr,1.0,1,3.1
+langdetect,transcriptions,"Avec la vidéo, j'ai",fr,fr,1.0,1,5.8
+langdetect,transcriptions,이거 써 Mutter мы 노래를 갖고 confrontation,fr,autre,0.0,0,10.9
+langdetect,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,1.4
+langdetect,transcriptions,Ce ne fait la sorte qui estboro. Keit qui새 le centrades.,fr,fr,1.0,1,2.1
+langdetect,transcriptions,初め lekな1600 teaches in the dormir,fr,en,1.0,0,3.7
+langdetect,transcriptions,Je voudrais savoir qu'en Radio-Logue est présent cette semaine.,fr,fr,1.0,1,2.0
+langdetect,transcriptions,Je voudrais savoir qu'on le radio-là du présent toute semaine.,fr,fr,1.0,1,1.8
+langdetect,transcriptions,どうやってARTは 壁塑に gioばてくってもやる,fr,autre,0.0,0,0.4
+langdetect,transcriptions,"C'est n'importe quoi, pas si moi quelqu'un de réelle.",fr,fr,1.0,1,2.4
+langdetect,transcriptions,"Ты Moremen Popпипла,早им What Il jam The Rail.",fr,en,1.0,0,6.7
+langdetect,transcriptions,この階方面に CBDだけか枝も串をして complete,fr,autre,0.0,0,1.7
+langdetect,transcriptions,Can I schedule an ultrasound of the Carated Artaries for next week?,en,en,1.0,1,2.0
+langdetect,transcriptions,Can I schedule an ultrasound at the Carated Artaries for next week?,en,en,1.0,1,2.0
+langdetect,transcriptions,Can I schedule an ultrasound that the calorie dietary connects green?,en,en,1.0,1,3.4
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck Sysunus possible.",en,en,1.0,1,4.1
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck, this soon as possible.",en,en,1.0,1,3.0
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the Biodact 15 as possible.",en,en,1.0,1,3.8
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.4
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.4
+langdetect,transcriptions,My doctor described the CCTV scan of the cervical spine I need an appointment.,en,en,1.0,1,1.9
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,2.2
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,2.2
+langdetect,transcriptions,"Hello, I would like to welcome a appointment for an ultrasound at the Aprimonio.",en,en,1.0,1,2.1
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,transcriptions,"I'm looking for an appointment for an MRI at the left ankle, please.",en,en,1.0,1,3.5
+langdetect,transcriptions,I'm looking for an appointment for an MRI of the last time called clean.,en,en,1.0,1,2.0
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan as the left hip. I need an appointment.,en,en,1.0,1,2.4
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.5
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.4
+langdetect,transcriptions,Do you have a vein of ability for an MRI or for right time? You come cross quickly.,en,en,1.0,1,2.7
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,2.3
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,2.1
+langdetect,transcriptions,Do you perform a CT scan as a signage that your sensor?,en,en,1.0,1,4.0
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,4.4
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.5
+langdetect,transcriptions,I want to come to my appointment on Thursday.,en,en,1.0,1,2.1
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.9
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.8
+langdetect,transcriptions,through the center accessible to people with reduced mobility.,en,en,1.0,1,1.5
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.5
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.5
+langdetect,transcriptions,I would like to know when the radiologist is in this field.,en,en,1.0,1,1.9
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,3.5
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.7
+langdetect,transcriptions,Thank you for your particular. Give me a real person.,en,en,1.0,1,3.6
+langdetect,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,2.1
+langdetect,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour mes écographies du poignol, côté de moi.",fr,fr,1.0,1,2.0
+langdetect,transcriptions,"Says, п Bridal, отца мобиль, день,",fr,autre,0.0,0,3.4
+langdetect,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,2.9
+langdetect,transcriptions,"Sainz, j'ai besoin d'épasser un scamert de Jean-Cotége.",fr,fr,1.0,1,3.3
+langdetect,transcriptions,Фамиases». Т hurricanesooo.,fr,en,0.429,0,6.9
+langdetect,transcriptions,Est-ce que je peux réserver une hier-m du racisme d'Orsale la semaine prochaine ?,fr,fr,1.0,1,2.1
+langdetect,transcriptions,Est-ce que je peux révérer une hier-end du Rashid d'Orsane la semaine prochaine ?,fr,fr,1.0,1,2.3
+langdetect,transcriptions,Sent este ex över de la mea cu mha inustre la sufenere,fr,autre,0.0,0,9.9
+langdetect,transcriptions,"Est-ce que je peux réserver une IRM du Poudre, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,1.7
+langdetect,transcriptions,"Est-ce que je peux vous envier une IRM du Poude, côté gauche avec un gestion la semaine prochaine ?",fr,fr,1.0,1,1.5
+langdetect,transcriptions,"Все, это не illuminoriginal неётся Дес audible, так и не повеж известно愛77",fr,autre,0.0,0,12.5
+langdetect,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,1.0,1,1.7
+langdetect,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littérise et des troncs de plutôt possible.",fr,fr,1.0,1,1.7
+langdetect,transcriptions,and we analytical 120 mile so is the questions.,fr,en,1.0,0,1.7
+langdetect,transcriptions,Mon médecin m'a prescrit une écographie de la tiroïde. Je veux un rendez-vous.,fr,fr,1.0,1,3.4
+langdetect,transcriptions,Mon édition m'a prescrit une écografe de la chirale de... Je veux un rendez-vous.,fr,fr,1.0,1,2.5
+langdetect,transcriptions,飴に対して指で een発表前ボールに行って はい,fr,autre,0.0,0,0.4
+langdetect,transcriptions,avez-vous de la disponibilité pour un scanner de la hauches ? Côté gauche avec injection cette semaine ?,fr,fr,1.0,1,2.1
+langdetect,transcriptions,Un des vues de la disponibilité pour un scamaire de la roche. Coupé gauche avec un jection ce que c'est l'un.,fr,fr,1.0,1,2.5
+langdetect,transcriptions,Hataćczy de la vista minor y se adjectBROS usted que ve su al instrumento de forma voor,fr,autre,0.0,0,6.5
+langdetect,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,2.3
+langdetect,transcriptions,"Un des vous de la disponibilité pour une IRM du Genie, côté droite avec un gestion sexe-man ?",fr,fr,1.0,1,1.8
+langdetect,transcriptions,Peu並 desologies de l'ab Between señora nominated displays une briefSPEAKER,fr,fr,0.286,1,19.5
+langdetect,transcriptions,Je veux amuler mon rendez-vous de jeudi.,fr,fr,1.0,1,5.8
+langdetect,transcriptions,Jésus a indien en unlikely duetché minions...,fr,fr,0.857,1,7.3
+langdetect,transcriptions,過去 они били назад ихmusência,fr,autre,0.0,0,6.0
+langdetect,transcriptions,Est ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,1.7
+langdetect,transcriptions,Est-ce que le centre est accessible aux personnes à mobiliser réglés ?,fr,fr,1.0,1,1.8
+langdetect,transcriptions,Это такой PK-개тор.,fr,autre,0.0,0,1.7
+langdetect,transcriptions,Je voudrais savoir quand le radio-lovi est présent cette semaine.,fr,fr,1.0,1,2.1
+langdetect,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,1.7
+langdetect,transcriptions,"Good as always, my life is buddy. I feel very fresh tomorrow. donor",fr,en,1.0,0,3.6
+langdetect,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,1.0,1,2.1
+langdetect,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,1.0,1,2.1
+langdetect,transcriptions,el m repeato yebe,fr,en,0.143,0,5.4
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,2.1
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,2.0
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid artery the next week?,en,en,1.0,1,1.6
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck so soon as possible.",en,en,1.0,1,3.2
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the BialDuck as soon as possible.",en,en,1.0,1,3.0
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the BiLGAX 15 is possible.",en,en,1.0,1,4.2
+langdetect,transcriptions,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,1.0,1,2.4
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor described the CT scan as the cervical spine I need an appointment.,en,en,1.0,1,3.3
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,2.1
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,2.0
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the epilogue.",en,en,1.0,1,2.1
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankles, please.",en,en,1.0,1,2.8
+langdetect,transcriptions,I'm looking for an appointment for an MRI of the left-hand closed case.,en,en,1.0,1,1.9
+langdetect,transcriptions,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan at the left hip. I need an appointment.,en,en,1.0,1,3.1
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,2.0
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.4
+langdetect,transcriptions,Do you have a vanability for an MRI at the right time with contrast this week?,en,en,1.0,1,2.1
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,2.8
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,2.8
+langdetect,transcriptions,Do you perform a C-T scan at the signage room at your centre?,en,en,1.0,1,2.7
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.3
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.3
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.2
+langdetect,transcriptions,Is the center accessible for people with reduced mobility?,en,en,1.0,1,1.8
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.7
+langdetect,transcriptions,In the center it's possible for people with reduced mobility.,en,en,1.0,1,1.5
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.2
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.1
+langdetect,transcriptions,I would like to know when the radiologist is in this room.,en,en,1.0,1,2.0
+langdetect,transcriptions,This is Ridiculous. Give me a real person.,en,en,1.0,1,2.4
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.5
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.5
+langdetect,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,2.0
+langdetect,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une échographie du poignet côté droite.",fr,fr,1.0,1,1.7
+langdetect,transcriptions,この人と例えどうなったのかこの伸び分けの私の独自は見ると疑 find果に届むn,fr,autre,0.0,0,0.5
+langdetect,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,2.7
+langdetect,transcriptions,"Sanie, j'ai besoin de patience, canard du genou, côté gauche.",fr,fr,1.0,1,2.8
+langdetect,transcriptions,"comme des besoins de patients, comme des besoins de toutes les deux.",fr,fr,1.0,1,1.9
+langdetect,transcriptions,Est-ce que je peux réserver une IRM du Rachis d'Orsal la semaine prochaine ?,fr,fr,1.0,1,1.7
+langdetect,transcriptions,Est-ce que je peux regarder une Yérem du Rachid d'Orsal la semaine prochaine ?,fr,fr,1.0,1,2.6
+langdetect,transcriptions,Nefis gürültü greksiyonIL 거의 gelmiş,fr,autre,0.0,0,1.5
+langdetect,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,1.8
+langdetect,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,1.8
+langdetect,transcriptions,uted des Bienopen s'évers calculate,fr,fr,0.857,1,12.2
+langdetect,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possibles.",fr,fr,1.0,1,1.9
+langdetect,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de mutérus et des troncles plutôt possibles.",fr,fr,1.0,1,1.8
+langdetect,transcriptions,"ﷸ, ḍект Ḛ tumor ḍha stitches ḯq ḍp시�bitd seasons,  Kayla да ᕦätaso .",fr,en,0.571,0,5.1
+langdetect,transcriptions,Mon médecin m'a prescrit une échographie de la tiroïde. Je veux un rendez-vous.,fr,fr,1.0,1,3.0
+langdetect,transcriptions,Mon médecin m'a prestré une échographie de la tyroïde. Je veux un rendez-vous.,fr,fr,1.0,1,2.5
+langdetect,transcriptions,この日で生ま characters  seu gente,fr,fr,0.714,1,4.9
+langdetect,transcriptions,Avez-vous de la disponibilité pour un scanner de la hanche ? Côté gauche avec injection cette semaine ?,fr,fr,1.0,1,2.5
+langdetect,transcriptions,Avez-vous de la disponibilité pour un scanner de la roche ? Côté gauche avec injection ce cimet ?,fr,fr,1.0,1,2.2
+langdetect,transcriptions,"Abrés de la enveloppe sur une couche canadine, sur un COMOclea reche, C 330 First crownireniciens-plein,",fr,fr,1.0,1,3.2
+langdetect,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,2.3
+langdetect,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,2.3
+langdetect,transcriptions,agleurengive pinned,fr,fr,0.286,1,7.4
+langdetect,transcriptions,Je veux annuler mon rendez-vous de jeudi.,fr,fr,1.0,1,3.1
+langdetect,transcriptions,Je vous amivez mon rendez-vous de jour.,fr,fr,1.0,1,5.5
+langdetect,transcriptions,ここはみるみるみるみるみる,fr,autre,0.0,0,0.4
+langdetect,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,1.6
+langdetect,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,1.7
+langdetect,transcriptions,Est-ce que le sang est accessible au pincement à mobilité réduite ?,fr,fr,1.0,1,1.2
+langdetect,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,2.2
+langdetect,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,1.8
+langdetect,transcriptions,So we'll be three after the morning festival.,fr,en,1.0,0,1.9
+langdetect,transcriptions,C'est n'importe quoi. Passez-moi quelqu'un de réel.,fr,fr,1.0,1,2.3
+langdetect,transcriptions,C'est n'importe quoi. Fassez-moi quelqu'un de réel.,fr,fr,1.0,1,3.1
+langdetect,transcriptions,"ivities for our financial specific reasons,",fr,en,1.0,0,5.3
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,3.2
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,2.0
+langdetect,transcriptions,Can I schedule an ultrasound of the carotid artery for next week?,en,en,1.0,1,1.7
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,4.3
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,4.2
+langdetect,transcriptions,"Hello, I'd like an appointment for an MRI of the bile duct as soon as possible.",en,en,1.0,1,4.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.4
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,2.1
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,2.0
+langdetect,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,2.4
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,2.7
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.3
+langdetect,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,2.4
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.5
+langdetect,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,1.9
+langdetect,transcriptions,Do you have availability for an MRI at the right hand with contrast this week?,en,en,1.0,1,1.6
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,2.9
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,2.8
+langdetect,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,2.9
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.5
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.3
+langdetect,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,2.2
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.7
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.7
+langdetect,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,1.7
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.2
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.1
+langdetect,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,2.3
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.6
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.6
+langdetect,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,2.5
+langdetect,transcriptions,bonjour je voudrais prendre rendez-vous pour une échographie du poignet côté droite,fr,fr,1.0,1,1.7
+langdetect,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet côté droite,fr,fr,1.0,1,1.8
+langdetect,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet photographe,fr,fr,1.0,1,2.2
+langdetect,transcriptions,salut j'ai besoin de passer un scanner du genou côté gauche,fr,fr,1.0,1,2.8
+langdetect,transcriptions,j'ai besoin de passer un scanner du génie côté gauche,fr,fr,1.0,1,2.5
+langdetect,transcriptions,j'ai besoin de passer un scanner côté gauche,fr,fr,1.0,1,3.0
+langdetect,transcriptions,est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine,fr,fr,1.0,1,1.6
+langdetect,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,1.0,1,1.6
+langdetect,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,1.0,1,1.5
+langdetect,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,1.8
+langdetect,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,1.8
+langdetect,transcriptions,est-ce que je peux regarder une IRM du Sud côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,2.0
+langdetect,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,1.0,1,1.8
+langdetect,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,1.0,1,1.8
+langdetect,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus le plus possible,fr,fr,1.0,1,1.8
+langdetect,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,3.2
+langdetect,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,3.2
+langdetect,transcriptions,mets-nous le son apprécié une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,1.8
+langdetect,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,1.0,1,2.7
+langdetect,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,1.0,1,2.5
+langdetect,transcriptions,avez-vous de la disponibilité sur un scanner de la hanche TTB avec injection 4 km,fr,fr,1.0,1,3.9
+langdetect,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,1.0,1,2.7
+langdetect,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,1.0,1,2.7
+langdetect,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec l'injection cette semaine,fr,fr,1.0,1,2.4
+langdetect,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,1.0,1,4.1
+langdetect,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,1.0,1,4.0
+langdetect,transcriptions,je vais annuler mon rendez-vous de jeudi,fr,fr,0.714,1,8.5
+langdetect,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,1.5
+langdetect,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,1.3
+langdetect,transcriptions,est-ce que l'essence est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,1.6
+langdetect,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,1.7
+langdetect,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,1.7
+langdetect,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,1.7
+langdetect,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,2.3
+langdetect,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,2.2
+langdetect,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,2.4
+langdetect,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,1.0,1,2.1
+langdetect,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,1.0,1,2.0
+langdetect,transcriptions,how do I schedule an ultrasound of the Carotid artery the next week,en,en,1.0,1,2.1
+langdetect,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,1.0,1,4.5
+langdetect,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,1.0,1,4.0
+langdetect,transcriptions,hello I'd like an appointment for an MRI of the bile duct system is possible,en,en,1.0,1,4.2
+langdetect,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,1.0,1,2.0
+langdetect,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,1.0,1,2.0
+langdetect,transcriptions,my doctor prescribed the CT scan of the cervical spine I need an appointment,en,en,1.0,1,1.6
+langdetect,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,1.6
+langdetect,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,1.6
+langdetect,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,1.6
+langdetect,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,3.2
+langdetect,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,2.5
+langdetect,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,2.5
+langdetect,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,1.7
+langdetect,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,1.7
+langdetect,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,1.7
+langdetect,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,1.5
+langdetect,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,1.4
+langdetect,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,2.2
+langdetect,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,2.4
+langdetect,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,2.4
+langdetect,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,2.4
+langdetect,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,2.5
+langdetect,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,2.5
+langdetect,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,2.7
+langdetect,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,1.6
+langdetect,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,1.5
+langdetect,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,1.5
+langdetect,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,2.1
+langdetect,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,2.1
+langdetect,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,2.1
+langdetect,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,2.4
+langdetect,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,2.5
+langdetect,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,2.4
+langid,phrases,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",fr,fr,1.0,1,0.2
+langid,phrases,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une radio du crâne.",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",fr,fr,1.0,1,0.2
+langid,phrases,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,fr,fr,1.0,1,0.2
+langid,phrases,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",fr,fr,1.0,1,0.2
+langid,phrases,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,phrases,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an MRI of the right knee.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an MRI of the pelvis, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for a CT scan of the right shoulder with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an X-ray of the left ribs, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule an MRI of the right foot for next week?,en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an X-ray of the left foot, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an X-ray of the right wrist, please.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get an X-ray of the right lower leg.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed a CT scan of the sinuses, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule a CT scan of the sinuses with contrast for next week?,en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an ultrasound of the left lower limb arteries, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an X-ray of the right shoulder as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get an MRI of the right elbow with contrast.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule an MRI of the left breast with contrast for next week?,en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for a CT scan of the right hip with contrast as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an ultrasound of the neck as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get an X-ray of the cervical spine.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule an X-ray of the left thigh for next week?,en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule a CT scan of the right ankle with contrast for next week?,en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MR arthrogram of the left shoulder, please.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for a CT scan of the right elbow, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get a bone density scan of the lumbar spine.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an MRI of the left elbow.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an X-ray of the chest, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed a CT scan of the right ankle, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the heart, please.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the heart with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for a CT scan of the right elbow with contrast.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an ultrasound of the pregnancy (2nd trimester) as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for a CT scan of the lumbar spine with contrast as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for a bone density scan of the whole body.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the prostate with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for a CT scan of the chest.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get an ultrasound of the left ankle.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I would like to book an appointment for an ultrasound of the right lower limb veins.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an MRI of the pituitary gland, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an MRI of the left foot with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"Hi, I need to get an X-ray of the lumbar spine.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for an ultrasound of the left knee as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule a CT arthrogram of the right knee for next week?,en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for a CT scan of the kidneys and urinary tract with contrast, please.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"I'm looking for an appointment for an X-ray of the right elbow, please.",en,en,1.0,1,0.1
+langid,phrases,"Hello, I'd like an appointment for a CT arthrogram of the left shoulder as soon as possible.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an X-ray of the right knee, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,"My doctor prescribed an X-ray of the right hand, I need an appointment.",en,en,1.0,1,0.1
+langid,phrases,Can I schedule an MRI of the pelvis with contrast for next week?,en,en,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que une mammographie du sein, côté droite est possible demain ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que une radio du coude, côté gauche est possible demain ?",fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que une IRM du rachis dorsal est possible demain ?,fr,fr,1.0,1,0.1
+langid,phrases,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",fr,fr,1.0,1,0.1
+langid,phrases,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT scan of the left shoulder with contrast at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you perform an MRI of the right knee at your center?,en,en,1.0,1,0.1
+langid,phrases,When is the next available slot for an X-ray of the left shoulder?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT scan of the chest with contrast at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you perform an MRI of the left shoulder with contrast at your center?,en,en,1.0,1,0.1
+langid,phrases,Is an X-ray of the chest possible tomorrow?,en,en,1.0,1,0.1
+langid,phrases,Do you have availability for an MRI of the right shoulder with contrast this week?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT scan of the right ankle at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you perform an MRI of the left elbow at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you have availability for a CT scan of the left elbow this week?,en,en,1.0,1,0.1
+langid,phrases,Do you perform an MRI of the left ankle at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you perform an MR arthrogram of the right hip at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you have availability for an ultrasound of the prostate this week?,en,en,1.0,1,0.1
+langid,phrases,Is a mammogram of the bilateral breast (tomosynthesis) possible tomorrow?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT arthrogram of the left hip at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you have availability for an MRI of the left foot this week?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,0.1
+langid,phrases,Do you perform a CT scan of the thoracic spine with contrast at your center?,en,en,1.0,1,0.1
+langid,phrases,Is a CT scan of the right elbow possible tomorrow?,en,en,1.0,1,0.1
+langid,phrases,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",fr,fr,1.0,1,0.1
+langid,phrases,Je veux annuler mon rendez-vous de jeudi.,fr,fr,1.0,1,0.1
+langid,phrases,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,fr,fr,1.0,1,0.1
+langid,phrases,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,phrases,Je voudrais modifier la date de mon examen déjà réservé.,fr,fr,1.0,1,0.1
+langid,phrases,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.",fr,fr,1.0,1,0.1
+langid,phrases,"Je dois reporter mon rendez-vous, c'est possible ?",fr,fr,0.996,1,0.1
+langid,phrases,"J'ai réservé hier, je voudrais changer l'horaire.",fr,fr,1.0,1,0.1
+langid,phrases,"Hello, I already have an appointment and I would like to move it.",en,en,1.0,1,0.1
+langid,phrases,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,phrases,Can you confirm the time of my appointment?,en,en,1.0,1,0.1
+langid,phrases,"I have an appointment tomorrow, can I move it to next week?",en,en,1.0,1,0.1
+langid,phrases,I would like to change the date of my booked exam.,en,en,1.0,1,0.1
+langid,phrases,"Hi, I have an appointment on Monday, what time exactly is it?",en,en,1.0,1,0.1
+langid,phrases,"I need to reschedule my appointment, is that possible?",en,en,1.0,1,0.1
+langid,phrases,I booked yesterday and I would like to change the time.,en,en,1.0,1,0.1
+langid,phrases,Quels sont vos horaires d'ouverture ?,fr,fr,1.0,1,0.1
+langid,phrases,Où se trouve le centre d'imagerie ?,fr,fr,1.0,1,0.1
+langid,phrases,Est-ce qu'il y a un parking près du centre ?,fr,fr,1.0,1,0.1
+langid,phrases,Quels documents dois-je apporter le jour de l'examen ?,fr,fr,1.0,1,0.1
+langid,phrases,Acceptez-vous la carte CNAM ?,fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que je dois apporter ma prescription ?,fr,fr,1.0,1,0.1
+langid,phrases,Quel est le numéro de téléphone du centre ?,fr,fr,1.0,1,0.1
+langid,phrases,Comment puis-je récupérer mes résultats ?,fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,0.1
+langid,phrases,Acceptez-vous le paiement par carte bancaire ?,fr,fr,1.0,1,0.1
+langid,phrases,What are your opening hours?,en,en,1.0,1,0.1
+langid,phrases,Where is the imaging center located?,en,en,1.0,1,0.1
+langid,phrases,Is there a parking lot near the center?,en,en,1.0,1,0.1
+langid,phrases,Which documents should I bring on the day of the exam?,en,en,1.0,1,0.1
+langid,phrases,Do you accept CNAM insurance?,en,en,0.992,1,0.1
+langid,phrases,Do I need to bring my prescription?,en,en,1.0,1,0.1
+langid,phrases,What is the phone number of the center?,en,en,1.0,1,0.1
+langid,phrases,How can I collect my results?,en,en,1.0,1,0.1
+langid,phrases,Is the center accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,phrases,Do you accept credit card payments?,en,en,0.994,1,0.1
+langid,phrases,Est-ce que le docteur est disponible demain ?,fr,fr,1.0,1,0.1
+langid,phrases,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,phrases,Y a-t-il une femme radiologue au centre ?,fr,fr,1.0,1,0.1
+langid,phrases,Le médecin est-il disponible lundi matin ?,fr,fr,1.0,1,0.1
+langid,phrases,Quels sont les jours de présence du radiologue ?,fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que je peux voir le médecin aujourd'hui ?,fr,fr,1.0,1,0.1
+langid,phrases,Le docteur reçoit-il le samedi ?,fr,fr,1.0,1,0.1
+langid,phrases,Pouvez-vous me dire quand le radiologue est disponible ?,fr,fr,1.0,1,0.1
+langid,phrases,Is the doctor available tomorrow?,en,en,1.0,1,0.1
+langid,phrases,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,phrases,Is there a female radiologist at the center?,en,en,1.0,1,0.1
+langid,phrases,Is the doctor available on Monday morning?,en,en,1.0,1,0.1
+langid,phrases,Which days is the radiologist present?,en,en,1.0,1,0.1
+langid,phrases,Can I see the doctor today?,en,en,1.0,1,0.1
+langid,phrases,Does the doctor see patients on Saturday?,en,en,1.0,1,0.1
+langid,phrases,Can you tell me when the radiologist is available?,en,en,1.0,1,0.1
+langid,phrases,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?",fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,fr,fr,1.0,1,0.1
+langid,phrases,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?",fr,fr,1.0,1,0.1
+langid,phrases,Je voudrais parler à un médecin de mon traitement.,fr,fr,1.0,1,0.1
+langid,phrases,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,fr,fr,1.0,1,0.1
+langid,phrases,J'ai une réclamation à faire concernant ma facture.,fr,fr,1.0,1,0.1
+langid,phrases,Je veux parler à un responsable.,fr,fr,1.0,1,0.1
+langid,phrases,Est-ce que je peux avoir un avis sur ma radio ?,fr,fr,1.0,1,0.1
+langid,phrases,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?",fr,fr,1.0,1,0.1
+langid,phrases,Pouvez-vous interpréter mes résultats d'IRM ?,fr,fr,1.0,1,0.1
+langid,phrases,"I have had severe chest pain since this morning, is it serious?",en,en,1.0,1,0.1
+langid,phrases,Is my exam really necessary for my problem?,en,en,1.0,1,0.1
+langid,phrases,"What is the result of my CT scan, should I be worried?",en,en,1.0,1,0.1
+langid,phrases,I would like to talk to a doctor about my treatment.,en,en,1.0,1,0.1
+langid,phrases,Can you tell me if I should take my medication before the exam?,en,en,1.0,1,0.1
+langid,phrases,I have a complaint about my invoice.,en,en,1.0,1,0.1
+langid,phrases,I want to speak to a manager.,en,en,1.0,1,0.1
+langid,phrases,Can I get an opinion on my X-ray?,en,en,1.0,1,0.1
+langid,phrases,"I don't feel well, should I go to the emergency room?",en,en,1.0,1,0.1
+langid,phrases,Can you interpret my MRI results?,en,en,0.982,1,0.1
+langid,phrases,"Vous ne comprenez rien, je vous ai déjà dit trois fois !",fr,fr,1.0,1,0.1
+langid,phrases,"C'est n'importe quoi, passez-moi quelqu'un de réel !",fr,fr,1.0,1,0.1
+langid,phrases,J'en ai marre de répéter la même chose à cette machine.,fr,fr,1.0,1,0.1
+langid,phrases,"Ce système est nul, je veux un humain tout de suite !",fr,fr,1.0,1,0.1
+langid,phrases,"Vous êtes inutile, ça ne marche jamais !",fr,fr,1.0,1,0.1
+langid,phrases,"Je perds mon temps avec ce robot, passez-moi un agent.",fr,fr,1.0,1,0.1
+langid,phrases,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !",fr,fr,1.0,1,0.1
+langid,phrases,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !",fr,fr,1.0,1,0.1
+langid,phrases,"You don't understand anything, I already told you three times!",en,en,1.0,1,0.1
+langid,phrases,"This is ridiculous, give me a real person!",en,en,1.0,1,0.1
+langid,phrases,I'm tired of repeating the same thing to this machine.,en,en,1.0,1,0.1
+langid,phrases,"This system is terrible, I want a human right now!",en,en,1.0,1,0.1
+langid,phrases,"You are useless, it never works!",en,en,1.0,1,0.1
+langid,phrases,"I'm wasting my time with this robot, give me an agent.",en,en,1.0,1,0.1
+langid,phrases,"That's enough, I have already repeated myself several times, this is unbearable!",en,en,1.0,1,0.1
+langid,phrases,"Stop asking me the same questions, this is ridiculously slow!",en,en,1.0,1,0.1
+langid,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,0.2
+langid,transcriptions,"Mon jour, je voudais promrer le monde des vieux formimiques amer Rogus de Fornier fortune de Ottawa's Fungs",fr,fr,1.0,1,0.1
+langid,transcriptions,üzerineトモをね足が大変な образですか。,fr,en,1.0,0,0.1
+langid,transcriptions,"Salut, j'ai besoin de passer un scanner du genu, côté gauche.",fr,fr,1.0,1,0.1
+langid,transcriptions,tenha une piece d'avance pour témoire la,fr,fr,1.0,1,0.1
+langid,transcriptions,まぁ姐 Notre Dameでετεくれるのな fluidではないのでBig Baby,fr,en,1.0,0,0.1
+langid,transcriptions,Est-ce que je peux réserver une irème du racie d'orsale la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Cette surplus tombe,fr,fr,0.998,1,0.1
+langid,transcriptions,Parkero физではには 今では 死は開いてあった burgerでは役丸をラッシュしてない,fr,en,1.0,0,0.1
+langid,transcriptions,Est-ce que je peux réserver une iraime du coup de côté gauche avec un gestion la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,"Est-ce que je peux vous aider et irer à une du poudre? Coupébouch, elle est un gestion la semaine prochaine?",fr,fr,1.0,1,0.1
+langid,transcriptions,一度手に伴う意味ができる一度手に伴ってきてる一度手に伴ってきてる,fr,en,1.0,0,0.1
+langid,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littéroucée des tromples plutôt possibles.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je 몰� righte, dont zip hororin. La",fr,en,0.999,0,0.1
+langid,transcriptions,足りないからわかりBut my heart cannot be trustless,fr,en,1.0,0,0.1
+langid,transcriptions,Mon m'est de ça ma prescrit une écographie de la tiroides. Je veux un rendez-vous.,fr,fr,1.0,1,0.1
+langid,transcriptions,Moi regardez ça ma précie une necographie de la Too-RoyDetse. Je vaisvent avoir đivé.,fr,fr,1.0,1,0.1
+langid,transcriptions,あの子私もあるフレス subconscious,fr,en,1.0,0,0.1
+langid,transcriptions,Avez-vous de la disponibilité pour un scanner de la enche? Côté gauche avec un géction cette semaine?,fr,fr,1.0,1,0.1
+langid,transcriptions,En début de la distance girlu опومétique au reste à main de l'âsch fellowfi gooch avec un j Wednesday mence,fr,fr,1.0,1,0.1
+langid,transcriptions,"先ほどでダheaded when I sleep, couldn't stand in a sleep触る時が先ほど一つ Split",fr,en,1.0,0,0.1
+langid,transcriptions,Avez-vous de la disponibilité pour une hierème du genou ? Côté droite avec un gestion cette semaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,"En visu de la disconnaie d'un petit pour une iraine d'un petit, que tu dois t'avais conjections cette semaine.",fr,fr,1.0,1,0.1
+langid,transcriptions,試合で編集する波の果れる,fr,fr,0.702,1,0.1
+langid,transcriptions,Je veux améliorer mon rendez-vous de jeudi.,fr,fr,1.0,1,0.1
+langid,transcriptions,"Avec la vidéo, j'ai",fr,fr,1.0,1,0.1
+langid,transcriptions,이거 써 Mutter мы 노래를 갖고 confrontation,fr,fr,0.805,1,0.1
+langid,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Ce ne fait la sorte qui estboro. Keit qui새 le centrades.,fr,fr,1.0,1,0.1
+langid,transcriptions,初め lekな1600 teaches in the dormir,fr,en,1.0,0,0.1
+langid,transcriptions,Je voudrais savoir qu'en Radio-Logue est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,Je voudrais savoir qu'on le radio-là du présent toute semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,どうやってARTは 壁塑に gioばてくってもやる,fr,en,1.0,0,0.1
+langid,transcriptions,"C'est n'importe quoi, pas si moi quelqu'un de réelle.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Ты Moremen Popпипла,早им What Il jam The Rail.",fr,en,1.0,0,0.1
+langid,transcriptions,この階方面に CBDだけか枝も串をして complete,fr,en,1.0,0,0.1
+langid,transcriptions,Can I schedule an ultrasound of the Carated Artaries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound at the Carated Artaries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound that the calorie dietary connects green?,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck Sysunus possible.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck, this soon as possible.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the Biodact 15 as possible.",en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor described the CCTV scan of the cervical spine I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to welcome a appointment for an ultrasound at the Aprimonio.",en,en,1.0,1,0.1
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.1
+langid,transcriptions,"I'm looking for an appointment for an MRI at the left ankle, please.",en,en,1.0,1,0.1
+langid,transcriptions,I'm looking for an appointment for an MRI of the last time called clean.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan as the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,transcriptions,Do you have a vein of ability for an MRI or for right time? You come cross quickly.,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan as a signage that your sensor?,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,I want to come to my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,through the center accessible to people with reduced mobility.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this field.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,Thank you for your particular. Give me a real person.,en,en,0.99,1,0.1
+langid,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour mes écographies du poignol, côté de moi.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Says, п Bridal, отца мобиль, день,",fr,en,1.0,0,0.1
+langid,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Sainz, j'ai besoin d'épasser un scamert de Jean-Cotége.",fr,fr,1.0,1,0.1
+langid,transcriptions,Фамиases». Т hurricanesooo.,fr,en,0.982,0,0.1
+langid,transcriptions,Est-ce que je peux réserver une hier-m du racisme d'Orsale la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Est-ce que je peux révérer une hier-end du Rashid d'Orsane la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Sent este ex över de la mea cu mha inustre la sufenere,fr,fr,1.0,1,0.1
+langid,transcriptions,"Est-ce que je peux réserver une IRM du Poudre, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,transcriptions,"Est-ce que je peux vous envier une IRM du Poude, côté gauche avec un gestion la semaine prochaine ?",fr,fr,1.0,1,0.1
+langid,transcriptions,"Все, это не illuminoriginal неётся Дес audible, так и не повеж известно愛77",fr,en,1.0,0,0.1
+langid,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littérise et des troncs de plutôt possible.",fr,fr,1.0,1,0.1
+langid,transcriptions,and we analytical 120 mile so is the questions.,fr,en,1.0,0,0.1
+langid,transcriptions,Mon médecin m'a prescrit une écographie de la tiroïde. Je veux un rendez-vous.,fr,fr,1.0,1,0.1
+langid,transcriptions,Mon édition m'a prescrit une écografe de la chirale de... Je veux un rendez-vous.,fr,fr,1.0,1,0.1
+langid,transcriptions,飴に対して指で een発表前ボールに行って はい,fr,en,1.0,0,0.1
+langid,transcriptions,avez-vous de la disponibilité pour un scanner de la hauches ? Côté gauche avec injection cette semaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Un des vues de la disponibilité pour un scamaire de la roche. Coupé gauche avec un jection ce que c'est l'un.,fr,fr,1.0,1,0.1
+langid,transcriptions,Hataćczy de la vista minor y se adjectBROS usted que ve su al instrumento de forma voor,fr,fr,1.0,1,0.1
+langid,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,transcriptions,"Un des vous de la disponibilité pour une IRM du Genie, côté droite avec un gestion sexe-man ?",fr,fr,1.0,1,0.1
+langid,transcriptions,Peu並 desologies de l'ab Between señora nominated displays une briefSPEAKER,fr,fr,1.0,1,0.1
+langid,transcriptions,Je veux amuler mon rendez-vous de jeudi.,fr,fr,1.0,1,0.1
+langid,transcriptions,Jésus a indien en unlikely duetché minions...,fr,fr,1.0,1,0.2
+langid,transcriptions,過去 они били назад ихmusência,fr,en,1.0,0,0.3
+langid,transcriptions,Est ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,0.3
+langid,transcriptions,Est-ce que le centre est accessible aux personnes à mobiliser réglés ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Это такой PK-개тор.,fr,en,1.0,0,0.1
+langid,transcriptions,Je voudrais savoir quand le radio-lovi est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,"Good as always, my life is buddy. I feel very fresh tomorrow. donor",fr,en,1.0,0,0.3
+langid,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,1.0,1,0.2
+langid,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,1.0,1,0.1
+langid,transcriptions,el m repeato yebe,fr,en,1.0,0,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid artery the next week?,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck so soon as possible.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the BialDuck as soon as possible.",en,en,1.0,1,0.2
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the BiLGAX 15 is possible.",en,en,1.0,1,0.1
+langid,transcriptions,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor described the CT scan as the cervical spine I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the epilogue.",en,en,1.0,1,0.1
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.2
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankles, please.",en,en,1.0,1,0.1
+langid,transcriptions,I'm looking for an appointment for an MRI of the left-hand closed case.,en,en,1.0,1,0.1
+langid,transcriptions,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan at the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.2
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,transcriptions,Do you have a vanability for an MRI at the right time with contrast this week?,en,en,1.0,1,0.2
+langid,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,0.2
+langid,transcriptions,Do you perform a C-T scan at the signage room at your centre?,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,Is the center accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,In the center it's possible for people with reduced mobility.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this room.,en,en,1.0,1,0.1
+langid,transcriptions,This is Ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une échographie du poignet côté droite.",fr,fr,1.0,1,0.1
+langid,transcriptions,この人と例えどうなったのかこの伸び分けの私の独自は見ると疑 find果に届むn,fr,en,1.0,0,0.1
+langid,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Sanie, j'ai besoin de patience, canard du genou, côté gauche.",fr,fr,1.0,1,0.1
+langid,transcriptions,"comme des besoins de patients, comme des besoins de toutes les deux.",fr,fr,1.0,1,0.1
+langid,transcriptions,Est-ce que je peux réserver une IRM du Rachis d'Orsal la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Est-ce que je peux regarder une Yérem du Rachid d'Orsal la semaine prochaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Nefis gürültü greksiyonIL 거의 gelmiş,fr,en,1.0,0,0.1
+langid,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,0.2
+langid,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,1.0,1,0.2
+langid,transcriptions,uted des Bienopen s'évers calculate,fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possibles.",fr,fr,1.0,1,0.1
+langid,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de mutérus et des troncles plutôt possibles.",fr,fr,1.0,1,0.1
+langid,transcriptions,"ﷸ, ḍект Ḛ tumor ḍha stitches ḯq ḍp시�bitd seasons,  Kayla да ᕦätaso .",fr,en,1.0,0,0.1
+langid,transcriptions,Mon médecin m'a prescrit une échographie de la tiroïde. Je veux un rendez-vous.,fr,fr,1.0,1,0.1
+langid,transcriptions,Mon médecin m'a prestré une échographie de la tyroïde. Je veux un rendez-vous.,fr,fr,1.0,1,0.1
+langid,transcriptions,この日で生ま characters  seu gente,fr,en,0.943,0,0.1
+langid,transcriptions,Avez-vous de la disponibilité pour un scanner de la hanche ? Côté gauche avec injection cette semaine ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Avez-vous de la disponibilité pour un scanner de la roche ? Côté gauche avec injection ce cimet ?,fr,fr,1.0,1,0.1
+langid,transcriptions,"Abrés de la enveloppe sur une couche canadine, sur un COMOclea reche, C 330 First crownireniciens-plein,",fr,fr,1.0,1,0.1
+langid,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,1.0,1,0.1
+langid,transcriptions,agleurengive pinned,fr,fr,0.806,1,0.1
+langid,transcriptions,Je veux annuler mon rendez-vous de jeudi.,fr,fr,1.0,1,0.1
+langid,transcriptions,Je vous amivez mon rendez-vous de jour.,fr,fr,1.0,1,0.1
+langid,transcriptions,ここはみるみるみるみるみる,fr,en,1.0,0,0.1
+langid,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Est-ce que le sang est accessible au pincement à mobilité réduite ?,fr,fr,1.0,1,0.1
+langid,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,1.0,1,0.1
+langid,transcriptions,So we'll be three after the morning festival.,fr,en,1.0,0,0.1
+langid,transcriptions,C'est n'importe quoi. Passez-moi quelqu'un de réel.,fr,fr,1.0,1,0.1
+langid,transcriptions,C'est n'importe quoi. Fassez-moi quelqu'un de réel.,fr,fr,1.0,1,0.1
+langid,transcriptions,"ivities for our financial specific reasons,",fr,en,1.0,0,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,1.0,1,0.1
+langid,transcriptions,Can I schedule an ultrasound of the carotid artery for next week?,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I'd like an appointment for an MRI of the bile duct as soon as possible.",en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,1.0,1,0.1
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.1
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.2
+langid,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,1.0,1,0.1
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,1.0,1,0.2
+langid,transcriptions,Do you have availability for an MRI at the right hand with contrast this week?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,0.1
+langid,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,1.0,1,0.2
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.2
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday.,en,en,1.0,1,0.1
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.2
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.2
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,This is ridiculous. Give me a real person.,en,en,1.0,1,0.1
+langid,transcriptions,bonjour je voudrais prendre rendez-vous pour une échographie du poignet côté droite,fr,fr,1.0,1,0.1
+langid,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet côté droite,fr,fr,1.0,1,0.1
+langid,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet photographe,fr,fr,1.0,1,0.1
+langid,transcriptions,salut j'ai besoin de passer un scanner du genou côté gauche,fr,fr,1.0,1,0.2
+langid,transcriptions,j'ai besoin de passer un scanner du génie côté gauche,fr,fr,1.0,1,0.1
+langid,transcriptions,j'ai besoin de passer un scanner côté gauche,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que je peux regarder une IRM du Sud côté gauche avec injection la semaine prochaine,fr,fr,1.0,1,0.1
+langid,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,1.0,1,0.1
+langid,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,1.0,1,0.1
+langid,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus le plus possible,fr,fr,1.0,1,0.1
+langid,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,0.1
+langid,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,0.1
+langid,transcriptions,mets-nous le son apprécié une échographie de la thyroïde je veux un rendez-vous,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité sur un scanner de la hanche TTB avec injection 4 km,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec l'injection cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,1.0,1,0.1
+langid,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,1.0,1,0.1
+langid,transcriptions,je vais annuler mon rendez-vous de jeudi,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,0.1
+langid,transcriptions,est-ce que l'essence est accessible aux personnes à mobilité réduite,fr,fr,1.0,1,0.1
+langid,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,1.0,1,0.1
+langid,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,0.1
+langid,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,0.1
+langid,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,1.0,1,0.1
+langid,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,1.0,1,0.1
+langid,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,1.0,1,0.1
+langid,transcriptions,how do I schedule an ultrasound of the Carotid artery the next week,en,en,1.0,1,0.1
+langid,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,1.0,1,0.1
+langid,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,1.0,1,0.1
+langid,transcriptions,hello I'd like an appointment for an MRI of the bile duct system is possible,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed the CT scan of the cervical spine I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,0.1
+langid,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,0.1
+langid,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,1.0,1,0.1
+langid,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,0.1
+langid,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,0.1
+langid,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,1.0,1,0.1
+langid,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,0.1
+langid,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,0.1
+langid,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,1.0,1,0.1
+langid,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,0.1
+langid,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,0.1
+langid,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,0.1
+langid,transcriptions,I want to cancel my appointment on Thursday,en,en,1.0,1,0.1
+langid,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,0.1
+langid,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,0.1
+langid,transcriptions,is the center accessible for people with reduced Mobility,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,0.1
+langid,transcriptions,I would like to know when the radiologist is in this week,en,en,1.0,1,0.1
+langid,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,0.1
+langid,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,0.1
+langid,transcriptions,this is ridiculous give me a real person,en,en,1.0,1,0.1
+xlm-roberta,phrases,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",fr,fr,0.993,1,47.6
+xlm-roberta,phrases,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",fr,fr,0.993,1,48.4
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une radio du crâne.",fr,fr,0.993,1,47.0
+xlm-roberta,phrases,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",fr,fr,0.993,1,42.4
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",fr,fr,0.992,1,48.0
+xlm-roberta,phrases,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,0.994,1,40.0
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",fr,fr,0.993,1,51.4
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",fr,fr,0.993,1,49.2
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",fr,fr,0.994,1,46.4
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",fr,fr,0.992,1,50.5
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",fr,fr,0.991,1,53.3
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",fr,fr,0.993,1,51.9
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",fr,fr,0.992,1,56.8
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,0.993,1,55.4
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",fr,fr,0.991,1,48.7
+xlm-roberta,phrases,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",fr,fr,0.993,1,50.1
+xlm-roberta,phrases,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",fr,fr,0.992,1,42.9
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",fr,fr,0.991,1,45.8
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",fr,fr,0.993,1,41.3
+xlm-roberta,phrases,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",fr,fr,0.992,1,45.4
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",fr,fr,0.992,1,54.0
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",fr,fr,0.993,1,50.0
+xlm-roberta,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",fr,fr,0.993,1,55.0
+xlm-roberta,phrases,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,0.993,1,67.8
+xlm-roberta,phrases,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",fr,fr,0.993,1,73.3
+xlm-roberta,phrases,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",fr,fr,0.994,1,72.8
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",fr,fr,0.992,1,71.4
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",fr,fr,0.992,1,48.7
+xlm-roberta,phrases,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",fr,fr,0.992,1,56.9
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",fr,fr,0.993,1,53.6
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",fr,fr,0.992,1,50.3
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",fr,fr,0.994,1,47.2
+xlm-roberta,phrases,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",fr,fr,0.993,1,49.0
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",fr,fr,0.992,1,55.9
+xlm-roberta,phrases,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",fr,fr,0.993,1,49.8
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",fr,fr,0.994,1,51.7
+xlm-roberta,phrases,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,fr,fr,0.994,1,52.5
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",fr,fr,0.994,1,52.8
+xlm-roberta,phrases,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",fr,fr,0.993,1,44.3
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",fr,fr,0.994,1,47.7
+xlm-roberta,phrases,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",fr,fr,0.992,1,44.1
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",fr,fr,0.993,1,51.5
+xlm-roberta,phrases,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",fr,fr,0.993,1,52.0
+xlm-roberta,phrases,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",fr,fr,0.993,1,58.5
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",fr,fr,0.992,1,43.1
+xlm-roberta,phrases,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,0.993,1,41.4
+xlm-roberta,phrases,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",fr,fr,0.994,1,41.1
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",fr,fr,0.992,1,45.7
+xlm-roberta,phrases,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",fr,fr,0.993,1,48.5
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",fr,fr,0.992,1,54.2
+xlm-roberta,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",fr,fr,0.994,1,47.8
+xlm-roberta,phrases,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",fr,fr,0.993,1,43.6
+xlm-roberta,phrases,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",fr,fr,0.992,1,43.2
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",fr,fr,0.992,1,54.3
+xlm-roberta,phrases,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",fr,fr,0.993,1,52.0
+xlm-roberta,phrases,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",fr,fr,0.991,1,53.2
+xlm-roberta,phrases,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",fr,fr,0.994,1,48.6
+xlm-roberta,phrases,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",fr,fr,0.993,1,51.1
+xlm-roberta,phrases,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",fr,fr,0.993,1,58.0
+xlm-roberta,phrases,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",fr,fr,0.993,1,41.6
+xlm-roberta,phrases,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,0.967,1,42.8
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an MRI of the right knee.",en,en,0.967,1,48.6
+xlm-roberta,phrases,"My doctor prescribed an MRI of the pelvis, I need an appointment.",en,en,0.989,1,45.9
+xlm-roberta,phrases,"I'm looking for an appointment for a CT scan of the right shoulder with contrast, please.",en,en,0.982,1,40.5
+xlm-roberta,phrases,"I'm looking for an appointment for an X-ray of the left ribs, please.",en,en,0.981,1,47.0
+xlm-roberta,phrases,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,0.969,1,41.3
+xlm-roberta,phrases,Can I schedule an MRI of the right foot for next week?,en,en,0.924,1,38.4
+xlm-roberta,phrases,"My doctor prescribed an X-ray of the left foot, I need an appointment.",en,en,0.993,1,39.8
+xlm-roberta,phrases,"I'm looking for an appointment for an X-ray of the right wrist, please.",en,en,0.981,1,40.2
+xlm-roberta,phrases,"Hi, I need to get an X-ray of the right lower leg.",en,en,0.977,1,41.4
+xlm-roberta,phrases,"My doctor prescribed a CT scan of the sinuses, I need an appointment.",en,en,0.992,1,44.3
+xlm-roberta,phrases,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",en,en,0.994,1,42.7
+xlm-roberta,phrases,Can I schedule a CT scan of the sinuses with contrast for next week?,en,en,0.978,1,39.3
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,43.6
+xlm-roberta,phrases,"My doctor prescribed an ultrasound of the left lower limb arteries, I need an appointment.",en,en,0.992,1,45.7
+xlm-roberta,phrases,"Hello, I'd like an appointment for an X-ray of the right shoulder as soon as possible.",en,en,0.982,1,41.4
+xlm-roberta,phrases,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",en,en,0.972,1,42.7
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",en,en,0.984,1,51.9
+xlm-roberta,phrases,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",en,en,0.961,1,43.9
+xlm-roberta,phrases,"Hi, I need to get an MRI of the right elbow with contrast.",en,en,0.984,1,40.2
+xlm-roberta,phrases,Can I schedule an MRI of the left breast with contrast for next week?,en,en,0.971,1,39.4
+xlm-roberta,phrases,"Hello, I'd like an appointment for a CT scan of the right hip with contrast as soon as possible.",en,en,0.98,1,43.0
+xlm-roberta,phrases,"Hello, I'd like an appointment for an ultrasound of the neck as soon as possible.",en,en,0.983,1,42.7
+xlm-roberta,phrases,"Hi, I need to get an X-ray of the cervical spine.",en,en,0.969,1,44.0
+xlm-roberta,phrases,Can I schedule an X-ray of the left thigh for next week?,en,en,0.975,1,47.7
+xlm-roberta,phrases,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",en,en,0.993,1,45.4
+xlm-roberta,phrases,Can I schedule a CT scan of the right ankle with contrast for next week?,en,en,0.98,1,46.7
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",en,en,0.97,1,55.3
+xlm-roberta,phrases,"I'm looking for an appointment for an MR arthrogram of the left shoulder, please.",en,en,0.957,1,40.5
+xlm-roberta,phrases,"I'm looking for an appointment for a CT scan of the right elbow, please.",en,en,0.974,1,39.9
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",en,en,0.981,1,40.1
+xlm-roberta,phrases,"Hi, I need to get a bone density scan of the lumbar spine.",en,en,0.969,1,41.3
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an MRI of the left elbow.",en,en,0.972,1,46.2
+xlm-roberta,phrases,"My doctor prescribed an X-ray of the chest, I need an appointment.",en,en,0.993,1,43.5
+xlm-roberta,phrases,"My doctor prescribed a CT scan of the right ankle, I need an appointment.",en,en,0.993,1,49.2
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the heart, please.",en,en,0.957,1,50.6
+xlm-roberta,phrases,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,0.99,1,40.3
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the heart with contrast, please.",en,en,0.967,1,39.7
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",en,en,0.981,1,45.4
+xlm-roberta,phrases,"Hello, I would like to book an appointment for a CT scan of the right elbow with contrast.",en,en,0.987,1,40.4
+xlm-roberta,phrases,"Hello, I'd like an appointment for an ultrasound of the pregnancy (2nd trimester) as soon as possible.",en,en,0.973,1,44.0
+xlm-roberta,phrases,"Hello, I'd like an appointment for a CT scan of the lumbar spine with contrast as soon as possible.",en,en,0.98,1,52.8
+xlm-roberta,phrases,"Hello, I would like to book an appointment for a bone density scan of the whole body.",en,en,0.982,1,47.3
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the prostate with contrast, please.",en,en,0.974,1,49.0
+xlm-roberta,phrases,"Hello, I would like to book an appointment for a CT scan of the chest.",en,en,0.982,1,45.6
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,0.977,1,43.5
+xlm-roberta,phrases,"Hi, I need to get an ultrasound of the left ankle.",en,en,0.982,1,38.9
+xlm-roberta,phrases,"Hello, I would like to book an appointment for an ultrasound of the right lower limb veins.",en,en,0.975,1,40.4
+xlm-roberta,phrases,"My doctor prescribed an MRI of the pituitary gland, I need an appointment.",en,en,0.983,1,41.1
+xlm-roberta,phrases,"I'm looking for an appointment for an MRI of the left foot with contrast, please.",en,en,0.984,1,42.9
+xlm-roberta,phrases,"Hi, I need to get an X-ray of the lumbar spine.",en,en,0.97,1,42.6
+xlm-roberta,phrases,"Hello, I'd like an appointment for an ultrasound of the left knee as soon as possible.",en,en,0.976,1,47.9
+xlm-roberta,phrases,Can I schedule a CT arthrogram of the right knee for next week?,en,en,0.942,1,44.9
+xlm-roberta,phrases,"I'm looking for an appointment for a CT scan of the kidneys and urinary tract with contrast, please.",en,en,0.973,1,53.5
+xlm-roberta,phrases,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,0.992,1,45.8
+xlm-roberta,phrases,"I'm looking for an appointment for an X-ray of the right elbow, please.",en,en,0.974,1,40.7
+xlm-roberta,phrases,"Hello, I'd like an appointment for a CT arthrogram of the left shoulder as soon as possible.",en,en,0.965,1,42.4
+xlm-roberta,phrases,"My doctor prescribed an X-ray of the right knee, I need an appointment.",en,en,0.991,1,46.4
+xlm-roberta,phrases,"My doctor prescribed an X-ray of the right hand, I need an appointment.",en,en,0.993,1,45.3
+xlm-roberta,phrases,Can I schedule an MRI of the pelvis with contrast for next week?,en,en,0.96,1,40.9
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",fr,fr,0.993,1,48.6
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",fr,fr,0.994,1,45.7
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",fr,fr,0.994,1,40.8
+xlm-roberta,phrases,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,fr,fr,0.994,1,45.5
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",fr,fr,0.994,1,46.3
+xlm-roberta,phrases,"Est-ce que une mammographie du sein, côté droite est possible demain ?",fr,fr,0.991,1,40.8
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",fr,fr,0.994,1,48.6
+xlm-roberta,phrases,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,fr,fr,0.993,1,40.5
+xlm-roberta,phrases,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",fr,fr,0.993,1,43.6
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",fr,fr,0.994,1,43.0
+xlm-roberta,phrases,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",fr,fr,0.994,1,51.8
+xlm-roberta,phrases,"Est-ce que une radio du coude, côté gauche est possible demain ?",fr,fr,0.992,1,40.8
+xlm-roberta,phrases,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,fr,fr,0.995,1,48.9
+xlm-roberta,phrases,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",fr,fr,0.993,1,48.1
+xlm-roberta,phrases,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",fr,fr,0.993,1,48.9
+xlm-roberta,phrases,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",fr,fr,0.992,1,48.8
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",fr,fr,0.994,1,49.5
+xlm-roberta,phrases,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,0.994,1,55.8
+xlm-roberta,phrases,Est-ce que une IRM du rachis dorsal est possible demain ?,fr,fr,0.994,1,48.3
+xlm-roberta,phrases,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",fr,fr,0.992,1,48.5
+xlm-roberta,phrases,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,46.1
+xlm-roberta,phrases,Do you perform a CT scan of the left shoulder with contrast at your center?,en,en,0.966,1,39.4
+xlm-roberta,phrases,Do you perform an MRI of the right knee at your center?,en,en,0.906,1,38.6
+xlm-roberta,phrases,When is the next available slot for an X-ray of the left shoulder?,en,en,0.972,1,39.4
+xlm-roberta,phrases,Do you perform a CT scan of the chest with contrast at your center?,en,en,0.956,1,38.8
+xlm-roberta,phrases,Do you perform an MRI of the left shoulder with contrast at your center?,en,en,0.95,1,39.5
+xlm-roberta,phrases,Is an X-ray of the chest possible tomorrow?,en,en,0.835,1,43.1
+xlm-roberta,phrases,Do you have availability for an MRI of the right shoulder with contrast this week?,en,en,0.946,1,48.7
+xlm-roberta,phrases,Do you perform a CT scan of the right ankle at your center?,en,en,0.938,1,44.8
+xlm-roberta,phrases,Do you perform an MRI of the left elbow at your center?,en,en,0.897,1,45.6
+xlm-roberta,phrases,Do you have availability for a CT scan of the left elbow this week?,en,en,0.943,1,50.2
+xlm-roberta,phrases,Do you perform an MRI of the left ankle at your center?,en,en,0.913,1,45.0
+xlm-roberta,phrases,Do you perform an MR arthrogram of the right hip at your center?,en,en,0.899,1,39.5
+xlm-roberta,phrases,Do you have availability for an ultrasound of the prostate this week?,en,en,0.933,1,45.0
+xlm-roberta,phrases,Is a mammogram of the bilateral breast (tomosynthesis) possible tomorrow?,en,en,0.811,1,48.9
+xlm-roberta,phrases,Do you perform a CT arthrogram of the left hip at your center?,en,en,0.935,1,48.5
+xlm-roberta,phrases,Do you have availability for an MRI of the left foot this week?,en,en,0.899,1,43.5
+xlm-roberta,phrases,Do you perform a CT scan of the sinuses at your center?,en,en,0.947,1,43.0
+xlm-roberta,phrases,Do you perform a CT scan of the thoracic spine with contrast at your center?,en,en,0.947,1,40.5
+xlm-roberta,phrases,Is a CT scan of the right elbow possible tomorrow?,en,en,0.839,1,39.3
+xlm-roberta,phrases,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",fr,fr,0.991,1,40.0
+xlm-roberta,phrases,Je veux annuler mon rendez-vous de jeudi.,fr,fr,0.993,1,38.1
+xlm-roberta,phrases,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,fr,fr,0.994,1,39.0
+xlm-roberta,phrases,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?",fr,fr,0.993,1,49.7
+xlm-roberta,phrases,Je voudrais modifier la date de mon examen déjà réservé.,fr,fr,0.992,1,38.5
+xlm-roberta,phrases,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.",fr,fr,0.993,1,40.0
+xlm-roberta,phrases,"Je dois reporter mon rendez-vous, c'est possible ?",fr,fr,0.805,1,38.0
+xlm-roberta,phrases,"J'ai réservé hier, je voudrais changer l'horaire.",fr,fr,0.993,1,38.3
+xlm-roberta,phrases,"Hello, I already have an appointment and I would like to move it.",en,en,0.994,1,39.9
+xlm-roberta,phrases,I want to cancel my appointment on Thursday.,en,en,0.993,1,36.9
+xlm-roberta,phrases,Can you confirm the time of my appointment?,en,en,0.992,1,41.3
+xlm-roberta,phrases,"I have an appointment tomorrow, can I move it to next week?",en,en,0.992,1,47.1
+xlm-roberta,phrases,I would like to change the date of my booked exam.,en,en,0.993,1,40.6
+xlm-roberta,phrases,"Hi, I have an appointment on Monday, what time exactly is it?",en,en,0.992,1,38.7
+xlm-roberta,phrases,"I need to reschedule my appointment, is that possible?",en,en,0.993,1,39.0
+xlm-roberta,phrases,I booked yesterday and I would like to change the time.,en,en,0.994,1,38.8
+xlm-roberta,phrases,Quels sont vos horaires d'ouverture ?,fr,fr,0.995,1,42.3
+xlm-roberta,phrases,Où se trouve le centre d'imagerie ?,fr,fr,0.991,1,43.1
+xlm-roberta,phrases,Est-ce qu'il y a un parking près du centre ?,fr,fr,0.993,1,49.1
+xlm-roberta,phrases,Quels documents dois-je apporter le jour de l'examen ?,fr,fr,0.992,1,47.0
+xlm-roberta,phrases,Acceptez-vous la carte CNAM ?,fr,fr,0.994,1,45.3
+xlm-roberta,phrases,Est-ce que je dois apporter ma prescription ?,fr,fr,0.943,1,37.2
+xlm-roberta,phrases,Quel est le numéro de téléphone du centre ?,fr,fr,0.991,1,37.2
+xlm-roberta,phrases,Comment puis-je récupérer mes résultats ?,fr,fr,0.995,1,37.4
+xlm-roberta,phrases,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,0.992,1,39.5
+xlm-roberta,phrases,Acceptez-vous le paiement par carte bancaire ?,fr,fr,0.993,1,42.0
+xlm-roberta,phrases,What are your opening hours?,en,en,0.962,1,36.8
+xlm-roberta,phrases,Where is the imaging center located?,en,en,0.974,1,38.0
+xlm-roberta,phrases,Is there a parking lot near the center?,en,en,0.984,1,40.3
+xlm-roberta,phrases,Which documents should I bring on the day of the exam?,en,en,0.977,1,45.6
+xlm-roberta,phrases,Do you accept CNAM insurance?,en,en,0.83,1,44.0
+xlm-roberta,phrases,Do I need to bring my prescription?,en,en,0.992,1,36.2
+xlm-roberta,phrases,What is the phone number of the center?,en,en,0.974,1,40.1
+xlm-roberta,phrases,How can I collect my results?,en,en,0.993,1,39.3
+xlm-roberta,phrases,Is the center accessible for people with reduced mobility?,en,en,0.971,1,38.2
+xlm-roberta,phrases,Do you accept credit card payments?,en,en,0.993,1,37.4
+xlm-roberta,phrases,Est-ce que le docteur est disponible demain ?,fr,fr,0.993,1,37.8
+xlm-roberta,phrases,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,0.993,1,38.0
+xlm-roberta,phrases,Y a-t-il une femme radiologue au centre ?,fr,fr,0.993,1,38.4
+xlm-roberta,phrases,Le médecin est-il disponible lundi matin ?,fr,fr,0.988,1,41.8
+xlm-roberta,phrases,Quels sont les jours de présence du radiologue ?,fr,fr,0.993,1,37.8
+xlm-roberta,phrases,Est-ce que je peux voir le médecin aujourd'hui ?,fr,fr,0.994,1,38.3
+xlm-roberta,phrases,Le docteur reçoit-il le samedi ?,fr,fr,0.992,1,37.7
+xlm-roberta,phrases,Pouvez-vous me dire quand le radiologue est disponible ?,fr,fr,0.987,1,38.2
+xlm-roberta,phrases,Is the doctor available tomorrow?,en,en,0.963,1,38.0
+xlm-roberta,phrases,I would like to know when the radiologist is in this week.,en,en,0.974,1,44.6
+xlm-roberta,phrases,Is there a female radiologist at the center?,en,en,0.96,1,37.5
+xlm-roberta,phrases,Is the doctor available on Monday morning?,en,en,0.973,1,39.1
+xlm-roberta,phrases,Which days is the radiologist present?,en,en,0.865,1,37.9
+xlm-roberta,phrases,Can I see the doctor today?,en,en,0.992,1,36.6
+xlm-roberta,phrases,Does the doctor see patients on Saturday?,en,en,0.947,1,39.1
+xlm-roberta,phrases,Can you tell me when the radiologist is available?,en,en,0.982,1,43.6
+xlm-roberta,phrases,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?",fr,fr,0.993,1,41.2
+xlm-roberta,phrases,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,fr,fr,0.992,1,38.1
+xlm-roberta,phrases,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?",fr,fr,0.991,1,42.1
+xlm-roberta,phrases,Je voudrais parler à un médecin de mon traitement.,fr,fr,0.991,1,41.3
+xlm-roberta,phrases,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,fr,fr,0.994,1,48.5
+xlm-roberta,phrases,J'ai une réclamation à faire concernant ma facture.,fr,fr,0.994,1,48.9
+xlm-roberta,phrases,Je veux parler à un responsable.,fr,fr,0.993,1,41.2
+xlm-roberta,phrases,Est-ce que je peux avoir un avis sur ma radio ?,fr,fr,0.994,1,46.2
+xlm-roberta,phrases,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?",fr,fr,0.992,1,47.9
+xlm-roberta,phrases,Pouvez-vous interpréter mes résultats d'IRM ?,fr,fr,0.995,1,38.3
+xlm-roberta,phrases,"I have had severe chest pain since this morning, is it serious?",en,en,0.992,1,39.7
+xlm-roberta,phrases,Is my exam really necessary for my problem?,en,en,0.993,1,36.8
+xlm-roberta,phrases,"What is the result of my CT scan, should I be worried?",en,en,0.989,1,44.8
+xlm-roberta,phrases,I would like to talk to a doctor about my treatment.,en,en,0.986,1,43.7
+xlm-roberta,phrases,Can you tell me if I should take my medication before the exam?,en,en,0.975,1,41.1
+xlm-roberta,phrases,I have a complaint about my invoice.,en,en,0.993,1,37.9
+xlm-roberta,phrases,I want to speak to a manager.,en,en,0.983,1,36.5
+xlm-roberta,phrases,Can I get an opinion on my X-ray?,en,en,0.938,1,37.9
+xlm-roberta,phrases,"I don't feel well, should I go to the emergency room?",en,en,0.993,1,40.4
+xlm-roberta,phrases,Can you interpret my MRI results?,en,en,0.961,1,41.0
+xlm-roberta,phrases,"Vous ne comprenez rien, je vous ai déjà dit trois fois !",fr,fr,0.994,1,41.9
+xlm-roberta,phrases,"C'est n'importe quoi, passez-moi quelqu'un de réel !",fr,fr,0.993,1,40.2
+xlm-roberta,phrases,J'en ai marre de répéter la même chose à cette machine.,fr,fr,0.993,1,43.2
+xlm-roberta,phrases,"Ce système est nul, je veux un humain tout de suite !",fr,fr,0.991,1,38.2
+xlm-roberta,phrases,"Vous êtes inutile, ça ne marche jamais !",fr,fr,0.994,1,41.5
+xlm-roberta,phrases,"Je perds mon temps avec ce robot, passez-moi un agent.",fr,fr,0.992,1,39.9
+xlm-roberta,phrases,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !",fr,fr,0.992,1,43.4
+xlm-roberta,phrases,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !",fr,fr,0.992,1,43.8
+xlm-roberta,phrases,"You don't understand anything, I already told you three times!",en,en,0.993,1,44.1
+xlm-roberta,phrases,"This is ridiculous, give me a real person!",en,en,0.994,1,41.6
+xlm-roberta,phrases,I'm tired of repeating the same thing to this machine.,en,en,0.992,1,42.7
+xlm-roberta,phrases,"This system is terrible, I want a human right now!",en,en,0.994,1,44.0
+xlm-roberta,phrases,"You are useless, it never works!",en,en,0.993,1,36.5
+xlm-roberta,phrases,"I'm wasting my time with this robot, give me an agent.",en,en,0.989,1,47.2
+xlm-roberta,phrases,"That's enough, I have already repeated myself several times, this is unbearable!",en,en,0.993,1,40.6
+xlm-roberta,phrases,"Stop asking me the same questions, this is ridiculously slow!",en,en,0.994,1,37.8
+xlm-roberta,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une écographie du poignet, côté droite.",fr,fr,0.993,1,60.1
+xlm-roberta,transcriptions,"Mon jour, je voudais promrer le monde des vieux formimiques amer Rogus de Fornier fortune de Ottawa's Fungs",fr,fr,0.992,1,70.7
+xlm-roberta,transcriptions,üzerineトモをね足が大変な образですか。,fr,fr,0.001,1,49.6
+xlm-roberta,transcriptions,"Salut, j'ai besoin de passer un scanner du genu, côté gauche.",fr,fr,0.993,1,39.0
+xlm-roberta,transcriptions,tenha une piece d'avance pour témoire la,fr,fr,0.994,1,39.8
+xlm-roberta,transcriptions,まぁ姐 Notre Dameでετεくれるのな fluidではないのでBig Baby,fr,fr,0.0,1,46.0
+xlm-roberta,transcriptions,Est-ce que je peux réserver une irème du racie d'orsale la semaine prochaine ?,fr,fr,0.994,1,40.7
+xlm-roberta,transcriptions,Cette surplus tombe,fr,fr,0.992,1,36.2
+xlm-roberta,transcriptions,Parkero физではには 今では 死は開いてあった burgerでは役丸をラッシュしてない,fr,fr,0.0,1,42.8
+xlm-roberta,transcriptions,Est-ce que je peux réserver une iraime du coup de côté gauche avec un gestion la semaine prochaine ?,fr,fr,0.994,1,49.0
+xlm-roberta,transcriptions,"Est-ce que je peux vous aider et irer à une du poudre? Coupébouch, elle est un gestion la semaine prochaine?",fr,fr,0.994,1,61.6
+xlm-roberta,transcriptions,一度手に伴う意味ができる一度手に伴ってきてる一度手に伴ってきてる,fr,en,0.0,0,50.2
+xlm-roberta,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littéroucée des tromples plutôt possibles.",fr,fr,0.993,1,58.8
+xlm-roberta,transcriptions,"Bonjour, je 몰� righte, dont zip hororin. La",fr,fr,0.98,1,51.3
+xlm-roberta,transcriptions,足りないからわかりBut my heart cannot be trustless,fr,en,0.051,0,44.5
+xlm-roberta,transcriptions,Mon m'est de ça ma prescrit une écographie de la tiroides. Je veux un rendez-vous.,fr,fr,0.992,1,51.1
+xlm-roberta,transcriptions,Moi regardez ça ma précie une necographie de la Too-RoyDetse. Je vaisvent avoir đivé.,fr,fr,0.991,1,56.5
+xlm-roberta,transcriptions,あの子私もあるフレス subconscious,fr,en,0.0,0,50.0
+xlm-roberta,transcriptions,Avez-vous de la disponibilité pour un scanner de la enche? Côté gauche avec un géction cette semaine?,fr,fr,0.993,1,57.7
+xlm-roberta,transcriptions,En début de la distance girlu опومétique au reste à main de l'âsch fellowfi gooch avec un j Wednesday mence,fr,fr,0.991,1,63.3
+xlm-roberta,transcriptions,"先ほどでダheaded when I sleep, couldn't stand in a sleep触る時が先ほど一つ Split",fr,en,0.002,0,63.4
+xlm-roberta,transcriptions,Avez-vous de la disponibilité pour une hierème du genou ? Côté droite avec un gestion cette semaine ?,fr,fr,0.994,1,61.5
+xlm-roberta,transcriptions,"En visu de la disconnaie d'un petit pour une iraine d'un petit, que tu dois t'avais conjections cette semaine.",fr,fr,0.993,1,60.3
+xlm-roberta,transcriptions,試合で編集する波の果れる,fr,fr,0.0,1,44.0
+xlm-roberta,transcriptions,Je veux améliorer mon rendez-vous de jeudi.,fr,fr,0.993,1,50.5
+xlm-roberta,transcriptions,"Avec la vidéo, j'ai",fr,fr,0.987,1,49.0
+xlm-roberta,transcriptions,이거 써 Mutter мы 노래를 갖고 confrontation,fr,en,0.02,0,39.0
+xlm-roberta,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,0.993,1,41.3
+xlm-roberta,transcriptions,Ce ne fait la sorte qui estboro. Keit qui새 le centrades.,fr,fr,0.984,1,39.6
+xlm-roberta,transcriptions,初め lekな1600 teaches in the dormir,fr,en,0.045,0,37.8
+xlm-roberta,transcriptions,Je voudrais savoir qu'en Radio-Logue est présent cette semaine.,fr,fr,0.995,1,40.9
+xlm-roberta,transcriptions,Je voudrais savoir qu'on le radio-là du présent toute semaine.,fr,fr,0.993,1,45.5
+xlm-roberta,transcriptions,どうやってARTは 壁塑に gioばてくってもやる,fr,fr,0.0,1,48.6
+xlm-roberta,transcriptions,"C'est n'importe quoi, pas si moi quelqu'un de réelle.",fr,fr,0.994,1,50.6
+xlm-roberta,transcriptions,"Ты Moremen Popпипла,早им What Il jam The Rail.",fr,en,0.0,0,48.2
+xlm-roberta,transcriptions,この階方面に CBDだけか枝も串をして complete,fr,en,0.001,0,44.1
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the Carated Artaries for next week?,en,en,0.925,1,46.7
+xlm-roberta,transcriptions,Can I schedule an ultrasound at the Carated Artaries for next week?,en,en,0.928,1,49.0
+xlm-roberta,transcriptions,Can I schedule an ultrasound that the calorie dietary connects green?,en,en,0.935,1,42.0
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck Sysunus possible.",en,en,0.82,1,51.9
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck, this soon as possible.",en,en,0.922,1,53.6
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the Biodact 15 as possible.",en,en,0.914,1,50.1
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,54.7
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,54.8
+xlm-roberta,transcriptions,My doctor described the CCTV scan of the cervical spine I need an appointment.,en,en,0.989,1,48.4
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,0.972,1,48.4
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,0.972,1,49.1
+xlm-roberta,transcriptions,"Hello, I would like to welcome a appointment for an ultrasound at the Aprimonio.",en,en,0.947,1,49.1
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,48.8
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI at the left ankle, please.",en,en,0.973,1,48.9
+xlm-roberta,transcriptions,I'm looking for an appointment for an MRI of the last time called clean.,en,en,0.991,1,48.7
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,47.8
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,50.0
+xlm-roberta,transcriptions,My doctor prescribed a CT scan as the left hip. I need an appointment.,en,en,0.994,1,41.3
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,40.2
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,44.1
+xlm-roberta,transcriptions,Do you have a vein of ability for an MRI or for right time? You come cross quickly.,en,en,0.983,1,52.0
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,0.947,1,44.8
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your center?,en,en,0.947,1,44.1
+xlm-roberta,transcriptions,Do you perform a CT scan as a signage that your sensor?,en,en,0.96,1,44.1
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,43.2
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,38.3
+xlm-roberta,transcriptions,I want to come to my appointment on Thursday.,en,en,0.989,1,37.3
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,38.6
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,45.8
+xlm-roberta,transcriptions,through the center accessible to people with reduced mobility.,en,en,0.959,1,40.1
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,43.7
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,43.9
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this field.,en,en,0.95,1,40.5
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,37.0
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,37.0
+xlm-roberta,transcriptions,Thank you for your particular. Give me a real person.,en,en,0.993,1,37.9
+xlm-roberta,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,0.993,1,50.2
+xlm-roberta,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour mes écographies du poignol, côté de moi.",fr,fr,0.992,1,41.7
+xlm-roberta,transcriptions,"Says, п Bridal, отца мобиль, день,",fr,fr,0.0,1,38.0
+xlm-roberta,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,0.994,1,47.9
+xlm-roberta,transcriptions,"Sainz, j'ai besoin d'épasser un scamert de Jean-Cotége.",fr,fr,0.993,1,47.3
+xlm-roberta,transcriptions,Фамиases». Т hurricanesooo.,fr,en,0.003,0,37.6
+xlm-roberta,transcriptions,Est-ce que je peux réserver une hier-m du racisme d'Orsale la semaine prochaine ?,fr,fr,0.994,1,41.6
+xlm-roberta,transcriptions,Est-ce que je peux révérer une hier-end du Rashid d'Orsane la semaine prochaine ?,fr,fr,0.993,1,53.6
+xlm-roberta,transcriptions,Sent este ex över de la mea cu mha inustre la sufenere,fr,fr,0.029,1,45.9
+xlm-roberta,transcriptions,"Est-ce que je peux réserver une IRM du Poudre, côté gauche avec injection la semaine prochaine ?",fr,fr,0.994,1,50.3
+xlm-roberta,transcriptions,"Est-ce que je peux vous envier une IRM du Poude, côté gauche avec un gestion la semaine prochaine ?",fr,fr,0.993,1,53.0
+xlm-roberta,transcriptions,"Все, это не illuminoriginal неётся Дес audible, так и не повеж известно愛77",fr,en,0.0,0,50.0
+xlm-roberta,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",fr,fr,0.993,1,54.1
+xlm-roberta,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de littérise et des troncs de plutôt possible.",fr,fr,0.992,1,52.3
+xlm-roberta,transcriptions,and we analytical 120 mile so is the questions.,fr,en,0.862,0,39.4
+xlm-roberta,transcriptions,Mon médecin m'a prescrit une écographie de la tiroïde. Je veux un rendez-vous.,fr,fr,0.992,1,40.9
+xlm-roberta,transcriptions,Mon édition m'a prescrit une écografe de la chirale de... Je veux un rendez-vous.,fr,fr,0.993,1,43.6
+xlm-roberta,transcriptions,飴に対して指で een発表前ボールに行って はい,fr,en,0.0,0,40.6
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour un scanner de la hauches ? Côté gauche avec injection cette semaine ?,fr,fr,0.994,1,45.0
+xlm-roberta,transcriptions,Un des vues de la disponibilité pour un scamaire de la roche. Coupé gauche avec un jection ce que c'est l'un.,fr,fr,0.993,1,46.6
+xlm-roberta,transcriptions,Hataćczy de la vista minor y se adjectBROS usted que ve su al instrumento de forma voor,fr,en,0.02,0,42.8
+xlm-roberta,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,0.994,1,45.7
+xlm-roberta,transcriptions,"Un des vous de la disponibilité pour une IRM du Genie, côté droite avec un gestion sexe-man ?",fr,fr,0.992,1,41.8
+xlm-roberta,transcriptions,Peu並 desologies de l'ab Between señora nominated displays une briefSPEAKER,fr,fr,0.989,1,53.0
+xlm-roberta,transcriptions,Je veux amuler mon rendez-vous de jeudi.,fr,fr,0.993,1,37.7
+xlm-roberta,transcriptions,Jésus a indien en unlikely duetché minions...,fr,fr,0.358,1,38.9
+xlm-roberta,transcriptions,過去 они били назад ихmusência,fr,en,0.001,0,37.7
+xlm-roberta,transcriptions,Est ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,0.992,1,45.2
+xlm-roberta,transcriptions,Est-ce que le centre est accessible aux personnes à mobiliser réglés ?,fr,fr,0.991,1,45.4
+xlm-roberta,transcriptions,Это такой PK-개тор.,fr,en,0.001,0,40.2
+xlm-roberta,transcriptions,Je voudrais savoir quand le radio-lovi est présent cette semaine.,fr,fr,0.991,1,43.6
+xlm-roberta,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,0.993,1,47.1
+xlm-roberta,transcriptions,"Good as always, my life is buddy. I feel very fresh tomorrow. donor",fr,en,0.994,0,42.7
+xlm-roberta,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,0.994,1,45.6
+xlm-roberta,transcriptions,"C'est n'importe quoi, passez-moi quelqu'un de réel.",fr,fr,0.994,1,54.8
+xlm-roberta,transcriptions,el m repeato yebe,fr,en,0.011,0,36.0
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,0.967,1,43.5
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,0.967,1,47.6
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid artery the next week?,en,en,0.952,1,39.2
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the BileDuck so soon as possible.",en,en,0.919,1,43.0
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the BialDuck as soon as possible.",en,en,0.923,1,59.4
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the BiLGAX 15 is possible.",en,en,0.919,1,56.0
+xlm-roberta,transcriptions,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",en,en,0.99,1,55.6
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,56.3
+xlm-roberta,transcriptions,My doctor described the CT scan as the cervical spine I need an appointment.,en,en,0.99,1,54.4
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,0.977,1,43.5
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,0.977,1,52.7
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the epilogue.",en,en,0.982,1,48.8
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,48.3
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankles, please.",en,en,0.969,1,48.7
+xlm-roberta,transcriptions,I'm looking for an appointment for an MRI of the left-hand closed case.,en,en,0.972,1,47.7
+xlm-roberta,transcriptions,"My doctor prescribed a CT scan of the left hip, I need an appointment.",en,en,0.992,1,47.5
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,48.4
+xlm-roberta,transcriptions,My doctor prescribed a CT scan at the left hip. I need an appointment.,en,en,0.993,1,48.5
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,48.7
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,48.1
+xlm-roberta,transcriptions,Do you have a vanability for an MRI at the right time with contrast this week?,en,en,0.934,1,48.4
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,0.953,1,44.8
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,0.953,1,43.2
+xlm-roberta,transcriptions,Do you perform a C-T scan at the signage room at your centre?,en,en,0.919,1,39.6
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,40.9
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,42.1
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,40.8
+xlm-roberta,transcriptions,Is the center accessible for people with reduced mobility?,en,en,0.971,1,38.5
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,40.3
+xlm-roberta,transcriptions,In the center it's possible for people with reduced mobility.,en,en,0.986,1,45.7
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,39.2
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,38.2
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this room.,en,en,0.99,1,38.1
+xlm-roberta,transcriptions,This is Ridiculous. Give me a real person.,en,en,0.993,1,43.0
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,44.2
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,36.7
+xlm-roberta,transcriptions,"Bonjour, je voudrais prendre rendez-vous pour une écographie du poignet, côté droite.",fr,fr,0.993,1,41.3
+xlm-roberta,transcriptions,"Bonjour, je voudrais prendre un rendez-vous pour une échographie du poignet côté droite.",fr,fr,0.993,1,40.1
+xlm-roberta,transcriptions,この人と例えどうなったのかこの伸び分けの私の独自は見ると疑 find果に届むn,fr,en,0.0,0,41.5
+xlm-roberta,transcriptions,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",fr,fr,0.994,1,40.3
+xlm-roberta,transcriptions,"Sanie, j'ai besoin de patience, canard du genou, côté gauche.",fr,fr,0.993,1,39.8
+xlm-roberta,transcriptions,"comme des besoins de patients, comme des besoins de toutes les deux.",fr,fr,0.992,1,38.3
+xlm-roberta,transcriptions,Est-ce que je peux réserver une IRM du Rachis d'Orsal la semaine prochaine ?,fr,fr,0.994,1,41.4
+xlm-roberta,transcriptions,Est-ce que je peux regarder une Yérem du Rachid d'Orsal la semaine prochaine ?,fr,fr,0.994,1,40.5
+xlm-roberta,transcriptions,Nefis gürültü greksiyonIL 거의 gelmiş,fr,fr,0.0,1,37.4
+xlm-roberta,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,0.993,1,44.2
+xlm-roberta,transcriptions,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",fr,fr,0.993,1,50.9
+xlm-roberta,transcriptions,uted des Bienopen s'évers calculate,fr,fr,0.991,1,43.1
+xlm-roberta,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possibles.",fr,fr,0.993,1,54.7
+xlm-roberta,transcriptions,"Bonjour, je souhaite un rendez-vous pour une radio de mutérus et des troncles plutôt possibles.",fr,fr,0.993,1,51.5
+xlm-roberta,transcriptions,"ﷸ, ḍект Ḛ tumor ḍha stitches ḯq ḍp시�bitd seasons,  Kayla да ᕦätaso .",fr,en,0.001,0,63.9
+xlm-roberta,transcriptions,Mon médecin m'a prescrit une échographie de la tiroïde. Je veux un rendez-vous.,fr,fr,0.992,1,49.9
+xlm-roberta,transcriptions,Mon médecin m'a prestré une échographie de la tyroïde. Je veux un rendez-vous.,fr,fr,0.993,1,51.7
+xlm-roberta,transcriptions,この日で生ま characters  seu gente,fr,en,0.002,0,44.9
+xlm-roberta,transcriptions,Avez-vous de la disponibilité pour un scanner de la hanche ? Côté gauche avec injection cette semaine ?,fr,fr,0.994,1,54.1
+xlm-roberta,transcriptions,Avez-vous de la disponibilité pour un scanner de la roche ? Côté gauche avec injection ce cimet ?,fr,fr,0.994,1,51.5
+xlm-roberta,transcriptions,"Abrés de la enveloppe sur une couche canadine, sur un COMOclea reche, C 330 First crownireniciens-plein,",fr,fr,0.992,1,54.0
+xlm-roberta,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,0.994,1,49.5
+xlm-roberta,transcriptions,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",fr,fr,0.994,1,41.8
+xlm-roberta,transcriptions,agleurengive pinned,fr,en,0.642,0,37.6
+xlm-roberta,transcriptions,Je veux annuler mon rendez-vous de jeudi.,fr,fr,0.993,1,42.8
+xlm-roberta,transcriptions,Je vous amivez mon rendez-vous de jour.,fr,fr,0.992,1,46.2
+xlm-roberta,transcriptions,ここはみるみるみるみるみる,fr,fr,0.001,1,38.4
+xlm-roberta,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,0.992,1,48.9
+xlm-roberta,transcriptions,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,fr,fr,0.992,1,43.9
+xlm-roberta,transcriptions,Est-ce que le sang est accessible au pincement à mobilité réduite ?,fr,fr,0.993,1,39.5
+xlm-roberta,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,0.993,1,38.0
+xlm-roberta,transcriptions,Je voudrais savoir quand le radiologue est présent cette semaine.,fr,fr,0.993,1,39.5
+xlm-roberta,transcriptions,So we'll be three after the morning festival.,fr,en,0.955,0,37.4
+xlm-roberta,transcriptions,C'est n'importe quoi. Passez-moi quelqu'un de réel.,fr,fr,0.994,1,43.3
+xlm-roberta,transcriptions,C'est n'importe quoi. Fassez-moi quelqu'un de réel.,fr,fr,0.994,1,40.0
+xlm-roberta,transcriptions,"ivities for our financial specific reasons,",fr,en,0.912,0,36.6
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,0.967,1,41.4
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid arteries for next week?,en,en,0.967,1,39.5
+xlm-roberta,transcriptions,Can I schedule an ultrasound of the carotid artery for next week?,en,en,0.958,1,42.0
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,0.969,1,47.6
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",en,en,0.969,1,41.2
+xlm-roberta,transcriptions,"Hello, I'd like an appointment for an MRI of the bile duct as soon as possible.",en,en,0.969,1,42.3
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,40.4
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,42.5
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the cervical spine. I need an appointment.,en,en,0.992,1,49.4
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,0.977,1,47.9
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",en,en,0.977,1,47.2
+xlm-roberta,transcriptions,"Hello, I would like to book an appointment for an ultrasound at the abdomen.",en,en,0.972,1,39.8
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,45.0
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,42.2
+xlm-roberta,transcriptions,"I'm looking for an appointment for an MRI of the left ankle, please.",en,en,0.968,1,39.9
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,46.4
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,40.0
+xlm-roberta,transcriptions,My doctor prescribed a CT scan of the left hip. I need an appointment.,en,en,0.993,1,40.5
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,40.7
+xlm-roberta,transcriptions,Do you have availability for an MRI of the right hand with contrast this week?,en,en,0.919,1,39.9
+xlm-roberta,transcriptions,Do you have availability for an MRI at the right hand with contrast this week?,en,en,0.914,1,40.0
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,0.953,1,42.4
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,0.953,1,44.6
+xlm-roberta,transcriptions,Do you perform a CT scan of the sinuses at your centre?,en,en,0.953,1,44.5
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,44.9
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,36.9
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday.,en,en,0.993,1,37.9
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,38.9
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,39.9
+xlm-roberta,transcriptions,Is the centre accessible for people with reduced mobility?,en,en,0.981,1,44.3
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,45.8
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,47.0
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week.,en,en,0.974,1,45.8
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,40.6
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,44.1
+xlm-roberta,transcriptions,This is ridiculous. Give me a real person.,en,en,0.994,1,41.7
+xlm-roberta,transcriptions,bonjour je voudrais prendre rendez-vous pour une échographie du poignet côté droite,fr,fr,0.993,1,42.3
+xlm-roberta,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet côté droite,fr,fr,0.994,1,40.2
+xlm-roberta,transcriptions,bonjour je voudrais prendre un rendez-vous pour une échographie du poignet photographe,fr,fr,0.992,1,40.8
+xlm-roberta,transcriptions,salut j'ai besoin de passer un scanner du genou côté gauche,fr,fr,0.994,1,44.3
+xlm-roberta,transcriptions,j'ai besoin de passer un scanner du génie côté gauche,fr,fr,0.992,1,43.9
+xlm-roberta,transcriptions,j'ai besoin de passer un scanner côté gauche,fr,fr,0.993,1,40.2
+xlm-roberta,transcriptions,est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine,fr,fr,0.994,1,41.7
+xlm-roberta,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,0.994,1,48.1
+xlm-roberta,transcriptions,est-ce que je peux réserver une IRM du Rachid dorsale la semaine prochaine,fr,fr,0.994,1,40.3
+xlm-roberta,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,0.994,1,45.8
+xlm-roberta,transcriptions,est-ce que je peux réserver une IRM du coude côté gauche avec injection la semaine prochaine,fr,fr,0.994,1,40.7
+xlm-roberta,transcriptions,est-ce que je peux regarder une IRM du Sud côté gauche avec injection la semaine prochaine,fr,fr,0.994,1,46.4
+xlm-roberta,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,0.992,1,42.2
+xlm-roberta,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible,fr,fr,0.992,1,47.5
+xlm-roberta,transcriptions,bonjour je souhaite un rendez-vous pour une radio de l'utérus le plus possible,fr,fr,0.992,1,45.6
+xlm-roberta,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,0.994,1,47.0
+xlm-roberta,transcriptions,mon médecin m'a prescrit une échographie de la thyroïde je veux un rendez-vous,fr,fr,0.994,1,43.3
+xlm-roberta,transcriptions,mets-nous le son apprécié une échographie de la thyroïde je veux un rendez-vous,fr,fr,0.994,1,40.8
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,0.994,1,45.5
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour un scanner de la hanche côté gauche avec injection cette semaine,fr,fr,0.994,1,45.6
+xlm-roberta,transcriptions,avez-vous de la disponibilité sur un scanner de la hanche TTB avec injection 4 km,fr,fr,0.994,1,43.8
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,0.995,1,43.8
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec injection cette semaine,fr,fr,0.995,1,40.6
+xlm-roberta,transcriptions,avez-vous de la disponibilité pour une IRM du genou côté droite avec l'injection cette semaine,fr,fr,0.994,1,41.7
+xlm-roberta,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,0.99,1,45.0
+xlm-roberta,transcriptions,je veux annuler mon rendez-vous de jeudi,fr,fr,0.99,1,38.2
+xlm-roberta,transcriptions,je vais annuler mon rendez-vous de jeudi,fr,fr,0.988,1,41.5
+xlm-roberta,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,0.992,1,38.8
+xlm-roberta,transcriptions,est-ce que le centre est accessible aux personnes à mobilité réduite,fr,fr,0.992,1,38.7
+xlm-roberta,transcriptions,est-ce que l'essence est accessible aux personnes à mobilité réduite,fr,fr,0.994,1,39.4
+xlm-roberta,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,0.99,1,38.1
+xlm-roberta,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,0.99,1,37.9
+xlm-roberta,transcriptions,je voudrais savoir quand le radiologue est présent cette semaine,fr,fr,0.99,1,37.5
+xlm-roberta,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,0.994,1,48.0
+xlm-roberta,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,0.994,1,38.7
+xlm-roberta,transcriptions,c'est n'importe quoi passez-moi quelqu'un de réel,fr,fr,0.994,1,38.8
+xlm-roberta,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,0.964,1,38.3
+xlm-roberta,transcriptions,can I schedule an ultrasound of the carotid arteries for next week,en,en,0.964,1,41.4
+xlm-roberta,transcriptions,how do I schedule an ultrasound of the Carotid artery the next week,en,en,0.919,1,48.3
+xlm-roberta,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,0.962,1,43.7
+xlm-roberta,transcriptions,hello I'd like an appointment for an MRI of the bile ducts as soon as possible,en,en,0.962,1,55.6
+xlm-roberta,transcriptions,hello I'd like an appointment for an MRI of the bile duct system is possible,en,en,0.973,1,51.8
+xlm-roberta,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,0.987,1,40.1
+xlm-roberta,transcriptions,my doctor prescribed a CT scan of the cervical spine I need an appointment,en,en,0.987,1,39.9
+xlm-roberta,transcriptions,my doctor prescribed the CT scan of the cervical spine I need an appointment,en,en,0.988,1,44.8
+xlm-roberta,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,0.979,1,48.1
+xlm-roberta,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,0.979,1,44.1
+xlm-roberta,transcriptions,hello I would like to book an appointment for an ultrasound of the abdomen,en,en,0.979,1,45.9
+xlm-roberta,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,0.956,1,42.7
+xlm-roberta,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,0.956,1,44.3
+xlm-roberta,transcriptions,I'm looking for an appointment for an MRI of the left ankle please,en,en,0.956,1,45.1
+xlm-roberta,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,0.991,1,39.0
+xlm-roberta,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,0.991,1,43.9
+xlm-roberta,transcriptions,my doctor prescribed a CT scan of the left hip I need an appointment,en,en,0.991,1,39.7
+xlm-roberta,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,0.956,1,39.8
+xlm-roberta,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,0.956,1,41.0
+xlm-roberta,transcriptions,do you have availability for an MRI of the right hand with contrast this week,en,en,0.956,1,46.7
+xlm-roberta,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,0.944,1,38.7
+xlm-roberta,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,0.944,1,38.2
+xlm-roberta,transcriptions,do you perform a CT scan of the sinuses at your Center,en,en,0.944,1,37.6
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday,en,en,0.992,1,36.6
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday,en,en,0.992,1,40.4
+xlm-roberta,transcriptions,I want to cancel my appointment on Thursday,en,en,0.992,1,38.6
+xlm-roberta,transcriptions,is the center accessible for people with reduced Mobility,en,en,0.979,1,37.9
+xlm-roberta,transcriptions,is the center accessible for people with reduced Mobility,en,en,0.979,1,37.2
+xlm-roberta,transcriptions,is the center accessible for people with reduced Mobility,en,en,0.979,1,37.5
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week,en,en,0.98,1,44.0
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week,en,en,0.98,1,43.7
+xlm-roberta,transcriptions,I would like to know when the radiologist is in this week,en,en,0.98,1,41.1
+xlm-roberta,transcriptions,this is ridiculous give me a real person,en,en,0.994,1,39.4
+xlm-roberta,transcriptions,this is ridiculous give me a real person,en,en,0.994,1,42.2
+xlm-roberta,transcriptions,this is ridiculous give me a real person,en,en,0.994,1,38.2

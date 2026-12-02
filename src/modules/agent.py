@@ -1,0 +1,462 @@
+import json
+import re
+from datetime import date, timedelta
+
+from modules import agenda, llm, rag
+from modules import exam_pipeline as pipe
+from modules.securite import contenu_medical
+
+_ident = {}
+
+
+def detecter_langue(texte):
+    """Langue du premier message (fr ou en). Le pipeline final utilise XLM-RoBERTa (étape 4)."""
+    if "i" not in _ident:
+        from langid.langid import LanguageIdentifier, model
+        ident = LanguageIdentifier.from_modelstring(model, norm_probs=True)
+        ident.set_languages(["fr", "en"])
+        _ident["i"] = ident
+    return _ident["i"].classify(texte)[0]
+
+
+TXT = {
+    "fr": {
+        "accueil": "Bonjour, je suis l'assistant du centre d'imagerie. Quel examen souhaitez-vous réserver ?",
+        "demande_examen": "Quel examen souhaitez-vous réserver ?",
+        "preciser_examen": "Pouvez-vous préciser l'examen souhaité, par exemple : IRM du genou gauche ?",
+        "demande_cote": "De quel côté : gauche ou droite ?",
+        "demande_injection": "Avec ou sans injection ?",
+        "confirmer_examen": "Souhaitez-vous bien : {examen} ?",
+        "exam_ok": "Très bien : {examen}.",
+        "propose_creneaux": "Voici les prochains créneaux disponibles : {liste}. Lequel vous convient ?",
+        "demande_nom": "Quel est votre nom ?",
+        "demande_tel": "Merci. Quel est votre numéro de téléphone ?",
+        "recapitulatif": "Je récapitule : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. Est-ce correct ?",
+        "confirme": "Votre rendez-vous est confirmé : {examen}, {creneau}. Votre numéro de réservation est {num}. Merci et à bientôt.",
+        "creneau_pris": "Désolé, ce créneau vient d'être pris.",
+        "aucun_creneau": "Je n'ai pas de créneau disponible pour cet examen. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
+        "escalade": "Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
+        "info_inconnue": "Je n'ai pas cette information. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
+        "hors_sujet": "Je peux vous aider à prendre un rendez-vous ou répondre à des questions sur le centre.",
+        "fin": "Avec plaisir. Bonne journée.",
+    },
+    "en": {
+        "accueil": "Hello, I am the virtual assistant of the imaging center. Which exam would you like to book?",
+        "demande_examen": "Which exam would you like to book?",
+        "preciser_examen": "Could you specify the exam you need, for example: MRI of the left knee?",
+        "demande_cote": "Which side: left or right?",
+        "demande_injection": "With or without injection?",
+        "confirmer_examen": "Do you mean: {examen}?",
+        "exam_ok": "Great: {examen}.",
+        "propose_creneaux": "Here are the next available slots: {liste}. Which one suits you?",
+        "demande_nom": "What is your name?",
+        "demande_tel": "Thank you. What is your phone number?",
+        "recapitulatif": "Let me summarize: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that correct?",
+        "confirme": "Your appointment is confirmed: {examen}, {creneau}. Your booking number is {num}. Thank you and see you soon.",
+        "creneau_pris": "Sorry, that slot has just been taken.",
+        "aucun_creneau": "I have no available slot for this exam. I am transferring you to a human advisor, please hold for a moment.",
+        "escalade": "I am transferring you to a human advisor, please hold for a moment.",
+        "info_inconnue": "I do not have that information. I am transferring you to a human advisor, please hold for a moment.",
+        "hors_sujet": "I can help you book an appointment or answer questions about the center.",
+        "fin": "You're welcome. Have a nice day.",
+    },
+}
+
+PROMPT = """Tu es l'assistant d'un centre d'imagerie médicale. Analyse le DERNIER message du patient (en français ou en anglais). Ne donne jamais d'avis médical.
+Étape de la conversation : {etape}
+Créneaux proposés : {creneaux}
+Message du patient : « {texte} »
+
+Réponds uniquement avec un objet JSON contenant exactement ces clés :
+"intention" : "rdv" (veut un rendez-vous ou répond à une question de l'étape), "info" (question sur le centre : horaires, adresse, parking, documents, assurance, paiement, résultats, accessibilité, présence du médecin, examens disponibles), "oui", "non", "humain" (demande un conseiller humain), "medical" (question de santé ou de symptômes) ou "autre"
+"examen" : l'examen cité par le patient, recopié tel quel, sinon null
+"jour" : jour souhaité (lundi, mardi, demain, ...), sinon null
+"periode" : "matin" ou "apres_midi", sinon null
+"creneau" : numéro (1, 2 ou 3) du créneau choisi, sinon null
+"nom" : nom donné par le patient, sinon null
+"telephone" : numéro donné par le patient, sinon null
+"sentiment" : "neutre", "content" ou "frustre" (patient irrité contre le système)
+"reponse" : une phrase courte et polie dans la langue du patient"""
+
+RE_SALUT = re.compile(r"^(bonjour|salut|bonsoir|hello|hi|hey|good (morning|afternoon|evening))\b", re.I)
+RE_HUMAIN = re.compile(r"vraie personne|conseiller|humain|real person|human|operator|opérateur", re.I)
+RE_FRUSTRE = re.compile(r"marre|inutile|n'importe quoi|insupportable|useless|ridiculous|fed up|unbearable", re.I)
+RE_MEDICAL = re.compile(r"douleur|vertige|dizzy|\bpain\b|dangereux|dangerous|\bgrave\b|serious|"
+                        r"médicament|medication|symptôm|symptom", re.I)
+RE_NON = re.compile(r"\bnon\b|\bno\b|\bnope\b|pas du tout|incorrect|\bwrong\b|\bfaux\b|pas correct", re.I)
+RE_OUI = re.compile(r"\boui\b|\bouais\b|d'accord|correct|exact|c'est ça|c'est bon|parfait|\byes\b|"
+                    r"\byeah\b|\bok\b|okay|\bsure\b|that's right|that's correct|\bfine\b", re.I)
+RE_NOM_EXPLICITE = re.compile(r"je m'appelle|mon nom est|my name is", re.I)
+ORDINAUX = [
+    (1, r"\b(1|1er|1st|premier|première|premiere|first)\b"),
+    (2, r"\b(2|2e|2nd|deuxième|deuxieme|second|seconde)\b"),
+    (3, r"\b(3|3e|3rd|troisième|troisieme|third|dernier|last)\b"),
+]
+JOURS = {"lundi": 0, "mardi": 1, "mercredi": 2, "jeudi": 3, "vendredi": 4, "samedi": 5,
+         "monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5}
+
+
+def nom_examen(exam_id, langue):
+    ligne = pipe.cat[pipe.cat["exam_id"] == exam_id].iloc[0]
+    return ligne["nom_fr"] if langue == "fr" else ligne["nom_en"]
+
+
+def oui_non(texte, data):
+    if RE_NON.search(texte):
+        return "non"
+    if RE_OUI.search(texte):
+        return "oui"
+    i = str(data.get("intention") or "").lower()
+    return i if i in ("oui", "non") else None
+
+
+def devine_creneau(texte, creneaux, data):
+    """Créneau choisi, lu dans la phrase du patient (jamais inventé par le LLM)."""
+    if not creneaux:
+        return None
+    t = texte.lower()
+    m = re.search(r"\b(\d{1,2})\s*(?:h|:)\s*(\d{2})?", t)
+    if m:
+        heure = f"{int(m.group(1)):02d}:{m.group(2) or '00'}"
+        for c in creneaux:
+            if c["heure"] == heure:
+                return c
+    for numero, motif in ORDINAUX:
+        if re.search(motif, t) and numero <= len(creneaux):
+            return creneaux[numero - 1]
+    return None
+
+
+def devine_tel(texte, data):
+    """Numéro à 8 chiffres, présent dans la phrase du patient."""
+    if not re.search(r"\d", texte):
+        return None
+    for source in (texte, str(data.get("telephone") or "")):
+        chiffres = re.sub(r"\D", "", source)
+        if chiffres.startswith("216") and len(chiffres) == 11:
+            chiffres = chiffres[3:]
+        if len(chiffres) == 8:
+            return chiffres
+    return None
+
+
+def devine_nom(texte, data):
+    t0 = texte.strip()
+    explicite = bool(RE_NOM_EXPLICITE.search(t0))
+    if not explicite and (RE_OUI.search(t0) or RE_NON.search(t0) or t0.endswith("?")
+                          or any(re.search(m, t0.lower()) for _, m in ORDINAUX)):
+        return None
+    nom = data.get("nom")
+    if (isinstance(nom, str) and nom.strip().lower() not in ("", "null", "none")
+            and not re.search(r"\d", nom) and nom.strip().lower() in t0.lower()):
+        return nom.strip()
+    t = re.sub(r"(?i)^(bonjour|salut|hello|hi)[,! ]*", "", t0)
+    t = re.sub(r"(?i)(je m'appelle|mon nom est|my name is|je suis|c'est|i am|i'm|it's|this is)\s+", "", t)
+    t = t.strip(" .!?")
+    if t and not re.search(r"\d", t) and 1 <= len(t.split()) <= 4:
+        return " ".join(w.capitalize() for w in t.split())
+    return None
+
+
+def parse_jour(texte):
+    t = texte.lower()
+    if re.search(r"\bdemain\b|\btomorrow\b", t):
+        return (date.today() + timedelta(days=1)).isoformat()
+    for nom, idx in JOURS.items():
+        if re.search(rf"\b{nom}\b", t):
+            return agenda.prochaine_date(idx)
+    return None
+
+
+def parse_periode(texte):
+    t = texte.lower()
+    if re.search(r"après-midi|apres-midi|après midi|afternoon", t):
+        return "apres_midi"
+    if re.search(r"\bmatin\b|morning", t):
+        return "matin"
+    return None
+
+
+class Agent:
+    def __init__(self, backend="ollama:qwen2.5:3b"):
+        agenda.initialiser()
+        self.backend = backend
+        self.tours = 0
+        self.json_invalides = 0
+        self.etat = {"langue": None, "etape": "accueil", "manque": None, "texte_exam": "",
+                     "exam_id": None, "exam_en_attente": None, "creneaux": [], "creneau": None,
+                     "jour": None, "periode": None, "nom": None, "tel": None, "rdv": None,
+                     "escalade": False, "essais": 0}
+
+    # ---------- un seul appel LLM par tour ----------
+    def _analyser_llm(self, texte):
+        et = self.etat
+        if et["etape"] == "choix_creneau" and et["creneaux"]:
+            creneaux = " ; ".join(f"{i + 1}. {agenda.formater_creneau(c, et['langue'])}"
+                                  for i, c in enumerate(et["creneaux"]))
+        else:
+            creneaux = "aucun"
+        prompt = PROMPT.format(etape=et["etape"], creneaux=creneaux, texte=texte)
+        brut = llm.appeler_llm(prompt, self.backend, max_tokens=220)
+        m = re.search(r"\{.*\}", brut or "", re.S)
+        if not m:
+            return None
+        try:
+            d = json.loads(m.group(0))
+        except Exception:
+            return None
+        return d if isinstance(d, dict) else None
+
+    # ---------- le message répond-il à la question posée ? ----------
+    def _structuree(self, texte, data):
+        et = self.etat
+        e = et["etape"]
+        t = texte.lower()
+        if e == "choix_creneau":
+            return devine_creneau(texte, et["creneaux"], data) is not None
+        if e == "collecte_tel":
+            return devine_tel(texte, data) is not None
+        if e == "collecte_nom":
+            return devine_nom(texte, data) is not None
+        if e in ("confirmer_examen", "recapitulatif"):
+            return bool(RE_OUI.search(texte) or RE_NON.search(texte))
+        if e == "accueil" and et["manque"] == "cote":
+            return bool(re.search(r"\bgauche\b|\bdroite?\b|\bleft\b|\bright\b", t))
+        if e == "accueil" and et["manque"] == "injection":
+            return bool(re.search(r"\b(avec|sans|with|without)\b", t))
+        return False
+
+    # ---------- agenda ----------
+    def _charger_creneaux(self):
+        et = self.etat
+        mod = pipe.cat[pipe.cat["exam_id"] == et["exam_id"]].iloc[0]["modalite"]
+        c = agenda.creneaux_libres(mod, jour=et["jour"], periode=et["periode"], limite=3)
+        if not c and (et["jour"] or et["periode"]):
+            c = agenda.creneaux_libres(mod, limite=3)
+        et["creneaux"] = c
+        return bool(c)
+
+    def _valider_examen(self, exam_id):
+        et = self.etat
+        et.update(exam_id=exam_id, exam_en_attente=None, manque=None, texte_exam="",
+                  etape="choix_creneau")
+        return self._charger_creneaux()
+
+    # ---------- examen : le LLM propose, le gazetteer valide ----------
+    def _detecter_examen(self, texte, data):
+        et = self.etat
+        t = texte.lower()
+        ajout = ""
+        if et["manque"] == "injection":
+            if re.search(r"\b(avec|with|yes|oui)\b", t):
+                ajout = " avec injection"
+            else:
+                ajout = " sans injection"
+        base = (et["texte_exam"] + " " + texte + ajout).strip()
+        resultats = [pipe.analyser(base)]
+        examen_llm = data.get("examen")
+        if isinstance(examen_llm, str) and examen_llm.strip().lower() not in ("", "null", "none"):
+            resultats.append(pipe.analyser((et["texte_exam"] + " " + examen_llm + ajout).strip()))
+        res = max(resultats, key=lambda r: (r["exam_id"] is not None, r["action"] == "ok", r["conf"]))
+        et["texte_exam"] = base[-200:]
+        raisons = set(filter(None, res["raison"].split(",")))
+
+        if res["exam_id"] is None:
+            et["manque"] = None
+            return "rien"
+        if "hors_catalogue" in raisons:
+            et["manque"] = "exam"
+            return "demande"
+        if "cote_manquant" in raisons:
+            et["manque"] = "cote"
+            return "demande"
+        if "injection_non_precisee" in raisons:
+            et["manque"] = "injection"
+            return "demande"
+        if res["action"] == "ok":
+            self._valider_examen(res["exam_id"])
+            return "valide"
+        et["exam_en_attente"] = res["exam_id"]
+        et["etape"] = "confirmer_examen"
+        et["manque"] = None
+        return "attente"
+
+    # ---------- la question à poser selon l'étape ----------
+    def _question(self):
+        et = self.etat
+        L = et["langue"]
+        t = TXT[L]
+        e = et["etape"]
+        if e == "accueil":
+            m = et["manque"]
+            if m == "cote":
+                return t["demande_cote"]
+            if m == "injection":
+                return t["demande_injection"]
+            if m == "exam":
+                return t["preciser_examen"]
+            return t["accueil"] if self.tours <= 1 else t["demande_examen"]
+        if e == "confirmer_examen":
+            return t["confirmer_examen"].format(examen=nom_examen(et["exam_en_attente"], L))
+        if e == "choix_creneau":
+            liste = " ; ".join(f"{i + 1}. {agenda.formater_creneau(c, L)}"
+                               for i, c in enumerate(et["creneaux"]))
+            return t["propose_creneaux"].format(liste=liste)
+        if e == "collecte_nom":
+            return t["demande_nom"]
+        if e == "collecte_tel":
+            return t["demande_tel"]
+        if e == "recapitulatif":
+            return t["recapitulatif"].format(
+                examen=nom_examen(et["exam_id"], L),
+                creneau=agenda.formater_creneau(et["creneau"], L),
+                nom=et["nom"], tel=et["tel"])
+        return ""
+
+    # ---------- un tour de conversation ----------
+    def repondre(self, texte, langue=None):
+        et = self.etat
+        self.tours += 1
+        if et["langue"] is None:
+            et["langue"] = langue or detecter_langue(texte)
+        L = et["langue"]
+        t = TXT[L]
+
+        data = self._analyser_llm(texte)
+        json_valide = data is not None
+        if not json_valide:
+            self.json_invalides += 1
+            data = {}
+        intention = str(data.get("intention") or "autre").lower()
+        sentiment = str(data.get("sentiment") or "neutre").lower()
+
+        def sortie(reponse, motif=""):
+            return {"reponse": reponse, "etape": et["etape"], "escalade": et["escalade"],
+                    "motif": motif, "intention": intention, "sentiment": sentiment,
+                    "json_valide": json_valide, "exam_id": et["exam_id"],
+                    "reponse_llm": data.get("reponse")}
+
+        def escalader(message, motif):
+            et["escalade"] = True
+            et["etape"] = "escalade"
+            return sortie(message, motif)
+
+        if et["etape"] == "termine":
+            return sortie(t["fin"])
+        if et["etape"] == "escalade":
+            return sortie(t["escalade"], "deja_escalade")
+
+        # le message répond-il à la question posée (créneau, nom, téléphone, oui/non) ?
+        structuree = self._structuree(texte, data)
+
+        # 1. sécurité : les mots-clés agissent toujours ; les étiquettes du LLM seulement
+        #    si le message ne répond pas à la question posée (le petit LLM se trompe souvent)
+        alerte_llm = sentiment == "frustre" or intention in ("humain", "medical")
+        if (RE_HUMAIN.search(texte) or RE_FRUSTRE.search(texte) or contenu_medical(texte)
+                or (alerte_llm and not structuree)):
+            return escalader(t["escalade"], "securite")
+
+        # 2. question d'information : FAQ d'abord, réponse mot pour mot
+        examen_reconnu = pipe.analyser(texte)["exam_id"] is not None
+        if (not structuree and not examen_reconnu
+                and (intention == "info" or texte.strip().endswith("?"))):
+            reponse_faq, _score = rag.chercher(texte, L)
+            if reponse_faq:
+                suite = self._question()
+                return sortie(reponse_faq + (" " + suite if suite else ""), "info_faq")
+            if intention == "info":
+                return escalader(t["info_inconnue"], "info_inconnue")
+
+        # 3. jour et période souhaités
+        j = parse_jour(str(data.get("jour") or "") + " " + texte)
+        p = data.get("periode") if data.get("periode") in ("matin", "apres_midi") else parse_periode(texte)
+        refiltre = False
+        if et["etape"] in ("accueil", "confirmer_examen", "choix_creneau"):
+            if j and j != et["jour"]:
+                et["jour"] = j
+                refiltre = True
+            if p and p != et["periode"]:
+                et["periode"] = p
+                refiltre = True
+
+        avant = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
+                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"])
+        prefixe, directe = "", ""
+
+        def traiter_statut(statut):
+            if statut == "valide":
+                return t["exam_ok"].format(examen=nom_examen(et["exam_id"], L)) + " ", ""
+            if statut == "rien":
+                et["manque"] = None
+                if intention == "rdv":
+                    et["manque"] = "exam"
+                elif not RE_SALUT.match(texte.strip()):
+                    return "", t["hors_sujet"] + " " + t["demande_examen"]
+            return "", ""
+
+        e0 = et["etape"]
+        if e0 == "confirmer_examen":
+            yn = oui_non(texte, data)
+            if yn == "oui":
+                self._valider_examen(et["exam_en_attente"])
+                prefixe = t["exam_ok"].format(examen=nom_examen(et["exam_id"], L)) + " "
+            elif yn == "non":
+                et.update(exam_en_attente=None, texte_exam="", etape="accueil", manque="exam")
+            else:
+                et["etape"] = "accueil"
+                prefixe, directe = traiter_statut(self._detecter_examen(texte, data))
+        elif e0 == "accueil":
+            prefixe, directe = traiter_statut(self._detecter_examen(texte, data))
+        elif e0 == "choix_creneau":
+            c = devine_creneau(texte, et["creneaux"], data)
+            if c:
+                et["creneau"] = c
+                et["etape"] = "collecte_nom"
+            elif refiltre and not self._charger_creneaux():
+                return escalader(t["aucun_creneau"], "aucun_creneau")
+        elif e0 == "collecte_nom":
+            nom = devine_nom(texte, data)
+            if nom:
+                et["nom"] = nom
+                et["etape"] = "collecte_tel"
+        elif e0 == "collecte_tel":
+            tel = devine_tel(texte, data)
+            if tel:
+                et["tel"] = tel
+                et["etape"] = "recapitulatif"
+        elif e0 == "recapitulatif":
+            yn = oui_non(texte, data)
+            if yn == "oui":
+                # (ici, l'étape 11 de ton collègue insérera le script de sécurité avant examen)
+                num = agenda.reserver(et["creneau"]["id"], et["exam_id"], et["nom"], et["tel"])
+                if num:
+                    et["etape"] = "termine"
+                    et["rdv"] = num
+                    return sortie(t["confirme"].format(
+                        examen=nom_examen(et["exam_id"], L),
+                        creneau=agenda.formater_creneau(et["creneau"], L), num=num), "reservation")
+                et["etape"] = "choix_creneau"
+                et["creneau"] = None
+                if not self._charger_creneaux():
+                    return escalader(t["aucun_creneau"], "aucun_creneau")
+                prefixe = t["creneau_pris"] + " "
+            elif yn == "non":
+                et["etape"] = "choix_creneau"
+                et["creneau"] = None
+                if not self._charger_creneaux():
+                    return escalader(t["aucun_creneau"], "aucun_creneau")
+
+        if et["etape"] == "choix_creneau" and not et["creneaux"]:
+            return escalader(t["aucun_creneau"], "aucun_creneau")
+
+        # garde-fou : si le patient ne progresse pas pendant 3 tours, on passe à un humain
+        apres = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
+                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"])
+        if apres == avant and not refiltre:
+            et["essais"] += 1
+            if et["essais"] >= 3:
+                return escalader(t["escalade"], "incomprehension")
+        else:
+            et["essais"] = 0
+
+        return sortie(directe or (prefixe + self._question()))

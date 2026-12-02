@@ -1,0 +1,13 @@
+﻿moteur,langue,critere,note_moyenne,nb_notes,nb_auditeurs
+edge,en,intelligibilite,5.0,3,1
+edge,en,naturel,3.67,3,1
+edge,fr,intelligibilite,5.0,3,1
+edge,fr,naturel,4.0,3,1
+gtts,en,intelligibilite,5.0,3,1
+gtts,en,naturel,2.33,3,1
+gtts,fr,intelligibilite,5.0,3,1
+gtts,fr,naturel,1.0,3,1
+piper,en,intelligibilite,4.33,3,1
+piper,en,naturel,2.33,3,1
+piper,fr,intelligibilite,5.0,3,1
+piper,fr,naturel,3.67,3,1

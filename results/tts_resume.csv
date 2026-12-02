@@ -1,0 +1,7 @@
+﻿moteur,langue,wer_moyen,temps_synthese_s,duree_audio_s,facteur_temps_reel
+edge,en,0.054,1.362,5.812,0.235
+edge,fr,0.248,1.53,5.618,0.275
+gtts,en,0.054,0.618,6.313,0.098
+gtts,fr,0.223,0.482,5.478,0.088
+piper,en,0.054,0.26,4.543,0.058
+piper,fr,0.209,0.395,4.465,0.085

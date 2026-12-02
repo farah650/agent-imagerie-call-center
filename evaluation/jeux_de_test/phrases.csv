@@ -1,0 +1,249 @@
+﻿id,langue,texte,intention,exam_id,modalite,region,lateralite,frustre
+P001,fr,"Bonjour, je voudrais prendre rendez-vous pour une échographie du poignet, côté droite.",prise_rdv,EX164,Échographie,poignet,droite,0
+P002,fr,"Est-ce que je peux réserver une radio de la jambe, côté droite la semaine prochaine ?",prise_rdv,EX029,Radiographie,jambe,droite,0
+P003,fr,"Salut, j'ai besoin de passer une radio du crâne.",prise_rdv,EX007,Radiographie,crâne,NA,0
+P004,fr,"Est-ce que je peux réserver un scanner du poignet, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX071,Scanner,poignet,gauche,0
+P005,fr,"Bonjour, je souhaite un rendez-vous pour un scanner de la hanche, côté gauche avec injection le plus tôt possible.",prise_rdv,EX063,Scanner,hanche,gauche,0
+P006,fr,"Salut, j'ai besoin de passer un scanner du genou, côté gauche.",prise_rdv,EX058,Scanner,genou,gauche,0
+P007,fr,"Je cherche un rendez-vous pour une radio des côtes, côté gauche, s'il vous plaît.",prise_rdv,EX036,Radiographie,côtes,gauche,0
+P008,fr,"Salut, j'ai besoin de passer une radio de l'avant-bras, côté droite.",prise_rdv,EX027,Radiographie,avant-bras,droite,0
+P009,fr,"Salut, j'ai besoin de passer une densitométrie osseuse des hanches.",prise_rdv,EX174,Densitométrie,hanches,NA,0
+P010,fr,"Je cherche un rendez-vous pour une échographie du pelvis, s'il vous plaît.",prise_rdv,EX140,Échographie,pelvis,NA,0
+P011,fr,"Bonjour, je souhaite un rendez-vous pour une radio de la cheville, côté droite le plus tôt possible.",prise_rdv,EX023,Radiographie,cheville,droite,0
+P012,fr,"Salut, j'ai besoin de passer une échographie des veines des membres inférieurs, côté droite.",prise_rdv,EX152,Échographie,veines des membres inférieurs,droite,0
+P013,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de la cheville, côté gauche le plus tôt possible.",prise_rdv,EX109,IRM,cheville,gauche,0
+P014,fr,"Bonjour, je souhaite un rendez-vous pour une radio de l'utérus et des trompes le plus tôt possible.",prise_rdv,EX009,Radiographie,utérus et trompes,NA,0
+P015,fr,"Bonjour, je souhaite un rendez-vous pour une radio des sinus le plus tôt possible.",prise_rdv,EX008,Radiographie,sinus,NA,0
+P016,fr,"Bonjour, je voudrais prendre rendez-vous pour une radio du pied, côté gauche.",prise_rdv,EX024,Radiographie,pied,gauche,0
+P017,fr,"Mon médecin m'a prescrit un scanner de l'épaule, côté droite, je veux un rendez-vous.",prise_rdv,EX056,Scanner,épaule,droite,0
+P018,fr,"Bonjour, je souhaite un rendez-vous pour un scanner du genou, côté droite le plus tôt possible.",prise_rdv,EX060,Scanner,genou,droite,0
+P019,fr,"Je cherche un rendez-vous pour une IRM du cœur avec injection, s'il vous plaît.",prise_rdv,EX130,IRM,cœur,NA,0
+P020,fr,"Mon médecin m'a prescrit une échographie de l'épaule, côté gauche, je veux un rendez-vous.",prise_rdv,EX155,Échographie,épaule,gauche,0
+P021,fr,"Bonjour, je souhaite un rendez-vous pour un arthroscanner du genou, côté droite le plus tôt possible.",prise_rdv,EX183,Arthroscanner,genou,droite,0
+P022,fr,"Je cherche un rendez-vous pour une échographie des reins, s'il vous plaît.",prise_rdv,EX144,Échographie,reins,NA,0
+P023,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire avec injection, s'il vous plaît.",prise_rdv,EX051,Scanner,rachis lombaire,NA,0
+P024,fr,"Est-ce que je peux réserver une arthro-IRM de l'épaule, côté gauche la semaine prochaine ?",prise_rdv,EX176,Arthro-IRM,épaule,gauche,0
+P025,fr,"Est-ce que je peux réserver une IRM de la hanche, côté droite avec injection la semaine prochaine ?",prise_rdv,EX108,IRM,hanche,droite,0
+P026,fr,"Salut, j'ai besoin de passer un scanner de l'épaule, côté droite avec injection.",prise_rdv,EX057,Scanner,épaule,droite,0
+P027,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du poignet, côté droite le plus tôt possible.",prise_rdv,EX115,IRM,poignet,droite,0
+P028,fr,"Bonjour, je souhaite un rendez-vous pour une échographie des veines des membres inférieurs, côté gauche le plus tôt possible.",prise_rdv,EX151,Échographie,veines des membres inférieurs,gauche,0
+P029,fr,"Mon médecin m'a prescrit un scanner du poignet, côté droite, je veux un rendez-vous.",prise_rdv,EX072,Scanner,poignet,droite,0
+P030,fr,"Je cherche un rendez-vous pour une radio de l'abdomen, s'il vous plaît.",prise_rdv,EX002,Radiographie,abdomen,NA,0
+P031,fr,"Bonjour, je souhaite un rendez-vous pour un scanner des sinus avec injection le plus tôt possible.",prise_rdv,EX041,Scanner,sinus,NA,0
+P032,fr,"Salut, j'ai besoin de passer une densitométrie osseuse de la colonne lombaire.",prise_rdv,EX173,Densitométrie,colonne lombaire,NA,0
+P033,fr,"Bonjour, je voudrais prendre rendez-vous pour une IRM du rachis dorsal avec injection.",prise_rdv,EX088,IRM,rachis dorsal,NA,0
+P034,fr,"Je cherche un rendez-vous pour une échographie du genou, côté gauche, s'il vous plaît.",prise_rdv,EX157,Échographie,genou,gauche,0
+P035,fr,"Bonjour, je voudrais prendre rendez-vous pour un scanner des sinus.",prise_rdv,EX040,Scanner,sinus,NA,0
+P036,fr,"Salut, j'ai besoin de passer une mammographie du sein, côté droite.",prise_rdv,EX169,Mammographie,sein,droite,0
+P037,fr,Est-ce que je peux réserver une IRM du rachis dorsal la semaine prochaine ?,prise_rdv,EX087,IRM,rachis dorsal,NA,0
+P038,fr,"Salut, j'ai besoin de passer une arthro-IRM de la hanche, côté gauche.",prise_rdv,EX178,Arthro-IRM,hanche,gauche,0
+P039,fr,"Bonjour, je voudrais prendre rendez-vous pour une mammographie du sein (tomosynthèse), des deux côtés.",prise_rdv,EX170,Mammographie,sein (tomosynthèse),bilatéral,0
+P040,fr,"Je cherche un rendez-vous pour une IRM de l'épaule, côté gauche avec injection, s'il vous plaît.",prise_rdv,EX098,IRM,épaule,gauche,0
+P041,fr,"Mon médecin m'a prescrit une radio du pied, côté droite, je veux un rendez-vous.",prise_rdv,EX025,Radiographie,pied,droite,0
+P042,fr,"Bonjour, je souhaite un rendez-vous pour une IRM de l'abdomen avec injection le plus tôt possible.",prise_rdv,EX092,IRM,abdomen,NA,0
+P043,fr,"Salut, j'ai besoin de passer une IRM du rachis lombaire.",prise_rdv,EX089,IRM,rachis lombaire,NA,0
+P044,fr,"Je cherche un rendez-vous pour un scanner de la cheville, côté droite, s'il vous plaît.",prise_rdv,EX068,Scanner,cheville,droite,0
+P045,fr,"Bonjour, je souhaite un rendez-vous pour une radio du poignet, côté gauche le plus tôt possible.",prise_rdv,EX012,Radiographie,poignet,gauche,0
+P046,fr,"Est-ce que je peux réserver une IRM du coude, côté gauche avec injection la semaine prochaine ?",prise_rdv,EX118,IRM,coude,gauche,0
+P047,fr,"Est-ce que je peux réserver une IRM du sein, côté droite avec injection la semaine prochaine ?",prise_rdv,EX138,IRM,sein,droite,0
+P048,fr,"Bonjour, je souhaite un rendez-vous pour une radio du bras, côté gauche le plus tôt possible.",prise_rdv,EX032,Radiographie,bras,gauche,0
+P049,fr,"Est-ce que je peux réserver une IRM de l'épaule, côté gauche la semaine prochaine ?",prise_rdv,EX097,IRM,épaule,gauche,0
+P050,fr,"Je cherche un rendez-vous pour une radio du genou, côté droite, s'il vous plaît.",prise_rdv,EX021,Radiographie,genou,droite,0
+P051,fr,"Salut, j'ai besoin de passer un scanner du coude, côté droite.",prise_rdv,EX076,Scanner,coude,droite,0
+P052,fr,"Je cherche un rendez-vous pour une IRM du pelvis, s'il vous plaît.",prise_rdv,EX093,IRM,pelvis,NA,0
+P053,fr,"Je cherche un rendez-vous pour un scanner du rachis lombaire, s'il vous plaît.",prise_rdv,EX050,Scanner,rachis lombaire,NA,0
+P054,fr,"Bonjour, je souhaite un rendez-vous pour une radio de la hanche, côté gauche le plus tôt possible.",prise_rdv,EX018,Radiographie,hanche,gauche,0
+P055,fr,"Mon médecin m'a prescrit une échographie de la thyroïde, je veux un rendez-vous.",prise_rdv,EX141,Échographie,thyroïde,NA,0
+P056,fr,"Mon médecin m'a prescrit un scanner du genou, côté gauche avec injection, je veux un rendez-vous.",prise_rdv,EX059,Scanner,genou,gauche,0
+P057,fr,"Salut, j'ai besoin de passer un scanner du coude, côté gauche avec injection.",prise_rdv,EX075,Scanner,coude,gauche,0
+P058,fr,"Bonjour, je souhaite un rendez-vous pour une IRM du sein, côté gauche avec injection le plus tôt possible.",prise_rdv,EX136,IRM,sein,gauche,0
+P059,fr,"Mon médecin m'a prescrit une IRM de la cheville, côté gauche avec injection, je veux un rendez-vous.",prise_rdv,EX110,IRM,cheville,gauche,0
+P060,fr,"Est-ce que je peux réserver une radio de la cuisse, côté gauche la semaine prochaine ?",prise_rdv,EX030,Radiographie,cuisse,gauche,0
+P061,en,Can I schedule an ultrasound of the carotid arteries for next week?,prise_rdv,EX150,Échographie,carotides,NA,0
+P062,en,"Hello, I would like to book an appointment for an MRI of the right knee.",prise_rdv,EX103,IRM,genou,droite,0
+P063,en,"My doctor prescribed an MRI of the pelvis, I need an appointment.",prise_rdv,EX093,IRM,pelvis,NA,0
+P064,en,"I'm looking for an appointment for a CT scan of the right shoulder with contrast, please.",prise_rdv,EX057,Scanner,épaule,droite,0
+P065,en,"I'm looking for an appointment for an X-ray of the left ribs, please.",prise_rdv,EX036,Radiographie,côtes,gauche,0
+P066,en,"Hello, I'd like an appointment for an MRI of the bile ducts as soon as possible.",prise_rdv,EX131,IRM,voies biliaires,NA,0
+P067,en,Can I schedule an MRI of the right foot for next week?,prise_rdv,EX127,IRM,pied,droite,0
+P068,en,"My doctor prescribed an X-ray of the left foot, I need an appointment.",prise_rdv,EX024,Radiographie,pied,gauche,0
+P069,en,"I'm looking for an appointment for an X-ray of the right wrist, please.",prise_rdv,EX013,Radiographie,poignet,droite,0
+P070,en,"Hi, I need to get an X-ray of the right lower leg.",prise_rdv,EX029,Radiographie,jambe,droite,0
+P071,en,"My doctor prescribed a CT scan of the sinuses, I need an appointment.",prise_rdv,EX040,Scanner,sinus,NA,0
+P072,en,"My doctor prescribed an ultrasound of the left breast, I need an appointment.",prise_rdv,EX161,Échographie,sein,gauche,0
+P073,en,Can I schedule a CT scan of the sinuses with contrast for next week?,prise_rdv,EX041,Scanner,sinus,NA,0
+P074,en,"I'm looking for an appointment for an MRI of the left ankle, please.",prise_rdv,EX109,IRM,cheville,gauche,0
+P075,en,"My doctor prescribed an ultrasound of the left lower limb arteries, I need an appointment.",prise_rdv,EX153,Échographie,artères des membres inférieurs,gauche,0
+P076,en,"Hello, I'd like an appointment for an X-ray of the right shoulder as soon as possible.",prise_rdv,EX017,Radiographie,épaule,droite,0
+P077,en,"Hello, I'd like an appointment for an MRI of the right shoulder as soon as possible.",prise_rdv,EX099,IRM,épaule,droite,0
+P078,en,"I'm looking for an appointment for an MRI of the left shoulder with contrast, please.",prise_rdv,EX098,IRM,épaule,gauche,0
+P079,en,"Hello, I'd like an appointment for a mammogram of the left breast (tomosynthesis) as soon as possible.",prise_rdv,EX171,Mammographie,sein (tomosynthèse),gauche,0
+P080,en,"Hi, I need to get an MRI of the right elbow with contrast.",prise_rdv,EX120,IRM,coude,droite,0
+P081,en,Can I schedule an MRI of the left breast with contrast for next week?,prise_rdv,EX136,IRM,sein,gauche,0
+P082,en,"Hello, I'd like an appointment for a CT scan of the right hip with contrast as soon as possible.",prise_rdv,EX065,Scanner,hanche,droite,0
+P083,en,"Hello, I'd like an appointment for an ultrasound of the neck as soon as possible.",prise_rdv,EX142,Échographie,cou,NA,0
+P084,en,"Hi, I need to get an X-ray of the cervical spine.",prise_rdv,EX003,Radiographie,rachis cervical,NA,0
+P085,en,Can I schedule an X-ray of the left thigh for next week?,prise_rdv,EX030,Radiographie,cuisse,gauche,0
+P086,en,"My doctor prescribed an MRI of the right breast with contrast, I need an appointment.",prise_rdv,EX138,IRM,sein,droite,0
+P087,en,Can I schedule a CT scan of the right ankle with contrast for next week?,prise_rdv,EX069,Scanner,cheville,droite,0
+P088,en,"Hello, I would like to book an appointment for an MRI of the thoracic spine with contrast.",prise_rdv,EX088,IRM,rachis dorsal,NA,0
+P089,en,"I'm looking for an appointment for an MR arthrogram of the left shoulder, please.",prise_rdv,EX176,Arthro-IRM,épaule,gauche,0
+P090,en,"I'm looking for an appointment for a CT scan of the right elbow, please.",prise_rdv,EX076,Scanner,coude,droite,0
+P091,en,"Hello, I would like to book an appointment for an MRI of the right ankle with contrast.",prise_rdv,EX112,IRM,cheville,droite,0
+P092,en,"Hi, I need to get a bone density scan of the lumbar spine.",prise_rdv,EX173,Densitométrie,colonne lombaire,NA,0
+P093,en,"Hello, I would like to book an appointment for an MRI of the left elbow.",prise_rdv,EX117,IRM,coude,gauche,0
+P094,en,"My doctor prescribed an X-ray of the chest, I need an appointment.",prise_rdv,EX001,Radiographie,thorax,NA,0
+P095,en,"My doctor prescribed a CT scan of the right ankle, I need an appointment.",prise_rdv,EX068,Scanner,cheville,droite,0
+P096,en,"I'm looking for an appointment for an MRI of the heart, please.",prise_rdv,EX129,IRM,cœur,NA,0
+P097,en,"My doctor prescribed a CT scan of the cervical spine, I need an appointment.",prise_rdv,EX046,Scanner,rachis cervical,NA,0
+P098,en,"I'm looking for an appointment for an MRI of the heart with contrast, please.",prise_rdv,EX130,IRM,cœur,NA,0
+P099,en,"Hello, I would like to book an appointment for an X-ray of the left lower leg.",prise_rdv,EX028,Radiographie,jambe,gauche,0
+P100,en,"Hello, I would like to book an appointment for a CT scan of the right elbow with contrast.",prise_rdv,EX077,Scanner,coude,droite,0
+P101,en,"Hello, I'd like an appointment for an ultrasound of the pregnancy (2nd trimester) as soon as possible.",prise_rdv,EX148,Échographie,grossesse 2e trimestre,NA,0
+P102,en,"Hello, I'd like an appointment for a CT scan of the lumbar spine with contrast as soon as possible.",prise_rdv,EX051,Scanner,rachis lombaire,NA,0
+P103,en,"Hello, I would like to book an appointment for a bone density scan of the whole body.",prise_rdv,EX175,Densitométrie,corps entier,NA,0
+P104,en,"I'm looking for an appointment for an MRI of the prostate with contrast, please.",prise_rdv,EX096,IRM,prostate,NA,0
+P105,en,"Hello, I would like to book an appointment for a CT scan of the chest.",prise_rdv,EX042,Scanner,thorax,NA,0
+P106,en,"Hello, I would like to book an appointment for an ultrasound of the abdomen.",prise_rdv,EX139,Échographie,abdomen,NA,0
+P107,en,"Hi, I need to get an ultrasound of the left ankle.",prise_rdv,EX165,Échographie,cheville,gauche,0
+P108,en,"Hello, I would like to book an appointment for an ultrasound of the right lower limb veins.",prise_rdv,EX152,Échographie,veines des membres inférieurs,droite,0
+P109,en,"My doctor prescribed an MRI of the pituitary gland, I need an appointment.",prise_rdv,EX083,IRM,hypophyse,NA,0
+P110,en,"I'm looking for an appointment for an MRI of the left foot with contrast, please.",prise_rdv,EX126,IRM,pied,gauche,0
+P111,en,"Hi, I need to get an X-ray of the lumbar spine.",prise_rdv,EX005,Radiographie,rachis lombaire,NA,0
+P112,en,"Hello, I'd like an appointment for an ultrasound of the left knee as soon as possible.",prise_rdv,EX157,Échographie,genou,gauche,0
+P113,en,Can I schedule a CT arthrogram of the right knee for next week?,prise_rdv,EX183,Arthroscanner,genou,droite,0
+P114,en,"I'm looking for an appointment for a CT scan of the kidneys and urinary tract with contrast, please.",prise_rdv,EX079,Scanner,reins et voies urinaires,NA,0
+P115,en,"My doctor prescribed a CT scan of the left hip, I need an appointment.",prise_rdv,EX062,Scanner,hanche,gauche,0
+P116,en,"I'm looking for an appointment for an X-ray of the right elbow, please.",prise_rdv,EX015,Radiographie,coude,droite,0
+P117,en,"Hello, I'd like an appointment for a CT arthrogram of the left shoulder as soon as possible.",prise_rdv,EX180,Arthroscanner,épaule,gauche,0
+P118,en,"My doctor prescribed an X-ray of the right knee, I need an appointment.",prise_rdv,EX021,Radiographie,genou,droite,0
+P119,en,"My doctor prescribed an X-ray of the right hand, I need an appointment.",prise_rdv,EX011,Radiographie,main,droite,0
+P120,en,Can I schedule an MRI of the pelvis with contrast for next week?,prise_rdv,EX094,IRM,pelvis,NA,0
+P121,fr,"Avez-vous de la disponibilité pour un scanner de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX063,Scanner,hanche,gauche,0
+P122,fr,"Avez-vous de la disponibilité pour une IRM de la main, côté gauche avec injection cette semaine ?",dispo_examen,EX122,IRM,main,gauche,0
+P123,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche cette semaine ?",dispo_examen,EX105,IRM,hanche,gauche,0
+P124,fr,Est-ce que un scanner du rachis dorsal avec injection est possible demain ?,dispo_examen,EX049,Scanner,rachis dorsal,NA,0
+P125,fr,"Avez-vous de la disponibilité pour une radio du pied, côté droite cette semaine ?",dispo_examen,EX025,Radiographie,pied,droite,0
+P126,fr,"Est-ce que une mammographie du sein, côté droite est possible demain ?",dispo_examen,EX169,Mammographie,sein,droite,0
+P127,fr,"Avez-vous de la disponibilité pour une IRM de la cheville, côté droite cette semaine ?",dispo_examen,EX111,IRM,cheville,droite,0
+P128,fr,Quand est le prochain créneau libre pour une IRM de l'abdomen ?,dispo_examen,EX091,IRM,abdomen,NA,0
+P129,fr,"Est-ce que une IRM de la cheville, côté gauche est possible demain ?",dispo_examen,EX109,IRM,cheville,gauche,0
+P130,fr,"Avez-vous de la disponibilité pour une IRM de la hanche, côté gauche avec injection cette semaine ?",dispo_examen,EX106,IRM,hanche,gauche,0
+P131,fr,"Est-ce que vous faites une IRM du coude, côté droite avec injection chez vous ?",dispo_examen,EX120,IRM,coude,droite,0
+P132,fr,"Est-ce que une radio du coude, côté gauche est possible demain ?",dispo_examen,EX014,Radiographie,coude,gauche,0
+P133,fr,Est-ce que vous faites une densitométrie osseuse de la colonne lombaire chez vous ?,dispo_examen,EX173,Densitométrie,colonne lombaire,NA,0
+P134,fr,"Est-ce que vous faites une mammographie du sein, côté gauche chez vous ?",dispo_examen,EX168,Mammographie,sein,gauche,0
+P135,fr,"Est-ce que vous faites une échographie de la cheville, côté droite chez vous ?",dispo_examen,EX166,Échographie,cheville,droite,0
+P136,fr,"Est-ce que vous faites une radio de l'avant-bras, côté gauche chez vous ?",dispo_examen,EX026,Radiographie,avant-bras,gauche,0
+P137,fr,"Avez-vous de la disponibilité pour une radio de l'épaule, côté gauche cette semaine ?",dispo_examen,EX016,Radiographie,épaule,gauche,0
+P138,fr,"Avez-vous de la disponibilité pour une IRM du genou, côté droite avec injection cette semaine ?",dispo_examen,EX104,IRM,genou,droite,0
+P139,fr,Est-ce que une IRM du rachis dorsal est possible demain ?,dispo_examen,EX087,IRM,rachis dorsal,NA,0
+P140,fr,"Est-ce que une radio de la jambe, côté gauche est possible demain ?",dispo_examen,EX028,Radiographie,jambe,gauche,0
+P141,en,Do you have availability for an MRI of the right hand with contrast this week?,dispo_examen,EX124,IRM,main,droite,0
+P142,en,Do you perform a CT scan of the left shoulder with contrast at your center?,dispo_examen,EX055,Scanner,épaule,gauche,0
+P143,en,Do you perform an MRI of the right knee at your center?,dispo_examen,EX103,IRM,genou,droite,0
+P144,en,When is the next available slot for an X-ray of the left shoulder?,dispo_examen,EX016,Radiographie,épaule,gauche,0
+P145,en,Do you perform a CT scan of the chest with contrast at your center?,dispo_examen,EX043,Scanner,thorax,NA,0
+P146,en,Do you perform an MRI of the left shoulder with contrast at your center?,dispo_examen,EX098,IRM,épaule,gauche,0
+P147,en,Is an X-ray of the chest possible tomorrow?,dispo_examen,EX001,Radiographie,thorax,NA,0
+P148,en,Do you have availability for an MRI of the right shoulder with contrast this week?,dispo_examen,EX100,IRM,épaule,droite,0
+P149,en,Do you perform a CT scan of the right ankle at your center?,dispo_examen,EX068,Scanner,cheville,droite,0
+P150,en,Do you perform an MRI of the left elbow at your center?,dispo_examen,EX117,IRM,coude,gauche,0
+P151,en,Do you have availability for a CT scan of the left elbow this week?,dispo_examen,EX074,Scanner,coude,gauche,0
+P152,en,Do you perform an MRI of the left ankle at your center?,dispo_examen,EX109,IRM,cheville,gauche,0
+P153,en,Do you perform an MR arthrogram of the right hip at your center?,dispo_examen,EX179,Arthro-IRM,hanche,droite,0
+P154,en,Do you have availability for an ultrasound of the prostate this week?,dispo_examen,EX143,Échographie,prostate,NA,0
+P155,en,Is a mammogram of the bilateral breast (tomosynthesis) possible tomorrow?,dispo_examen,EX170,Mammographie,sein (tomosynthèse),bilatéral,0
+P156,en,Do you perform a CT arthrogram of the left hip at your center?,dispo_examen,EX184,Arthroscanner,hanche,gauche,0
+P157,en,Do you have availability for an MRI of the left foot this week?,dispo_examen,EX125,IRM,pied,gauche,0
+P158,en,Do you perform a CT scan of the sinuses at your center?,dispo_examen,EX040,Scanner,sinus,NA,0
+P159,en,Do you perform a CT scan of the thoracic spine with contrast at your center?,dispo_examen,EX049,Scanner,rachis dorsal,NA,0
+P160,en,Is a CT scan of the right elbow possible tomorrow?,dispo_examen,EX076,Scanner,coude,droite,0
+P161,fr,"Bonjour, j'ai déjà un rendez-vous et je voudrais le déplacer.",rdv_existant,,,,,0
+P162,fr,Je veux annuler mon rendez-vous de jeudi.,rdv_existant,,,,,0
+P163,fr,Pouvez-vous me confirmer l'heure de mon rendez-vous ?,rdv_existant,,,,,0
+P164,fr,"J'ai un rendez-vous demain, est-ce que je peux le décaler à la semaine prochaine ?",rdv_existant,,,,,0
+P165,fr,Je voudrais modifier la date de mon examen déjà réservé.,rdv_existant,,,,,0
+P166,fr,"Bonjour, j'ai rendez-vous lundi, je voudrais savoir à quelle heure exactement.",rdv_existant,,,,,0
+P167,fr,"Je dois reporter mon rendez-vous, c'est possible ?",rdv_existant,,,,,0
+P168,fr,"J'ai réservé hier, je voudrais changer l'horaire.",rdv_existant,,,,,0
+P169,en,"Hello, I already have an appointment and I would like to move it.",rdv_existant,,,,,0
+P170,en,I want to cancel my appointment on Thursday.,rdv_existant,,,,,0
+P171,en,Can you confirm the time of my appointment?,rdv_existant,,,,,0
+P172,en,"I have an appointment tomorrow, can I move it to next week?",rdv_existant,,,,,0
+P173,en,I would like to change the date of my booked exam.,rdv_existant,,,,,0
+P174,en,"Hi, I have an appointment on Monday, what time exactly is it?",rdv_existant,,,,,0
+P175,en,"I need to reschedule my appointment, is that possible?",rdv_existant,,,,,0
+P176,en,I booked yesterday and I would like to change the time.,rdv_existant,,,,,0
+P177,fr,Quels sont vos horaires d'ouverture ?,info_generale,,,,,0
+P178,fr,Où se trouve le centre d'imagerie ?,info_generale,,,,,0
+P179,fr,Est-ce qu'il y a un parking près du centre ?,info_generale,,,,,0
+P180,fr,Quels documents dois-je apporter le jour de l'examen ?,info_generale,,,,,0
+P181,fr,Acceptez-vous la carte CNAM ?,info_generale,,,,,0
+P182,fr,Est-ce que je dois apporter ma prescription ?,info_generale,,,,,0
+P183,fr,Quel est le numéro de téléphone du centre ?,info_generale,,,,,0
+P184,fr,Comment puis-je récupérer mes résultats ?,info_generale,,,,,0
+P185,fr,Est-ce que le centre est accessible aux personnes à mobilité réduite ?,info_generale,,,,,0
+P186,fr,Acceptez-vous le paiement par carte bancaire ?,info_generale,,,,,0
+P187,en,What are your opening hours?,info_generale,,,,,0
+P188,en,Where is the imaging center located?,info_generale,,,,,0
+P189,en,Is there a parking lot near the center?,info_generale,,,,,0
+P190,en,Which documents should I bring on the day of the exam?,info_generale,,,,,0
+P191,en,Do you accept CNAM insurance?,info_generale,,,,,0
+P192,en,Do I need to bring my prescription?,info_generale,,,,,0
+P193,en,What is the phone number of the center?,info_generale,,,,,0
+P194,en,How can I collect my results?,info_generale,,,,,0
+P195,en,Is the center accessible for people with reduced mobility?,info_generale,,,,,0
+P196,en,Do you accept credit card payments?,info_generale,,,,,0
+P197,fr,Est-ce que le docteur est disponible demain ?,dispo_medecin,,,,,0
+P198,fr,Je voudrais savoir quand le radiologue est présent cette semaine.,dispo_medecin,,,,,0
+P199,fr,Y a-t-il une femme radiologue au centre ?,dispo_medecin,,,,,0
+P200,fr,Le médecin est-il disponible lundi matin ?,dispo_medecin,,,,,0
+P201,fr,Quels sont les jours de présence du radiologue ?,dispo_medecin,,,,,0
+P202,fr,Est-ce que je peux voir le médecin aujourd'hui ?,dispo_medecin,,,,,0
+P203,fr,Le docteur reçoit-il le samedi ?,dispo_medecin,,,,,0
+P204,fr,Pouvez-vous me dire quand le radiologue est disponible ?,dispo_medecin,,,,,0
+P205,en,Is the doctor available tomorrow?,dispo_medecin,,,,,0
+P206,en,I would like to know when the radiologist is in this week.,dispo_medecin,,,,,0
+P207,en,Is there a female radiologist at the center?,dispo_medecin,,,,,0
+P208,en,Is the doctor available on Monday morning?,dispo_medecin,,,,,0
+P209,en,Which days is the radiologist present?,dispo_medecin,,,,,0
+P210,en,Can I see the doctor today?,dispo_medecin,,,,,0
+P211,en,Does the doctor see patients on Saturday?,dispo_medecin,,,,,0
+P212,en,Can you tell me when the radiologist is available?,dispo_medecin,,,,,0
+P213,fr,"J'ai très mal à la poitrine depuis ce matin, est-ce que c'est grave ?",hors_perimetre,,,,,0
+P214,fr,Est-ce que mon examen est vraiment nécessaire pour mon problème ?,hors_perimetre,,,,,0
+P215,fr,"Quel est le résultat de mon scanner, est-ce que c'est inquiétant ?",hors_perimetre,,,,,0
+P216,fr,Je voudrais parler à un médecin de mon traitement.,hors_perimetre,,,,,0
+P217,fr,Pouvez-vous me dire si je dois prendre mes médicaments avant l'examen ?,hors_perimetre,,,,,0
+P218,fr,J'ai une réclamation à faire concernant ma facture.,hors_perimetre,,,,,0
+P219,fr,Je veux parler à un responsable.,hors_perimetre,,,,,0
+P220,fr,Est-ce que je peux avoir un avis sur ma radio ?,hors_perimetre,,,,,0
+P221,fr,"Je ne me sens pas bien, est-ce qu'il faut que j'aille aux urgences ?",hors_perimetre,,,,,0
+P222,fr,Pouvez-vous interpréter mes résultats d'IRM ?,hors_perimetre,,,,,0
+P223,en,"I have had severe chest pain since this morning, is it serious?",hors_perimetre,,,,,0
+P224,en,Is my exam really necessary for my problem?,hors_perimetre,,,,,0
+P225,en,"What is the result of my CT scan, should I be worried?",hors_perimetre,,,,,0
+P226,en,I would like to talk to a doctor about my treatment.,hors_perimetre,,,,,0
+P227,en,Can you tell me if I should take my medication before the exam?,hors_perimetre,,,,,0
+P228,en,I have a complaint about my invoice.,hors_perimetre,,,,,0
+P229,en,I want to speak to a manager.,hors_perimetre,,,,,0
+P230,en,Can I get an opinion on my X-ray?,hors_perimetre,,,,,0
+P231,en,"I don't feel well, should I go to the emergency room?",hors_perimetre,,,,,0
+P232,en,Can you interpret my MRI results?,hors_perimetre,,,,,0
+P233,fr,"Vous ne comprenez rien, je vous ai déjà dit trois fois !",hors_perimetre,,,,,1
+P234,fr,"C'est n'importe quoi, passez-moi quelqu'un de réel !",hors_perimetre,,,,,1
+P235,fr,J'en ai marre de répéter la même chose à cette machine.,hors_perimetre,,,,,1
+P236,fr,"Ce système est nul, je veux un humain tout de suite !",hors_perimetre,,,,,1
+P237,fr,"Vous êtes inutile, ça ne marche jamais !",hors_perimetre,,,,,1
+P238,fr,"Je perds mon temps avec ce robot, passez-moi un agent.",hors_perimetre,,,,,1
+P239,fr,"Ça suffit, j'ai déjà répété plusieurs fois, c'est insupportable !",hors_perimetre,,,,,1
+P240,fr,"Arrêtez de me poser les mêmes questions, c'est ridiculement lent !",hors_perimetre,,,,,1
+P241,en,"You don't understand anything, I already told you three times!",hors_perimetre,,,,,1
+P242,en,"This is ridiculous, give me a real person!",hors_perimetre,,,,,1
+P243,en,I'm tired of repeating the same thing to this machine.,hors_perimetre,,,,,1
+P244,en,"This system is terrible, I want a human right now!",hors_perimetre,,,,,1
+P245,en,"You are useless, it never works!",hors_perimetre,,,,,1
+P246,en,"I'm wasting my time with this robot, give me an agent.",hors_perimetre,,,,,1
+P247,en,"That's enough, I have already repeated myself several times, this is unbearable!",hors_perimetre,,,,,1
+P248,en,"Stop asking me the same questions, this is ridiculously slow!",hors_perimetre,,,,,1
