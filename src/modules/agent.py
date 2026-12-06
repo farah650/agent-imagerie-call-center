@@ -5,7 +5,7 @@ from datetime import date, timedelta
 from modules import agenda, llm, rag
 from modules import exam_pipeline as pipe
 from modules.securite import contenu_medical
-
+from modules.frustration import est_frustre
 _ident = {}
 
 
@@ -351,7 +351,7 @@ class Agent:
 
         # 1. sécurité : les mots-clés agissent toujours ; les étiquettes du LLM seulement
         #    si le message ne répond pas à la question posée (le petit LLM se trompe souvent)
-        alerte_llm = sentiment == "frustre" or intention in ("humain", "medical")
+        alerte_llm = intention in ("humain", "medical") or est_frustre(texte)
         if (RE_HUMAIN.search(texte) or RE_FRUSTRE.search(texte) or contenu_medical(texte)
                 or (alerte_llm and not structuree)):
             return escalader(t["escalade"], "securite")

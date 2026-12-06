@@ -1,0 +1,49 @@
+﻿texte,langue,frustre
+"Je vous ai donné mon nom deux fois déjà, vous êtes sérieux ?",fr,1
+"Ce n'est pas possible d'être aussi mauvais, comment ça peut être si compliqué ?",fr,1
+"Vous ne m'écoutez absolument pas, c'est agaçant.",fr,1
+"Bon, ce robot est une blague, je veux un vrai conseiller.",fr,1
+"Encore une erreur, vous le faites exprès ou quoi ?",fr,1
+"Depuis le début vous comprenez de travers, c'est épuisant.",fr,1
+"Quel service lamentable, une machine incapable de noter un rendez-vous.",fr,1
+"Je répète pour la cinquième fois, écoutez-moi !",fr,1
+"Vous êtes nul, franchement.",fr,1
+"C'est n'importe quoi, ça n'avance pas du tout !",fr,1
+"Ça m'énerve, vous posez toujours les mêmes questions.",fr,1
+Arrêtez de me faire perdre mon temps avec vos réponses idiotes !,fr,1
+"I've given you my name twice already, are you serious?",en,1
+"How can it be this complicated, you keep getting it wrong?",en,1
+"You are not listening to me at all, it's annoying.",en,1
+"Okay, this bot is a joke, I want a real advisor.",en,1
+"Another mistake, are you doing this on purpose?",en,1
+"You have misunderstood me from the start, this is exhausting.",en,1
+"What a terrible service, a machine that can't write down an appointment.",en,1
+"I'm repeating this for the fifth time, listen to me!",en,1
+"You are rubbish, honestly.",en,1
+"This is nonsense, nothing is moving forward!",en,1
+"It drives me crazy, you keep asking the same questions.",en,1
+Stop wasting my time with your stupid answers!,en,1
+"Bonjour, je voudrais un rendez-vous pour une IRM du genou.",fr,0
+"Pouvez-vous répéter la date, s'il vous plaît ?",fr,0
+"Merci beaucoup, c'est très clair.",fr,0
+"Je voudrais parler à un conseiller, s'il vous plaît.",fr,0
+"Non, plutôt le deuxième créneau.",fr,0
+"Votre facture me semble trop élevée, pouvez-vous vérifier ?",fr,0
+"Je suis un peu pressé, vous avez quelque chose plus tôt ?",fr,0
+"Excusez-moi, je n'ai pas bien entendu.",fr,0
+"Ça me va, parfait.",fr,0
+"Je suis très content du service, merci.",fr,0
+Il y a un parking près du centre ?,fr,0
+"Non merci, ce sera tout.",fr,0
+"Hello, I would like an appointment for a knee MRI.",en,0
+"Could you repeat the date, please?",en,0
+"Thank you very much, that's very clear.",en,0
+"I would like to speak to an advisor, please.",en,0
+"No, the second slot instead.",en,0
+"My invoice seems too high, could you check it?",en,0
+"I'm in a bit of a hurry, do you have anything earlier?",en,0
+"Sorry, I didn't hear that properly.",en,0
+"That works for me, perfect.",en,0
+"I'm very happy with the service, thanks.",en,0
+Is there a parking lot near the center?,en,0
+"No thank you, that will be all.",en,0
