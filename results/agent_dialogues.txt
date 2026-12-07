@@ -1,6 +1,8 @@
 ===== D10 : Questions de sécurité négatives : réservation =====
 Patient : I need an MRI of the right shoulder without contrast.
-Agent   : Great: MRI right shoulder. Here are the next available slots: 1. Tuesday, December 8 at 12:00 PM ; 2. Tuesday, December 8 at 2:30 PM ; 3. Tuesday, December 8 at 3:00 PM. Which one suits you?
+Agent   : Great: MRI right shoulder. The first available day is Tuesday, December 8. Does that work for you?
+Patient : yes
+Agent   : On that day I have 12:00 PM, 2:30 PM, 3:00 PM, 3:30 PM and 4:30 PM. Which time suits you?
 Patient : The first one.
 Agent   : What is your name?
 Patient : My name is Nadia Cherif.

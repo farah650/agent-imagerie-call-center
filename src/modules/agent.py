@@ -29,7 +29,8 @@ TXT = {
         "demande_injection": "Avec ou sans injection ?",
         "confirmer_examen": "Souhaitez-vous bien : {examen} ?",
         "exam_ok": "Très bien : {examen}.",
-        "propose_creneaux": "Voici les prochains créneaux disponibles : {liste}. Lequel vous convient ?",
+        "propose_jour": "Le premier jour disponible est {jour}. Cela vous convient ?",
+        "propose_heures": "Ce jour-là, j'ai {heures}. Quelle heure vous convient ?",
         "demande_nom": "Quel est votre nom ?",
         "demande_tel": "Merci. Quel est votre numéro de téléphone ?",
         "recapitulatif": "Je récapitule : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. Est-ce correct ?",
@@ -50,7 +51,8 @@ TXT = {
         "demande_injection": "With or without injection?",
         "confirmer_examen": "Do you mean: {examen}?",
         "exam_ok": "Great: {examen}.",
-        "propose_creneaux": "Here are the next available slots: {liste}. Which one suits you?",
+        "propose_jour": "The first available day is {jour}. Does that work for you?",
+        "propose_heures": "On that day I have {heures}. Which time suits you?",
         "demande_nom": "What is your name?",
         "demande_tel": "Thank you. What is your phone number?",
         "recapitulatif": "Let me summarize: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that correct?",
@@ -103,7 +105,17 @@ def nom_examen(exam_id, langue):
     ligne = pipe.cat[pipe.cat["exam_id"] == exam_id].iloc[0]
     return ligne["nom_fr"] if langue == "fr" else ligne["nom_en"]
 
+def formater_jour(iso, langue):
+    """'mardi 1 décembre' / 'Tuesday, December 1' (jour seul)."""
+    c = {"date": iso, "heure": "00:00"}
+    return agenda.formater_creneau(c, langue).split(" à " if langue == "fr" else " at ")[0]
 
+
+def formater_heures(creneaux, langue):
+    """'9 h, 10 h 30 et 14 h' / '9:00 AM, 10:30 AM and 2:00 PM'."""
+    sep, lien = (" à ", " et ") if langue == "fr" else (" at ", " and ")
+    h = [agenda.formater_creneau(c, langue).split(sep)[1] for c in creneaux]
+    return h[0] if len(h) == 1 else ", ".join(h[:-1]) + lien + h[-1]
 def oui_non(texte, data):
     if RE_NON.search(texte):
         return "non"
@@ -189,7 +201,7 @@ class Agent:
         self.etat = {"langue": None, "etape": "accueil", "manque": None, "texte_exam": "",
                      "exam_id": None, "exam_en_attente": None, "creneaux": [], "creneau": None,
                      "jour": None, "periode": None, "nom": None, "tel": None, "rdv": None,
-                    "escalade": False, "essais": 0, "securite": None}
+                     "escalade": False, "essais": 0, "securite": None, "jour_propose": None}
 
     # ---------- un seul appel LLM par tour ----------
     def _analyser_llm(self, texte):
@@ -230,21 +242,33 @@ class Agent:
         return False
 
     # ---------- agenda ----------
+    def _proposer_jour(self, apres=False):
+        et = self.etat
+        mod = pipe.cat[pipe.cat["exam_id"] == et["exam_id"]].iloc[0]["modalite"]
+        debut = None
+        if apres and et["jour_propose"]:
+            debut = (date.fromisoformat(et["jour_propose"]) + timedelta(days=1)).isoformat()
+        c = agenda.creneaux_libres(mod, a_partir_du=debut, jour=et["jour"], periode=et["periode"], limite=1)
+        if not c:
+            c = agenda.creneaux_libres(mod, a_partir_du=debut, limite=1)
+        et["jour"] = None
+        et["jour_propose"] = c[0]["date"] if c else None
+        return bool(c)
+
     def _charger_creneaux(self):
         et = self.etat
         mod = pipe.cat[pipe.cat["exam_id"] == et["exam_id"]].iloc[0]["modalite"]
-        c = agenda.creneaux_libres(mod, jour=et["jour"], periode=et["periode"], limite=3)
-        if not c and (et["jour"] or et["periode"]):
-            c = agenda.creneaux_libres(mod, limite=3)
+        c = agenda.creneaux_libres(mod, jour=et["jour_propose"], periode=et["periode"], limite=5)
+        if not c and et["periode"]:
+            c = agenda.creneaux_libres(mod, jour=et["jour_propose"], limite=5)
         et["creneaux"] = c
         return bool(c)
 
     def _valider_examen(self, exam_id):
         et = self.etat
         et.update(exam_id=exam_id, exam_en_attente=None, manque=None, texte_exam="",
-                  etape="choix_creneau")
-        return self._charger_creneaux()
-
+                  etape="choix_jour")
+        return self._proposer_jour()
     # ---------- examen : le LLM propose, le gazetteer valide ----------
     def _detecter_examen(self, texte, data):
         et = self.etat
@@ -301,12 +325,15 @@ class Agent:
             return t["accueil"] if self.tours <= 1 else t["demande_examen"]
         if e == "confirmer_examen":
             return t["confirmer_examen"].format(examen=nom_examen(et["exam_en_attente"], L))
+        if e == "choix_jour":
+            return t["propose_jour"].format(jour=formater_jour(et["jour_propose"], L))
         if e == "choix_creneau":
-            liste = " ; ".join(f"{i + 1}. {agenda.formater_creneau(c, L)}"
-                               for i, c in enumerate(et["creneaux"]))
+            return t["propose_heures"].format(heures=formater_heures(et["creneaux"], L))
             return t["propose_creneaux"].format(liste=liste)
         if e == "collecte_nom":
             return t["demande_nom"]
+        if e == "choix_jour":
+            return bool(RE_OUI.search(texte) or RE_NON.search(texte) or parse_jour(texte))
         if e == "collecte_tel":
             return t["demande_tel"]
         if e == "recapitulatif":
@@ -376,7 +403,7 @@ class Agent:
         j = parse_jour(str(data.get("jour") or "") + " " + texte)
         p = data.get("periode") if data.get("periode") in ("matin", "apres_midi") else parse_periode(texte)
         refiltre = False
-        if et["etape"] in ("accueil", "confirmer_examen", "choix_creneau"):
+        if et["etape"] in ("accueil", "confirmer_examen", "choix_jour", "choix_creneau"):
             if j and j != et["jour"]:
                 et["jour"] = j
                 refiltre = True
@@ -385,7 +412,7 @@ class Agent:
                 refiltre = True
 
         avant = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
-                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"])
+                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"], et["jour_propose"])
         prefixe, directe = "", ""
 
         def traiter_statut(statut):
@@ -412,13 +439,28 @@ class Agent:
                 prefixe, directe = traiter_statut(self._detecter_examen(texte, data))
         elif e0 == "accueil":
             prefixe, directe = traiter_statut(self._detecter_examen(texte, data))
+        elif e0 == "choix_jour":
+            yn = oui_non(texte, data)
+            if j and j != et["jour_propose"]:
+                self._proposer_jour()
+            elif yn == "non":
+                self._proposer_jour(apres=True)
+            elif yn == "oui" or j:
+                self._charger_creneaux()
+                et["etape"] = "choix_creneau"
         elif e0 == "choix_creneau":
             c = devine_creneau(texte, et["creneaux"], data)
             if c:
                 et["creneau"] = c
                 et["etape"] = "collecte_nom"
-            elif refiltre and not self._charger_creneaux():
-                return escalader(t["aucun_creneau"], "aucun_creneau")
+            elif j and j != et["jour_propose"]:
+                et["etape"] = "choix_jour"
+                self._proposer_jour()
+            elif oui_non(texte, data) == "non":
+                et["etape"] = "choix_jour"
+                self._proposer_jour(apres=True)
+            elif refiltre:
+                self._charger_creneaux()
         elif e0 == "collecte_nom":
             nom = devine_nom(texte, data)
             if nom:
@@ -427,7 +469,6 @@ class Agent:
         elif e0 == "collecte_tel":
             tel = devine_tel(texte, data)
             if tel:
-                et["tel"] = tel
                 et["tel"] = tel
                 et["securite"] = ScriptSecurite(et["exam_id"], L)
                 et["etape"] = "securite" if et["securite"].a_des_questions() else "recapitulatif"
@@ -440,8 +481,8 @@ class Agent:
         elif e0 == "recapitulatif":
             yn = oui_non(texte, data)
             if yn == "oui":
-                # (ici, l'étape 11 de ton collègue insérera le script de sécurité avant examen)
-                num = agenda.reserver(et["creneau"]["id"], et["exam_id"], et["nom"], et["tel"])
+           
+                num = agenda.reserver(et["creneau"]["id"], et["exam_id"], et["nom"], et["tel"], )
                 if num:
                     et["etape"] = "termine"
                     et["rdv"] = num
@@ -459,12 +500,13 @@ class Agent:
                 if not self._charger_creneaux():
                     return escalader(t["aucun_creneau"], "aucun_creneau")
 
-        if et["etape"] == "choix_creneau" and not et["creneaux"]:
+        if ((et["etape"] == "choix_creneau" and not et["creneaux"])
+            or (et["etape"] == "choix_jour" and not et["jour_propose"])):
             return escalader(t["aucun_creneau"], "aucun_creneau")
 
         # garde-fou : si le patient ne progresse pas pendant 3 tours, on passe à un humain
         apres = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
-                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"])
+                 et["creneau"]["id"] if et["creneau"] else None,et["nom"], et["tel"], et["jour_propose"])
         if apres == avant and not refiltre:
             et["essais"] += 1
             if et["essais"] >= 3:
