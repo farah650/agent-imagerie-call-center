@@ -56,6 +56,8 @@ class Appel:
         temps = {}
 
         r = audio.transcrire(chemin_audio, langue=self.agent.etat["langue"], moteur=self.moteur_stt)
+        if self.tour_n == 1 and r["langue"] == "en" and len(r["texte"].split()) < 4:
+            r = audio.transcrire(chemin_audio, langue="fr", moteur=self.moteur_stt)
         temps["stt"] = r["secondes"]
         langue = self.agent.etat["langue"] or r["langue"] or "fr"
         texte, action = r["texte"], r["action"]

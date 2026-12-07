@@ -146,3 +146,18 @@ def formater_creneau(c, langue="fr"):
     h12 = h if 1 <= h <= 12 else abs(h - 12)
     return (f"{JOURS_EN[d.weekday()]}, {MOIS_EN[d.month - 1]} {d.day} at "
             f"{h12}:{m:02d} {'AM' if h < 12 else 'PM'}")
+def modalites():
+    """Liste des modalités présentes dans l'agenda (IRM, Scanner, ...)."""
+    con = _connexion()
+    res = [r[0] for r in con.execute("SELECT DISTINCT modalite FROM creneaux ORDER BY modalite")]
+    con.close()
+    return res
+
+
+def grille(modalite):
+    """Tous les créneaux d'une modalité : date, heure, statut (sans aucune donnée patient)."""
+    con = _connexion()
+    res = [dict(r) for r in con.execute(
+        "SELECT date, heure, statut FROM creneaux WHERE modalite=? ORDER BY date, heure", [modalite])]
+    con.close()
+    return res

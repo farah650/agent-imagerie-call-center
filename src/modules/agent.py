@@ -24,7 +24,7 @@ TXT = {
     "fr": {
         "accueil": "Bonjour, je suis l'assistant du centre d'imagerie. Quel examen souhaitez-vous réserver ?",
         "demande_examen": "Quel examen souhaitez-vous réserver ?",
-        "preciser_examen": "Pouvez-vous préciser l'examen souhaité, par exemple : IRM du genou gauche ?",
+        "preciser_examen": "Pouvez-vous préciser l'examen souhaité ?",
         "demande_cote": "De quel côté : gauche ou droite ?",
         "demande_injection": "Avec ou sans injection ?",
         "confirmer_examen": "Souhaitez-vous bien : {examen} ?",
@@ -46,7 +46,7 @@ TXT = {
     "en": {
         "accueil": "Hello, I am the virtual assistant of the imaging center. Which exam would you like to book?",
         "demande_examen": "Which exam would you like to book?",
-        "preciser_examen": "Could you specify the exam you need, for example: MRI of the left knee?",
+        "preciser_examen": "Could you specify the exam you need",
         "demande_cote": "Which side: left or right?",
         "demande_injection": "With or without injection?",
         "confirmer_examen": "Do you mean: {examen}?",
@@ -126,16 +126,27 @@ def oui_non(texte, data):
 
 
 def devine_creneau(texte, creneaux, data):
-    """Créneau choisi, lu dans la phrase du patient (jamais inventé par le LLM)."""
+    """Créneau choisi : l'heure dite d'abord (2:30 pm, 14h30, 2 30), sinon l'ordinal (le premier)."""
     if not creneaux:
         return None
     t = texte.lower()
-    m = re.search(r"\b(\d{1,2})\s*(?:h|:)\s*(\d{2})?", t)
+    pm = re.search(r"\bp\.?\s?m\b|après-midi|apres-midi|afternoon", t)
+    am = re.search(r"\ba\.?\s?m\b|\bmatin\b|morning", t)
+    m = (re.search(r"\b(\d{1,2})\s*(?::|h|\.|\s)\s*(\d{2})\b", t)
+         or re.search(r"\b(\d{1,2})\s*(?:h\b|p\.?\s?m\b|a\.?\s?m\b)", t))
     if m:
-        heure = f"{int(m.group(1)):02d}:{m.group(2) or '00'}"
+        h = int(m.group(1))
+        mn = int(m.group(2)) if m.re.groups >= 2 else 0
+        if pm and h < 12:
+            candidats = {h + 12}
+        elif am:
+            candidats = {0 if h == 12 else h}
+        else:
+            candidats = {h, h + 12} if h < 12 else {h}
         for c in creneaux:
-            if c["heure"] == heure:
+            if any(c["heure"] == f"{x:02d}:{mn:02d}" for x in candidats):
                 return c
+        return None          # heure dite mais indisponible : on ne devine pas un ordinal
     for numero, motif in ORDINAUX:
         if re.search(motif, t) and numero <= len(creneaux):
             return creneaux[numero - 1]
@@ -173,10 +184,32 @@ def devine_nom(texte, data):
     return None
 
 
+MOIS = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
+        "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11,
+        "décembre": 12, "decembre": 12, "january": 1, "february": 2, "march": 3, "april": 4,
+        "may": 5, "june": 6, "july": 7, "august": 8, "september": 9, "october": 10,
+        "november": 11, "december": 12}
+
+
 def parse_jour(texte):
     t = texte.lower()
     if re.search(r"\bdemain\b|\btomorrow\b", t):
         return (date.today() + timedelta(days=1)).isoformat()
+    mois = "|".join(MOIS)
+    m = re.search(rf"\b(\d{{1,2}})(?:st|nd|rd|th|er)?\s*(?:of\s+)?({mois})\b", t)
+    if m:
+        jour, nom_mois = int(m.group(1)), m.group(2)
+    else:
+        m = re.search(rf"\b({mois})\s+(\d{{1,2}})(?:st|nd|rd|th)?\b", t)
+        jour, nom_mois = (int(m.group(2)), m.group(1)) if m else (None, None)
+    if jour:
+        try:
+            d = date(date.today().year, MOIS[nom_mois], jour)
+            if d < date.today():
+                d = date(d.year + 1, d.month, d.day)
+            return d.isoformat()
+        except ValueError:
+            pass
     for nom, idx in JOURS.items():
         if re.search(rf"\b{nom}\b", t):
             return agenda.prochaine_date(idx)
@@ -400,7 +433,7 @@ class Agent:
                 return escalader(t["info_inconnue"], "info_inconnue")
 
         # 3. jour et période souhaités
-        j = parse_jour(str(data.get("jour") or "") + " " + texte)
+        j = parse_jour(texte)
         p = data.get("periode") if data.get("periode") in ("matin", "apres_midi") else parse_periode(texte)
         refiltre = False
         if et["etape"] in ("accueil", "confirmer_examen", "choix_jour", "choix_creneau"):
