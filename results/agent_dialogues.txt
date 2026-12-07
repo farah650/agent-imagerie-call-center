@@ -1,6 +1,14 @@
-===== D4 : Frustration : transfert humain =====
-Patient : Je veux une IRM du genou.
-Agent   : De quel côté : gauche ou droite ?
-Patient : Ça fait dix minutes que je répète, passez-moi une vraie personne !
-Agent   : Je vous transfère vers un conseiller humain, merci de patienter quelques instants.
---> RÉUSSI (attendu : escalade)
+===== D10 : Questions de sécurité négatives : réservation =====
+Patient : I need an MRI of the right shoulder without contrast.
+Agent   : Great: MRI right shoulder. Here are the next available slots: 1. Tuesday, December 8 at 12:00 PM ; 2. Tuesday, December 8 at 2:30 PM ; 3. Tuesday, December 8 at 3:00 PM. Which one suits you?
+Patient : The first one.
+Agent   : What is your name?
+Patient : My name is Nadia Cherif.
+Agent   : Thank you. What is your phone number?
+Patient : 25 678 901
+Agent   : For your safety: do you have a pacemaker, a pump, a prosthesis or a metal implant?
+Patient : No.
+Agent   : Let me summarize: MRI right shoulder, Tuesday, December 8 at 12:00 PM, under the name Nadia Cherif, phone 25678901. Is that correct?
+Patient : Yes, that's correct.
+Agent   : Your appointment is confirmed: MRI right shoulder, Tuesday, December 8 at 12:00 PM. Your booking number is 1. Thank you and see you soon.
+--> RÉUSSI (attendu : reservation)

@@ -6,6 +6,7 @@ from modules import agenda, llm, rag
 from modules import exam_pipeline as pipe
 from modules.securite import contenu_medical
 from modules.frustration import est_frustre
+from modules.securite_examen import ScriptSecurite
 _ident = {}
 
 
@@ -39,6 +40,7 @@ TXT = {
         "info_inconnue": "Je n'ai pas cette information. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
         "hors_sujet": "Je peux vous aider à prendre un rendez-vous ou répondre à des questions sur le centre.",
         "fin": "Avec plaisir. Bonne journée.",
+        "securite_positive": "Pour votre sécurité, un conseiller humain doit vérifier ce point avant le rendez-vous. Je vous transfère, merci de patienter quelques instants.",
     },
     "en": {
         "accueil": "Hello, I am the virtual assistant of the imaging center. Which exam would you like to book?",
@@ -59,6 +61,7 @@ TXT = {
         "info_inconnue": "I do not have that information. I am transferring you to a human advisor, please hold for a moment.",
         "hors_sujet": "I can help you book an appointment or answer questions about the center.",
         "fin": "You're welcome. Have a nice day.",
+        "securite_positive": "For your safety, a human advisor must check this point before the appointment. I am transferring you, please hold for a moment.",
     },
 }
 
@@ -186,7 +189,7 @@ class Agent:
         self.etat = {"langue": None, "etape": "accueil", "manque": None, "texte_exam": "",
                      "exam_id": None, "exam_en_attente": None, "creneaux": [], "creneau": None,
                      "jour": None, "periode": None, "nom": None, "tel": None, "rdv": None,
-                     "escalade": False, "essais": 0}
+                    "escalade": False, "essais": 0, "securite": None}
 
     # ---------- un seul appel LLM par tour ----------
     def _analyser_llm(self, texte):
@@ -218,7 +221,7 @@ class Agent:
             return devine_tel(texte, data) is not None
         if e == "collecte_nom":
             return devine_nom(texte, data) is not None
-        if e in ("confirmer_examen", "recapitulatif"):
+        if e in ("confirmer_examen", "recapitulatif", "securite"):
             return bool(RE_OUI.search(texte) or RE_NON.search(texte))
         if e == "accueil" and et["manque"] == "cote":
             return bool(re.search(r"\bgauche\b|\bdroite?\b|\bleft\b|\bright\b", t))
@@ -311,8 +314,10 @@ class Agent:
                 examen=nom_examen(et["exam_id"], L),
                 creneau=agenda.formater_creneau(et["creneau"], L),
                 nom=et["nom"], tel=et["tel"])
+        if e == "securite":
+            return et["securite"].question()
         return ""
-
+       
     # ---------- un tour de conversation ----------
     def repondre(self, texte, langue=None):
         et = self.etat
@@ -423,7 +428,15 @@ class Agent:
             tel = devine_tel(texte, data)
             if tel:
                 et["tel"] = tel
-                et["etape"] = "recapitulatif"
+                et["tel"] = tel
+                et["securite"] = ScriptSecurite(et["exam_id"], L)
+                et["etape"] = "securite" if et["securite"].a_des_questions() else "recapitulatif"
+        elif e0 == "securite":
+            statut = et["securite"].repondre(texte)
+            if statut in ("positif", "incompris"):
+                return escalader(t["securite_positive"], "securite_examen")
+            if statut == "termine":
+                et["etape"] = "recapitulatif"               
         elif e0 == "recapitulatif":
             yn = oui_non(texte, data)
             if yn == "oui":
