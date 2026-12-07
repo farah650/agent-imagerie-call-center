@@ -7,6 +7,7 @@ from modules import exam_pipeline as pipe
 from modules.securite import contenu_medical
 from modules.frustration import est_frustre
 from modules.securite_examen import ScriptSecurite
+import random
 _ident = {}
 
 
@@ -23,50 +24,75 @@ def detecter_langue(texte):
 TXT = {
     "fr": {
         "accueil": "Bonjour, je suis l'assistant du centre d'imagerie. Quel examen souhaitez-vous réserver ?",
-        "demande_examen": "Quel examen souhaitez-vous réserver ?",
-        "preciser_examen": "Pouvez-vous préciser l'examen souhaité ?",
-        "demande_cote": "De quel côté : gauche ou droite ?",
-        "demande_injection": "Avec ou sans injection ?",
+        "demande_examen": ["Quel examen souhaitez-vous réserver ?", "Pour quel examen souhaitez-vous un rendez-vous ?", "Dites-moi quel examen vous souhaitez passer."],
+        "preciser_examen": ["Pouvez-vous préciser l'examen souhaité ?", "Quel type d'examen vous faut-il : IRM, scanner, échographie ou radiographie ?", "Je n'ai pas bien saisi l'examen. De quoi avez-vous besoin ?"],
+        "preciser_partie": ["Pour quelle partie du corps souhaitez-vous {modalite} ?", "{modalite} de quelle partie du corps ?"],
+        "demande_cote": ["De quel côté : gauche ou droite ?", "C'est pour le côté gauche ou le côté droit ?", "Gauche ou droite ?"],
+        "demande_injection": ["Avec ou sans injection ?", "L'examen est-il prévu avec ou sans injection ?", "Souhaitez-vous l'examen avec injection de produit, ou sans ?"],
         "confirmer_examen": "Souhaitez-vous bien : {examen} ?",
-        "exam_ok": "Très bien : {examen}.",
-        "propose_jour": "Le premier jour disponible est {jour}. Cela vous convient ?",
-        "propose_heures": "Ce jour-là, j'ai {heures}. Quelle heure vous convient ?",
-        "demande_nom": "Quel est votre nom ?",
-        "demande_tel": "Merci. Quel est votre numéro de téléphone ?",
-        "recapitulatif": "Je récapitule : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. Est-ce correct ?",
+        "exam_ok": ["Très bien : {examen}.", "C'est noté : {examen}.", "D'accord, {examen}."],
+        "propose_jour": ["Le premier jour disponible est {jour}. Cela vous convient ?", "Je peux vous proposer {jour}. Est-ce que ça vous va ?", "Le prochain jour libre est {jour}. Ce jour vous convient-il ?"],
+        "propose_heures": ["Ce jour-là, j'ai {heures}. Quelle heure vous convient ?", "Il reste {heures}. Laquelle préférez-vous ?", "Voici les horaires libres : {heures}. Lequel choisissez-vous ?"],
+        "demande_nom": ["Quel est votre nom ?", "À quel nom dois-je faire la réservation ?", "Pouvez-vous me donner votre nom, s'il vous plaît ?"],
+        "demande_tel": ["Merci. Quel est votre numéro de téléphone ?", "Parfait. Pouvez-vous me donner votre numéro de téléphone ?", "Merci. Quel numéro de téléphone puis-je noter ?"],
+        "recapitulatif": ["Je récapitule : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. Est-ce correct ?", "Donc : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. C'est bien cela ?", "Pour vérifier : {examen}, {creneau}, {nom}, téléphone {tel}. Je confirme ?"],
         "confirme": "Votre rendez-vous est confirmé : {examen}, {creneau}. Votre numéro de réservation est {num}. Merci et à bientôt.",
-        "creneau_pris": "Désolé, ce créneau vient d'être pris.",
+        "creneau_pris": ["Désolé, ce créneau vient d'être pris.", "Je suis désolé, quelqu'un vient de réserver ce créneau."],
         "aucun_creneau": "Je n'ai pas de créneau disponible pour cet examen. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
         "escalade": "Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
         "info_inconnue": "Je n'ai pas cette information. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
-        "hors_sujet": "Je peux vous aider à prendre un rendez-vous ou répondre à des questions sur le centre.",
+        "hors_sujet": ["Je peux vous aider à prendre un rendez-vous ou répondre à des questions sur le centre.", "Je peux réserver un examen ou renseigner sur le centre. Que souhaitez-vous ?"],
         "fin": "Avec plaisir. Bonne journée.",
         "securite_positive": "Pour votre sécurité, un conseiller humain doit vérifier ce point avant le rendez-vous. Je vous transfère, merci de patienter quelques instants.",
+        "aide_accueil": ["Je n'ai pas bien compris l'examen. Précisez le type d'examen et la partie du corps.", "Excusez-moi, je n'ai pas saisi. Quel examen et pour quelle partie du corps ?"],
+        "aide_confirmer_examen": ["Je n'ai pas compris. Répondez simplement par oui ou par non.", "Excusez-moi, est-ce un oui ou un non ?"],
+        "aide_choix_jour": ["Je n'ai pas compris. Dites oui pour ce jour, non pour le jour suivant, ou citez un autre jour.", "Pardon. Ce jour vous convient-il ? Sinon, proposez-moi un autre jour."],
+        "aide_choix_creneau": ["Je n'ai pas trouvé cette heure. Choisissez une heure de la liste, ou dites un autre jour.", "Cette heure n'est pas disponible. Pouvez-vous en choisir une dans la liste ?"],
+        "aide_collecte_nom": ["Je n'ai pas bien saisi votre nom. Pouvez-vous le répéter ?", "Excusez-moi, pouvez-vous redire votre nom ?"],
+        "aide_collecte_tel": ["J'ai compris {n} chiffres, il m'en faut 8. Redites votre numéro lentement, par groupes de deux chiffres.", "Il me manque des chiffres : j'en ai entendu {n} sur 8. Pouvez-vous répéter le numéro, doucement ?"],
+        "aide_securite": ["Je n'ai pas compris. Répondez par oui ou par non.", "Excusez-moi, c'est un oui ou un non ?"],
+        "aide_recapitulatif": ["Je n'ai pas compris. Dites oui pour confirmer, ou non pour changer le créneau.", "Pardon. Confirmez-vous ce rendez-vous : oui ou non ?"],
     },
     "en": {
         "accueil": "Hello, I am the virtual assistant of the imaging center. Which exam would you like to book?",
-        "demande_examen": "Which exam would you like to book?",
-        "preciser_examen": "Could you specify the exam you need",
-        "demande_cote": "Which side: left or right?",
-        "demande_injection": "With or without injection?",
+        "demande_examen": ["Which exam would you like to book?", "What exam do you need an appointment for?", "Tell me which exam you would like."],
+        "preciser_examen": ["Could you specify the exam you need?", "Which type of exam: MRI, CT scan, ultrasound or X-ray?", "I did not catch the exam. What do you need?"],
+        "preciser_partie": ["Which part of the body is the {modalite} for?", "{modalite}: for which part of the body?"],
+        "demande_cote": ["Which side: left or right?", "Is it for the left or the right side?", "Left or right?"],
+        "demande_injection": ["With or without injection?", "Is the exam planned with or without injection?", "Would you like it with a contrast injection, or without?"],
         "confirmer_examen": "Do you mean: {examen}?",
-        "exam_ok": "Great: {examen}.",
-        "propose_jour": "The first available day is {jour}. Does that work for you?",
-        "propose_heures": "On that day I have {heures}. Which time suits you?",
-        "demande_nom": "What is your name?",
-        "demande_tel": "Thank you. What is your phone number?",
-        "recapitulatif": "Let me summarize: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that correct?",
+        "exam_ok": ["Great: {examen}.", "Noted: {examen}.", "All right, {examen}."],
+        "propose_jour": ["The first available day is {jour}. Does that work for you?", "I can offer you {jour}. Does that suit you?", "The next free day is {jour}. Is that fine?"],
+        "propose_heures": ["On that day I have {heures}. Which time suits you?", "The free times are {heures}. Which one would you like?", "I have {heures} available. Which do you prefer?"],
+        "demande_nom": ["What is your name?", "Under what name should I book?", "Could you give me your name, please?"],
+        "demande_tel": ["Thank you. What is your phone number?", "Perfect. Could you give me your phone number?", "Thanks. Which phone number can I note?"],
+        "recapitulatif": ["Let me summarize: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that correct?", "So: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that right?", "To check: {examen}, {creneau}, {nom}, phone {tel}. Shall I confirm?"],
         "confirme": "Your appointment is confirmed: {examen}, {creneau}. Your booking number is {num}. Thank you and see you soon.",
-        "creneau_pris": "Sorry, that slot has just been taken.",
+        "creneau_pris": ["Sorry, that slot has just been taken.", "I am sorry, someone just booked that slot."],
         "aucun_creneau": "I have no available slot for this exam. I am transferring you to a human advisor, please hold for a moment.",
         "escalade": "I am transferring you to a human advisor, please hold for a moment.",
         "info_inconnue": "I do not have that information. I am transferring you to a human advisor, please hold for a moment.",
-        "hors_sujet": "I can help you book an appointment or answer questions about the center.",
+        "hors_sujet": ["I can help you book an appointment or answer questions about the center.", "I can book an exam or give information about the center. What would you like?"],
         "fin": "You're welcome. Have a nice day.",
         "securite_positive": "For your safety, a human advisor must check this point before the appointment. I am transferring you, please hold for a moment.",
+        "aide_accueil": ["I did not understand the exam. Please give the type of exam and the body part.", "Sorry, I did not catch that. Which exam, and for which body part?"],
+        "aide_confirmer_examen": ["I did not understand. Please simply answer yes or no.", "Sorry, is that a yes or a no?"],
+        "aide_choix_jour": ["I did not understand. Say yes for this day, no for the next day, or name another day.", "Sorry. Does this day suit you? If not, suggest another day."],
+        "aide_choix_creneau": ["I could not find that time. Please pick a time from the list, or say another day.", "That time is not available. Could you pick one from the list?"],
+        "aide_collecte_nom": ["I did not catch your name. Could you repeat it?", "Sorry, could you say your name again?"],
+        "aide_collecte_tel": ["I understood {n} digits, I need 8. Please repeat your number slowly, in groups of two digits.", "I am missing some digits: I heard {n} out of 8. Could you repeat the number, slowly?"],
+        "aide_securite": ["I did not understand. Please answer yes or no.", "Sorry, is that a yes or a no?"],
+        "aide_recapitulatif": ["I did not understand. Say yes to confirm, or no to change the slot.", "Sorry. Do you confirm this appointment: yes or no?"],
     },
 }
+class Phrases(dict):
+    """Phrases de l'agent : si la valeur est une liste, une variante est tirée au hasard."""
+    def __getitem__(self, cle):
+        v = super().__getitem__(cle)
+        return random.choice(v) if isinstance(v, list) else v
 
+    def get(self, cle, defaut=""):
+        return self[cle] if cle in self else defaut
 PROMPT = """Tu es l'assistant d'un centre d'imagerie médicale. Analyse le DERNIER message du patient (en français ou en anglais). Ne donne jamais d'avis médical.
 Étape de la conversation : {etape}
 Créneaux proposés : {creneaux}
@@ -75,13 +101,13 @@ Message du patient : « {texte} »
 Réponds uniquement avec un objet JSON contenant exactement ces clés :
 "intention" : "rdv" (veut un rendez-vous ou répond à une question de l'étape), "info" (question sur le centre : horaires, adresse, parking, documents, assurance, paiement, résultats, accessibilité, présence du médecin, examens disponibles), "oui", "non", "humain" (demande un conseiller humain), "medical" (question de santé ou de symptômes) ou "autre"
 "examen" : l'examen cité par le patient, recopié tel quel, sinon null
-"jour" : jour souhaité (lundi, mardi, demain, ...), sinon null
 "periode" : "matin" ou "apres_midi", sinon null
-"creneau" : numéro (1, 2 ou 3) du créneau choisi, sinon null
 "nom" : nom donné par le patient, sinon null
-"telephone" : numéro donné par le patient, sinon null
-"sentiment" : "neutre", "content" ou "frustre" (patient irrité contre le système)
-"reponse" : une phrase courte et polie dans la langue du patient"""
+"telephone" : numéro donné par le patient, sinon null"""
+PROMPT_NATUREL = """Tu es l'assistant vocal d'un centre d'imagerie médicale, au téléphone. Réécris le message ci-dessous avec tes propres mots, de façon naturelle, chaleureuse et courte (1 à 2 phrases), en {langue}.
+Règles : garde exactement le même sens, la même question et les mêmes informations (jours, dates, heures, chiffres, noms), recopiés tels quels. N'ajoute aucune information et aucun avis médical. Réponds uniquement avec la phrase, sans guillemets.
+Dernier message du patient : « {texte} »
+Message à réécrire : « {reference} »"""
 
 RE_SALUT = re.compile(r"^(bonjour|salut|bonsoir|hello|hi|hey|good (morning|afternoon|evening))\b", re.I)
 RE_HUMAIN = re.compile(r"vraie personne|conseiller|humain|real person|human|operator|opérateur", re.I)
@@ -223,10 +249,17 @@ def parse_periode(texte):
     if re.search(r"\bmatin\b|morning", t):
         return "matin"
     return None
-
+def verifier_faits(reference, texte):
+    """Accepte la phrase du LLM seulement si elle garde chiffres, jours, mois et question."""
+    r, t = reference.lower(), texte.lower()
+    nombres = all(n in t for n in re.findall(r"\d+", r))
+    mots = all(m in t for m in list(JOURS) + list(MOIS) if re.search(rf"\b{m}\b", r))
+    question = "?" in t or "?" not in reference
+    return nombres and mots and question and 0 < len(texte) < 300
 
 class Agent:
-    def __init__(self, backend="ollama:qwen2.5:3b"):
+    def __init__(self, backend="ollama:qwen2.5:3b", naturel=True):
+        self.naturel = naturel
         agenda.initialiser()
         self.backend = backend
         self.tours = 0
@@ -345,7 +378,7 @@ class Agent:
     def _question(self):
         et = self.etat
         L = et["langue"]
-        t = TXT[L]
+        t = Phrases(TXT[L])
         e = et["etape"]
         if e == "accueil":
             m = et["manque"]
@@ -377,7 +410,16 @@ class Agent:
         if e == "securite":
             return et["securite"].question()
         return ""
-       
+    def _dire(self, message, texte_patient):
+        """Fait reformuler le message par le LLM ; repli sur la phrase de référence si les faits changent."""
+        et = self.etat
+        libres = ("accueil", "confirmer_examen", "choix_jour", "choix_creneau", "collecte_nom", "collecte_tel")
+        if not self.naturel or et["etape"] not in libres or not message:
+            return message
+        prompt = PROMPT_NATUREL.format(langue="français" if et["langue"] == "fr" else "anglais",
+                                       texte=texte_patient, reference=message)
+        phrase = (llm.appeler_llm(prompt, self.backend, max_tokens=120) or "").strip().strip('"«» ')
+        return phrase if verifier_faits(message, phrase) else message
     # ---------- un tour de conversation ----------
     def repondre(self, texte, langue=None):
         et = self.etat
@@ -385,7 +427,7 @@ class Agent:
         if et["langue"] is None:
             et["langue"] = langue or detecter_langue(texte)
         L = et["langue"]
-        t = TXT[L]
+        t = Phrases(TXT[L])
 
         data = self._analyser_llm(texte)
         json_valide = data is not None
@@ -547,4 +589,11 @@ class Agent:
         else:
             et["essais"] = 0
 
-        return sortie(directe or (prefixe + self._question()))
+                # l'agent ne progresse pas : expliquer ce qui n'a pas été compris, puis reposer la question
+        if et["essais"] >= 1 and not directe:
+            aide = t.get("aide_" + et["etape"], "")
+            if aide:
+                n = len(re.sub(r"\D", "", texte))
+                return sortie(self._dire(aide.format(n=n) + " " + self._question(), texte), "aide")
+
+        return sortie(self._dire(directe or (prefixe + self._question()), texte))
