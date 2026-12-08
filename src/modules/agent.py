@@ -1,16 +1,19 @@
 import json
 import re
 from datetime import date, timedelta
-
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as DelaiDepasse
 from modules import agenda, llm, rag
 from modules import exam_pipeline as pipe
 from modules.securite import contenu_medical
 from modules.frustration import est_frustre
 from modules.securite_examen import ScriptSecurite
 import random
+import time 
 _ident = {}
-
-
+CHAINE = [ "gemini:gemini-3.1-flash-lite", "ollama:qwen2.5:3b"]
+PAUSE_PANNE = 10   # un modèle en échec est ignoré 
+_pool = ThreadPoolExecutor(max_workers=4)
+DELAIS = {"gemini": 11, "ollama": 25}      # secondes d'attente maximum par modèle
 def detecter_langue(texte):
     """Langue du premier message (fr ou en). Le pipeline final utilise XLM-RoBERTa (étape 4)."""
     if "i" not in _ident:
@@ -33,10 +36,12 @@ TXT = {
         "exam_ok": ["Très bien : {examen}.", "C'est noté : {examen}.", "D'accord, {examen}."],
         "propose_jour": ["Le premier jour disponible est {jour}. Cela vous convient ?", "Je peux vous proposer {jour}. Est-ce que ça vous va ?", "Le prochain jour libre est {jour}. Ce jour vous convient-il ?"],
         "propose_heures": ["Ce jour-là, j'ai {heures}. Quelle heure vous convient ?", "Il reste {heures}. Laquelle préférez-vous ?", "Voici les horaires libres : {heures}. Lequel choisissez-vous ?"],
+        "jour_dispo": "Oui, {jour} est disponible.",
+        "jour_indispo": "Désolé, je n'ai plus de disponibilité ce jour-là.",
         "demande_nom": ["Quel est votre nom ?", "À quel nom dois-je faire la réservation ?", "Pouvez-vous me donner votre nom, s'il vous plaît ?"],
         "demande_tel": ["Merci. Quel est votre numéro de téléphone ?", "Parfait. Pouvez-vous me donner votre numéro de téléphone ?", "Merci. Quel numéro de téléphone puis-je noter ?"],
         "recapitulatif": ["Je récapitule : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. Est-ce correct ?", "Donc : {examen}, {creneau}, au nom de {nom}, téléphone {tel}. C'est bien cela ?", "Pour vérifier : {examen}, {creneau}, {nom}, téléphone {tel}. Je confirme ?"],
-        "confirme": "Votre rendez-vous est confirmé : {examen}, {creneau}. Votre numéro de réservation est {num}. Merci et à bientôt.",
+        "confirme": "C'est confirmé. Votre numéro de réservation est {num}... Merci et à bientôt.",
         "creneau_pris": ["Désolé, ce créneau vient d'être pris.", "Je suis désolé, quelqu'un vient de réserver ce créneau."],
         "aucun_creneau": "Je n'ai pas de créneau disponible pour cet examen. Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
         "escalade": "Je vous transfère vers un conseiller humain, merci de patienter quelques instants.",
@@ -64,10 +69,12 @@ TXT = {
         "exam_ok": ["Great: {examen}.", "Noted: {examen}.", "All right, {examen}."],
         "propose_jour": ["The first available day is {jour}. Does that work for you?", "I can offer you {jour}. Does that suit you?", "The next free day is {jour}. Is that fine?"],
         "propose_heures": ["On that day I have {heures}. Which time suits you?", "The free times are {heures}. Which one would you like?", "I have {heures} available. Which do you prefer?"],
+        "jour_dispo": "Yes, {jour} is available.",
+        "jour_indispo": "Sorry, I have no availability on that day.",
         "demande_nom": ["What is your name?", "Under what name should I book?", "Could you give me your name, please?"],
         "demande_tel": ["Thank you. What is your phone number?", "Perfect. Could you give me your phone number?", "Thanks. Which phone number can I note?"],
         "recapitulatif": ["Let me summarize: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that correct?", "So: {examen}, {creneau}, under the name {nom}, phone {tel}. Is that right?", "To check: {examen}, {creneau}, {nom}, phone {tel}. Shall I confirm?"],
-        "confirme": "Your appointment is confirmed: {examen}, {creneau}. Your booking number is {num}. Thank you and see you soon.",
+        "confirme": "Confirmed. Your booking number is {num}... Thank you and see you soon.",
         "creneau_pris": ["Sorry, that slot has just been taken.", "I am sorry, someone just booked that slot."],
         "aucun_creneau": "I have no available slot for this exam. I am transferring you to a human advisor, please hold for a moment.",
         "escalade": "I am transferring you to a human advisor, please hold for a moment.",
@@ -103,9 +110,10 @@ Réponds uniquement avec un objet JSON contenant exactement ces clés :
 "examen" : l'examen cité par le patient, recopié tel quel, sinon null
 "periode" : "matin" ou "apres_midi", sinon null
 "nom" : nom donné par le patient, sinon null
-"telephone" : numéro donné par le patient, sinon null"""
+"telephone" : numéro donné par le patient, sinon null
+"question_patient" : true si le patient pose une question ou demande une précision au lieu de répondre à la question de l'étape, sinon false"""
 PROMPT_NATUREL = """Tu es l'assistant vocal d'un centre d'imagerie médicale, au téléphone. Réécris le message ci-dessous avec tes propres mots, de façon naturelle, chaleureuse et courte (1 à 2 phrases), en {langue}.
-Règles : garde exactement le même sens, la même question et les mêmes informations (jours, dates, heures, chiffres, noms), recopiés tels quels. N'ajoute aucune information et aucun avis médical. Réponds uniquement avec la phrase, sans guillemets.
+Règles : garde exactement le même sens, la même question et les mêmes informations (jours, dates, heures, chiffres, noms), recopiés tels quels. N'ajoute aucune information et aucun avis médical. Réponds uniquement avec un objet JSON : {{"reponse": "ta phrase"}}
 Dernier message du patient : « {texte} »
 Message à réécrire : « {reference} »"""
 
@@ -130,7 +138,22 @@ JOURS = {"lundi": 0, "mardi": 1, "mercredi": 2, "jeudi": 3, "vendredi": 4, "same
 def nom_examen(exam_id, langue):
     ligne = pipe.cat[pipe.cat["exam_id"] == exam_id].iloc[0]
     return ligne["nom_fr"] if langue == "fr" else ligne["nom_en"]
+MODALITES = [
+    (r"scanner|\bct\b", "un scanner", "a CT scan"),
+    (r"\birm\b|\bmri\b", "une IRM", "an MRI"),
+    (r"échograph|echograph|ultrason|ultrasound", "une échographie", "an ultrasound"),
+    (r"radiograph|x-?ray|\bradio\b", "une radiographie", "an X-ray"),
+    (r"mammo", "une mammographie", "a mammogram"),
+    (r"densito|bone density", "une densitométrie", "a bone density scan"),
+]
 
+
+def modalite_citee(texte, langue):
+    """Type d'examen cité par le patient (None s'il n'en a cité aucun)."""
+    for motif, fr, en in MODALITES:
+        if re.search(motif, texte.lower()):
+            return fr if langue == "fr" else en
+    return None
 def formater_jour(iso, langue):
     """'mardi 1 décembre' / 'Tuesday, December 1' (jour seul)."""
     c = {"date": iso, "heure": "00:00"}
@@ -256,12 +279,28 @@ def verifier_faits(reference, texte):
     mots = all(m in t for m in list(JOURS) + list(MOIS) if re.search(rf"\b{m}\b", r))
     question = "?" in t or "?" not in reference
     return nombres and mots and question and 0 < len(texte) < 300
-
+def extraire_phrase(brut):
+    """Le LLM peut répondre en JSON {"reponse": "..."} : on garde seulement la phrase."""
+    brut = (brut or "").strip()
+    m = re.search(r"\{.*\}", brut, re.S)
+    if m:
+        try:
+            d = json.loads(m.group(0))
+            if isinstance(d, dict):
+                valeurs = [v for v in d.values() if isinstance(v, str)]
+                brut = d["reponse"] if isinstance(d.get("reponse"), str) else (valeurs[0] if valeurs else "")
+        except Exception:
+            pass
+    return brut.strip().strip('"«» ')
 class Agent:
-    def __init__(self, backend="ollama:qwen2.5:3b", naturel=True):
+    def __init__(self, backend="gemini:gemini-3.1-flash-lite", naturel=True, repli=True):
+        self.historique = []
         self.naturel = naturel
         agenda.initialiser()
         self.backend = backend
+        self.chaine = CHAINE[CHAINE.index(backend):] if repli and backend in CHAINE else [backend]
+        self.panne = {}
+        self.backend_actif = None
         self.tours = 0
         self.json_invalides = 0
         self.etat = {"langue": None, "etape": "accueil", "manque": None, "texte_exam": "",
@@ -270,7 +309,33 @@ class Agent:
                      "escalade": False, "essais": 0, "securite": None, "jour_propose": None}
 
     # ---------- un seul appel LLM par tour ----------
+    def _appeler(self, prompt, max_tokens, gemini_seulement=False):
+        """Un essai par modèle, avec délai maximum ; passe au suivant en cas d'échec."""
+        for b in self.chaine:
+            if gemini_seulement and not b.startswith("gemini"):
+                continue
+            if self.panne.get(b, 0) > time.time():
+                continue
+            delai = DELAIS[b.split(":")[0]]
+            t0 = time.perf_counter()
+            try:
+                rep = _pool.submit(llm.appeler_llm, prompt, b, max_tokens=max_tokens).result(timeout=delai)
+            except DelaiDepasse:
+                rep = None
+                print(f"   {b} : délai dépassé ({delai} s)")
+            except Exception as e:
+                rep = None
+                print(f"   {b} : erreur {e}")
+            print(f"   LLM {b} : {time.perf_counter() - t0:.1f} s")
+            if rep:
+                self.backend_actif = b
+                return rep
+            self.panne[b] = time.time() + PAUSE_PANNE
+            print(f"   {b} ne répond pas : passage au modèle suivant")
+        return None
+
     def _analyser_llm(self, texte):
+        """Un appel LLM pour comprendre le message du patient (retourne un dict JSON, ou None)."""
         et = self.etat
         if et["etape"] == "choix_creneau" and et["creneaux"]:
             creneaux = " ; ".join(f"{i + 1}. {agenda.formater_creneau(c, et['langue'])}"
@@ -278,7 +343,7 @@ class Agent:
         else:
             creneaux = "aucun"
         prompt = PROMPT.format(etape=et["etape"], creneaux=creneaux, texte=texte)
-        brut = llm.appeler_llm(prompt, self.backend, max_tokens=220)
+        brut = self._appeler(prompt, 220)
         m = re.search(r"\{.*\}", brut or "", re.S)
         if not m:
             return None
@@ -287,7 +352,6 @@ class Agent:
         except Exception:
             return None
         return d if isinstance(d, dict) else None
-
     # ---------- le message répond-il à la question posée ? ----------
     def _structuree(self, texte, data):
         et = self.etat
@@ -345,6 +409,9 @@ class Agent:
                 ajout = " avec injection"
             else:
                 ajout = " sans injection"
+        nouvelle, ancienne = modalite_citee(texte, "fr"), modalite_citee(et["texte_exam"], "fr")
+        if nouvelle and ancienne and nouvelle != ancienne:
+            et["texte_exam"] = ""      # le patient change d'examen : on repart de zéro
         base = (et["texte_exam"] + " " + texte + ajout).strip()
         resultats = [pipe.analyser(base)]
         examen_llm = data.get("examen")
@@ -387,7 +454,8 @@ class Agent:
             if m == "injection":
                 return t["demande_injection"]
             if m == "exam":
-                return t["preciser_examen"]
+                mod = modalite_citee(et["texte_exam"], L)
+                return t["preciser_partie"].format(modalite=mod) if mod else t["preciser_examen"]
             return t["accueil"] if self.tours <= 1 else t["demande_examen"]
         if e == "confirmer_examen":
             return t["confirmer_examen"].format(examen=nom_examen(et["exam_en_attente"], L))
@@ -410,16 +478,19 @@ class Agent:
         if e == "securite":
             return et["securite"].question()
         return ""
-    def _dire(self, message, texte_patient):
-        """Fait reformuler le message par le LLM ; repli sur la phrase de référence si les faits changent."""
+    def _dire(self, message, texte_patient, repli=None):
+        """Le LLM formule la phrase ; repli sur la phrase fixe si les faits ne sont pas respectés."""
         et = self.etat
-        libres = ("accueil", "confirmer_examen", "choix_jour", "choix_creneau", "collecte_nom", "collecte_tel")
+        fixe = repli or message
+        libres = ("accueil", "confirmer_examen", "choix_jour", "choix_creneau",
+                  "collecte_nom", "collecte_tel", "recapitulatif")
         if not self.naturel or et["etape"] not in libres or not message:
-            return message
+            return fixe
+        hist = "\n".join(f"Patient : {p}\nAssistant : {a}" for p, a in self.historique[-4:]) or "(début de l'appel)"
         prompt = PROMPT_NATUREL.format(langue="français" if et["langue"] == "fr" else "anglais",
-                                       texte=texte_patient, reference=message)
-        phrase = (llm.appeler_llm(prompt, self.backend, max_tokens=120) or "").strip().strip('"«» ')
-        return phrase if verifier_faits(message, phrase) else message
+                                       historique=hist, texte=texte_patient, reference=message)
+        phrase = extraire_phrase(self._appeler(prompt, 140, gemini_seulement=True))
+        return phrase if verifier_faits(fixe, phrase) else fixe
     # ---------- un tour de conversation ----------
     def repondre(self, texte, langue=None):
         et = self.etat
@@ -429,7 +500,9 @@ class Agent:
         L = et["langue"]
         t = Phrases(TXT[L])
 
-        data = self._analyser_llm(texte)
+        rapide = (et["etape"] in ("choix_jour", "choix_creneau", "collecte_tel", "securite", "recapitulatif")
+                  and self._structuree(texte, {}))
+        data = {} if rapide else self._analyser_llm(texte)
         json_valide = data is not None
         if not json_valide:
             self.json_invalides += 1
@@ -438,6 +511,7 @@ class Agent:
         sentiment = str(data.get("sentiment") or "neutre").lower()
 
         def sortie(reponse, motif=""):
+            self.historique.append((texte, reponse))
             return {"reponse": reponse, "etape": et["etape"], "escalade": et["escalade"],
                     "motif": motif, "intention": intention, "sentiment": sentiment,
                     "json_valide": json_valide, "exam_id": et["exam_id"],
@@ -473,7 +547,14 @@ class Agent:
                 return sortie(reponse_faq + (" " + suite if suite else ""), "info_faq")
             if intention == "info":
                 return escalader(t["info_inconnue"], "info_inconnue")
-
+        # 2b. le patient pose une question au lieu de répondre : on y répond sans avancer
+        if (self.naturel and data.get("question_patient") is True
+                and et["etape"] in ("accueil", "confirmer_examen", "choix_jour", "choix_creneau",
+                                    "collecte_nom", "collecte_tel", "recapitulatif")):
+            suite = self._question()
+            brief = ("Le patient demande une précision au lieu de répondre. Réponds-lui simplement et "
+                     "brièvement (sans avis médical), puis repose cette question : " + suite)
+            return sortie(self._dire(brief, texte, repli=suite), "clarification")
         # 3. jour et période souhaités
         j = parse_jour(texte)
         p = data.get("periode") if data.get("periode") in ("matin", "apres_midi") else parse_periode(texte)
@@ -487,7 +568,7 @@ class Agent:
                 refiltre = True
 
         avant = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
-                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"], et["jour_propose"])
+                 et["creneau"]["id"] if et["creneau"] else None, et["nom"], et["tel"], et["jour_propose"], modalite_citee(et["texte_exam"], "fr"))
         prefixe, directe = "", ""
 
         def traiter_statut(statut):
@@ -518,6 +599,12 @@ class Agent:
             yn = oui_non(texte, data)
             if j and j != et["jour_propose"]:
                 self._proposer_jour()
+                if et["jour_propose"] == j:          # le jour demandé est libre : directement les heures
+                    self._charger_creneaux()
+                    et["etape"] = "choix_creneau"
+                    prefixe = t["jour_dispo"].format(jour=formater_jour(j, L)) + " "
+                else:
+                    prefixe = t["jour_indispo"] + " "
             elif yn == "non":
                 self._proposer_jour(apres=True)
             elif yn == "oui" or j:
@@ -529,8 +616,13 @@ class Agent:
                 et["creneau"] = c
                 et["etape"] = "collecte_nom"
             elif j and j != et["jour_propose"]:
-                et["etape"] = "choix_jour"
                 self._proposer_jour()
+                if et["jour_propose"] == j:
+                    self._charger_creneaux()
+                    prefixe = t["jour_dispo"].format(jour=formater_jour(j, L)) + " "
+                else:
+                    et["etape"] = "choix_jour"
+                    prefixe = t["jour_indispo"] + " "
             elif oui_non(texte, data) == "non":
                 et["etape"] = "choix_jour"
                 self._proposer_jour(apres=True)
@@ -581,19 +673,27 @@ class Agent:
 
         # garde-fou : si le patient ne progresse pas pendant 3 tours, on passe à un humain
         apres = (et["etape"], et["manque"], et["exam_id"], et["exam_en_attente"],
-                 et["creneau"]["id"] if et["creneau"] else None,et["nom"], et["tel"], et["jour_propose"])
+                 et["creneau"]["id"] if et["creneau"] else None,et["nom"], et["tel"],et["jour_propose"], modalite_citee(et["texte_exam"], "fr"))
         if apres == avant and not refiltre:
             et["essais"] += 1
-            if et["essais"] >= 3:
+            if et["essais"] >= 4:
                 return escalader(t["escalade"], "incomprehension")
         else:
             et["essais"] = 0
 
                 # l'agent ne progresse pas : expliquer ce qui n'a pas été compris, puis reposer la question
         if et["essais"] >= 1 and not directe:
+            n = len(re.sub(r"\D", "", texte))
+            suite = self._question()
             aide = t.get("aide_" + et["etape"], "")
-            if aide:
-                n = len(re.sub(r"\D", "", texte))
-                return sortie(self._dire(aide.format(n=n) + " " + self._question(), texte), "aide")
+            fixe = (aide.format(n=n) + " " + suite) if aide else suite
+            brief = (f"Le patient n'a pas été compris (tentative {et['essais'] + 1}). Dis-le-lui simplement, "
+                     f"explique ce que tu attends à l'étape « {et['etape']} » avec un exemple de réponse"
+                     + (f" ({n} chiffres entendus sur 8)" if et["etape"] == "collecte_tel" else "")
+                     + ", puis repose cette question : " + suite)
+            if et["etape"] == "accueil" and et["manque"] == "exam" and modalite_citee(et["texte_exam"], L):
+                brief += (" Le type d'examen est connu : ce qui manque, c'est la PARTIE DU CORPS "
+                          "(genou, thorax, épaule...). Demande-la, sans redemander le type d'examen.")
+            return sortie(self._dire(brief, texte, repli=fixe), "aide")
 
         return sortie(self._dire(directe or (prefixe + self._question()), texte))

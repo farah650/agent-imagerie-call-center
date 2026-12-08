@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centre d’imagerie : accueil téléphonique</title>
+<style>
+:root{--ink:#10243a;--ink2:#1b3a58;--paper:#eef2f5;--card:#fff;--line:#d9e1e8;--txt:#18232e;--mute:#5d6e7e;
+--teal:#12808c;--teal2:#6fd0d9;--ok:#2b7a4b;--warn:#b26a00;--bad:#b3362b}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--txt);background:var(--paper);height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:14px;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{width:36px;height:36px;border-radius:9px;background:var(--ink);display:grid;place-items:center}
+header h1{font-size:17px;font-weight:650}header p{font-size:13px;color:var(--mute)}
+header .sp{flex:1}
+select{font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--txt)}
+main{flex:1;min-height:0;display:grid;grid-template-columns:320px 1fr 330px}
+.console{background:var(--ink);color:#e8f0f6;display:flex;flex-direction:column;align-items:center;padding:28px 20px;gap:16px}
+.orb{position:relative;width:200px;height:200px;margin-top:8px}
+.orb canvas{position:absolute;inset:0;width:100%;height:100%}
+.orb .core{position:absolute;inset:50px;border-radius:50%;background:var(--ink2);display:grid;place-items:center;border:2px solid #2b5073;transition:border-color .25s,background .25s}
+.s-listening .core{border-color:var(--teal2)}.s-speaking .core{border-color:#fff;background:var(--teal)}.s-thinking .core{border-color:#e0b04a}
+.state{font-size:18px;font-weight:600}.timer{font-variant-numeric:tabular-nums;color:#9fb6c8;font-size:15px;min-height:22px}
+.btns{display:flex;gap:10px;margin-top:6px}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:12px 26px;cursor:pointer;color:#fff}
+#bCall{background:#2f9e5f}#bHang{background:var(--bad);display:none}
+#bMute{background:#2b5073;padding:12px 16px;display:none}#bMute.on{background:#e0b04a;color:#10243a}
+button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+.note{margin-top:auto;font-size:12px;color:#8aa3b8;text-align:center}
+.banner{display:none;width:100%;border-radius:8px;padding:10px 12px;font-size:13.5px}
+.banner.warn{display:block;background:#f6e3bd;color:#5c3b00}.banner.ok{display:block;background:#cfe8d8;color:#14452a}
+.chat{display:flex;flex-direction:column;min-height:0;background:var(--paper)}
+.chat h2,.file h2{font-size:14px;font-weight:650;padding:14px 22px;border-bottom:1px solid var(--line);background:#fff}
+#log{flex:1;overflow:auto;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:78%;padding:10px 14px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.msg small{display:block;font-size:11.5px;color:var(--mute);margin-bottom:2px}
+.msg.me{align-self:flex-end;background:#dcecf0;border-color:#bfdce2}
+.empty{margin:auto;text-align:center;color:var(--mute);max-width:320px}
+.dots{display:none;align-self:flex-start;padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--mute)}
+.file{background:#fff;border-left:1px solid var(--line);overflow:auto}
+.sec{padding:16px 22px;border-bottom:1px solid var(--line)}
+.steps{list-style:none;padding:0;position:relative}
+.steps li{display:flex;gap:10px;align-items:center;padding:5px 0;color:var(--mute);font-size:14px}
+.steps li::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--line);background:#fff;flex:none}
+.steps li.cur{color:var(--txt);font-weight:600}.steps li.cur::before{border-color:var(--teal);background:var(--teal)}
+.steps li.done{color:var(--txt)}.steps li.done::before{border-color:var(--ok);background:var(--ok)}
+dl{display:grid;grid-template-columns:90px 1fr;gap:8px 10px;font-size:14px}dt{color:var(--mute)}dd{font-weight:600;word-break:break-word}
+.lat{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.lat div{background:var(--paper);border-radius:8px;padding:8px 2px;font-size:12px;color:var(--mute)}
+.lat b{display:block;font-size:16px;color:var(--txt)}.lat .fast b{color:var(--ok)}.lat .slow b{color:var(--warn)}
+@media(max-width:980px){main{grid-template-columns:1fr;overflow:auto}.file{border-left:0}body{height:auto;min-height:100vh}.chat{min-height:360px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6fd0d9" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M7 12h10"/></svg></div>
+  <div><h1>Centre d’imagerie médicale</h1><p>Accueil téléphonique : prise de rendez-vous</p></div>
+  <div class="sp"></div>
+  <label for="modele" style="font-size:13px;color:var(--mute)">Modèle</label>
+  <select id="modele"><option value="gemini:gemini-3.1-flash-lite">Gemini 3.1 Flash-Lite</option><option value="ollama:qwen2.5:3b">Qwen 2.5 3B (local)</option></select>
+  <label style="font-size:13px;color:var(--mute);margin-left:10px"><input type="checkbox" id="barge"> Interruption (casque)</label>
+</header>
+<main>
+  <section class="console" id="console">
+    <div class="orb"><canvas id="cv" width="400" height="400"></canvas><div class="core"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#e8f0f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div></div>
+    <div class="state" id="state" aria-live="polite">Prêt à appeler</div>
+    <div class="timer" id="timer"></div>
+    <div class="btns"><button id="bCall">Appeler</button><button id="bMute" title="Couper le micro">Micro</button><button id="bHang">Raccrocher</button></div>
+    <div class="banner" id="banner" role="status"></div>
+    <p class="note">Données simulées. L’assistant ne donne aucun avis médical : toute question de santé est transférée à un conseiller.</p>
+  </section>
+  <section class="chat">
+    <h2>Conversation</h2>
+    <div id="log"><div class="empty" id="empty">Cliquez sur Appeler, puis parlez normalement. L’assistant répond dès que vous avez terminé votre phrase, et vous pouvez l’interrompre.</div><div class="dots" id="dots">L’assistant prépare sa réponse…</div></div>
+  </section>
+  <aside class="file">
+    <h2>Dossier de l’appel</h2>
+    <div class="sec"><ol class="steps" id="steps"></ol></div>
+    <div class="sec"><dl>
+      <dt>Examen</dt><dd id="fExam">–</dd><dt>Créneau</dt><dd id="fSlot">–</dd><dt>Patient</dt><dd id="fName">–</dd><dt>Téléphone</dt><dd id="fTel">–</dd><dt>Réservation</dt><dd id="fRdv">–</dd>
+    </dl></div>
+    <div class="sec"><div style="font-size:13px;color:var(--mute);margin-bottom:8px">Temps de réponse du dernier tour (cible : moins de 5 s)</div>
+      <div class="lat"><div id="lStt"><b>–</b>Transcription</div><div id="lAg"><b>–</b>Agent</div><div id="lTts"><b>–</b>Voix</div><div id="lTot"><b>–</b>Total</div></div></div>
+  </aside>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const STEPS=[["Examen",["accueil","confirmer_examen"]],["Jour",["choix_jour"]],["Horaire",["choix_creneau"]],["Identité et téléphone",["collecte_nom","collecte_tel"]],["Questions de sécurité",["securite"]],["Confirmation",["recapitulatif"]]];
+const LABEL={idle:"Prêt à appeler",connecting:"Connexion…",listening:"À l’écoute",thinking:"Réflexion…",speaking:"L’assistant parle",ended:"Appel terminé"};
+const VAD={END_MS:850,MIN_VOICED:300,PRE:12};
+let ws,ctx,stream,node,analyser,audioEl,active=false,muted=false,state="idle",pendingFin=null,t0=0,timerId=0;
+let bargeIn=false,coolUntil=0,noise=0.005,inSpeech=false,hit=0,voiced=0,silence=0,pre=[],utter=[],level=0;
+
+function setState(s){state=s;$("state").textContent=LABEL[s]||s;$("console").className="console s-"+s;$("dots").style.display=s==="thinking"?"block":"none";if(s==="thinking")scrollLog()}
+function scrollLog(){const l=$("log");l.appendChild($("dots"));l.scrollTop=l.scrollHeight}
+function bubble(who,txt){$("empty").style.display="none";const d=document.createElement("div");d.className="msg"+(who==="me"?" me":"");
+  const s=document.createElement("small");s.textContent=(who==="me"?"Vous":"Assistant")+" · "+new Date().toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+  const p=document.createElement("div");p.textContent=txt;d.append(s,p);$("log").insertBefore(d,$("dots"));scrollLog()}
+function renderSteps(etape){const idx=STEPS.findIndex(s=>s[1].includes(etape));const fin=etape==="termine";
+  $("steps").innerHTML="";STEPS.forEach((s,i)=>{const li=document.createElement("li");li.textContent=s[0];
+  li.className=fin||i<idx?"done":(i===idx?"cur":"");$("steps").appendChild(li)})}
+function setLat(id,v,lim){const e=$(id);e.firstElementChild.textContent=v==null?"–":v.toFixed(1)+" s";e.className=v==null?"":(v<=lim?"fast":"slow")}
+function dossier(d,t){renderSteps(d.etape);$("fExam").textContent=d.examen||"–";$("fSlot").textContent=d.creneau||"–";$("fName").textContent=d.nom||"–";$("fTel").textContent=d.tel||"–";$("fRdv").textContent=d.rdv||"–";
+  if(t&&t.total!=null){setLat("lStt",t.stt??null,3);setLat("lAg",t.agent??null,2.5);setLat("lTts",t.tts??null,1);setLat("lTot",t.total,5)}}
+
+/* ---------- audio : micro + détection de fin de parole ---------- */
+async function initAudio(){
+  stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}});
+  ctx=new (window.AudioContext||window.webkitAudioContext)();await ctx.resume();
+  const code="class P extends AudioWorkletProcessor{constructor(){super();this.b=new Float32Array(1024);this.n=0}process(i){const c=i[0][0];if(!c)return true;for(let k=0;k<c.length;k++){this.b[this.n++]=c[k];if(this.n===1024){this.port.postMessage(this.b.slice(0));this.n=0}}return true}}registerProcessor('cap',P);";
+  await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([code],{type:"application/javascript"})));
+  node=new AudioWorkletNode(ctx,"cap");node.port.onmessage=e=>onChunk(e.data);
+  const mute=ctx.createGain();mute.gain.value=0;
+  ctx.createMediaStreamSource(stream).connect(node);node.connect(mute).connect(ctx.destination);
+  analyser=ctx.createAnalyser();analyser.fftSize=512;analyser.connect(ctx.destination);
+}
+function onChunk(f){
+  let s=0;for(let i=0;i<f.length;i++)s+=f[i]*f[i];const rms=Math.sqrt(s/f.length);
+  if(state==="speaking"&&analyser)level=outLevel();else level=muted?0:rms;
+  if(muted||!active||state==="thinking"||state==="connecting")return;
+  const dur=f.length/ctx.sampleRate*1000,speaking=state==="speaking";
+  if(speaking&&(pendingFin||!bargeIn))return;           // sans casque, l'écho de la voix de l'agent serait pris pour la vôtre
+  if(performance.now()<coolUntil)return;
+  const on=Math.max(0.012,noise*4)*(speaking?2.5:1),off=Math.max(0.008,noise*2.5);
+  if(!inSpeech){
+    pre.push(f);if(pre.length>VAD.PRE)pre.shift();
+    if(rms>on)hit+=dur;else{hit=0;noise=noise*0.97+rms*0.03}
+    if(hit>=(speaking?350:80)){if(speaking)stopPlayback();inSpeech=true;utter=pre.slice();voiced=hit;silence=0;setState("listening")}
+  }else{
+    utter.push(f);if(rms>off){voiced+=dur;silence=0}else silence+=dur;
+    if(rms<on*0.5)noise=noise*0.98+rms*0.02;
+    if(silence>=VAD.END_MS||utter.length*dur>15000)finishUtterance();
+  }
+}
+function finishUtterance(){
+  const chunks=utter,ok=voiced>=VAD.MIN_VOICED;inSpeech=false;hit=0;pre=[];utter=[];
+  if(!ok){setState("listening");return}
+  ws.send(toWav(chunks,ctx.sampleRate));setState("thinking");
+}
+function toWav(chunks,sr){
+  let n=0;chunks.forEach(c=>n+=c.length);const x=new Float32Array(n);let o=0;chunks.forEach(c=>{x.set(c,o);o+=c.length});
+  const r=sr/16000,m=Math.floor(n/r),buf=new ArrayBuffer(44+m*2),v=new DataView(buf);
+  const W=(p,s)=>{for(let i=0;i<s.length;i++)v.setUint8(p+i,s.charCodeAt(i))};
+  W(0,"RIFF");v.setUint32(4,36+m*2,true);W(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+  v.setUint32(24,16000,true);v.setUint32(28,32000,true);v.setUint16(32,2,true);v.setUint16(34,16,true);W(36,"data");v.setUint32(40,m*2,true);
+  for(let i=0;i<m;i++){const p=i*r,a=Math.floor(p),b=Math.min(a+1,n-1),y=x[a]+(x[b]-x[a])*(p-a);v.setInt16(44+i*2,Math.max(-1,Math.min(1,y))*32767,true)}
+  return buf;
+}
+function outLevel(){const d=new Uint8Array(analyser.fftSize);analyser.getByteTimeDomainData(d);let s=0;for(const b of d){const z=(b-128)/128;s+=z*z}return Math.sqrt(s/d.length)}
+
+/* ---------- lecture de la voix de l'agent ---------- */
+function play(bytes,mime){
+  const url=URL.createObjectURL(new Blob([bytes],{type:mime}));audioEl=new Audio(url);
+  const src=ctx.createMediaElementSource(audioEl);src.connect(analyser);
+  audioEl.onended=()=>{URL.revokeObjectURL(url);audioEl=null;pre=[];hit=0;coolUntil=performance.now()+600;pendingFin?endCall(pendingFin):setState("listening")};
+  setState("speaking");audioEl.play().catch(()=>setState("listening"));
+}
+function stopPlayback(){if(audioEl){audioEl.onended=null;audioEl.pause();audioEl=null}}
+
+/* ---------- appel ---------- */
+let meta=null;
+async function startCall(){
+  $("bCall").disabled=true;setState("connecting");$("bHang").style.display="";$("banner").className="banner";
+  try{await initAudio()}catch(e){setState("idle");$("bCall").disabled=false;alert("Micro indisponible : autorisez l’accès au micro dans le navigateur.");return}
+  ws=new WebSocket((location.protocol==="https:"?"wss://":"ws://")+location.host+"/ws");ws.binaryType="arraybuffer";
+  ws.onopen=()=>ws.send(JSON.stringify({type:"start",backend:$("modele").value}));
+  ws.onmessage=ev=>{
+    if(typeof ev.data==="string"){meta=JSON.parse(ev.data);if(meta.user)bubble("me",meta.user);bubble("agent",meta.agent);dossier(meta.dossier,meta.temps);pendingFin=meta.fin;return}
+    if(!active){active=true;t0=Date.now();timerId=setInterval(tick,1000);$("bCall").style.display="none";$("bHang").style.display="inline-block";$("bMute").style.display="inline-block"}
+    play(ev.data,meta.mime);
+  };
+  ws.onclose=()=>{if(active)endCall("perdu")};
+  ws.onerror=()=>{if(!active){setState("idle");$("bCall").disabled=false;alert("Serveur injoignable : lancez python src\\server.py")}};
+}
+function tick(){const s=Math.floor((Date.now()-t0)/1000);$("timer").textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function hangup(){if(ws&&ws.readyState===1)ws.send(JSON.stringify({type:"hangup"}));active=true;endCall("raccroche")}
+function endCall(why){
+  if(!active&&why!=="perdu")return;active=false;clearInterval(timerId);stopPlayback();pendingFin=null;inSpeech=false;
+  if(stream)stream.getTracks().forEach(t=>t.stop());if(ctx)ctx.close();if(ws)ws.onclose=null,ws.close();
+  setState("ended");$("bHang").style.display="none";$("bMute").style.display="none";$("bCall").style.display="";$("bCall").disabled=false;$("bCall").textContent="Nouvel appel";
+  const b=$("banner");
+  if(why==="transfert"){b.className="banner warn";b.textContent="Appel transféré à un conseiller humain."}
+  else if(why==="termine"){b.className="banner ok";b.textContent="Rendez-vous confirmé. Fin de l’appel."}
+  else if(why==="perdu"){b.className="banner warn";b.textContent="Connexion perdue avec le serveur."}
+}
+$("bCall").onclick=startCall;$("bHang").onclick=hangup;
+$("bMute").onclick=()=>{muted=!muted;$("bMute").classList.toggle("on",muted);$("bMute").textContent=muted?"Micro coupé":"Micro"};
+renderSteps("");$("barge").onchange=e=>{bargeIn=e.target.checked};
+
+/* ---------- anneau animé autour de l'icône ---------- */
+const cv=$("cv"),g=cv.getContext("2d");let smooth=0;
+(function draw(){
+  smooth+=(Math.min(level*8,1)-smooth)*0.25;g.clearRect(0,0,400,400);
+  const col=state==="speaking"?"255,255,255":state==="thinking"?"224,176,74":"111,208,217",N=72;
+  for(let i=0;i<N;i++){const a=i/N*Math.PI*2,wob=(Math.sin(i*1.7+performance.now()/180)+1)/2;
+    const len=6+(state==="idle"||state==="ended"?0:smooth*50*(0.4+wob*0.6))+(state==="thinking"?4+wob*6:0);
+    g.strokeStyle=`rgba(${col},${state==="idle"||state==="ended"?0.25:0.85})`;g.lineWidth=4;g.lineCap="round";g.beginPath();
+    g.moveTo(200+Math.cos(a)*118,200+Math.sin(a)*118);g.lineTo(200+Math.cos(a)*(118+len),200+Math.sin(a)*(118+len));g.stroke()}
+  requestAnimationFrame(draw)})();
+</script>
+</body>
+</html>
