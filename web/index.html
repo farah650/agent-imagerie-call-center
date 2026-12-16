@@ -58,7 +58,7 @@ dl{display:grid;grid-template-columns:90px 1fr;gap:8px 10px;font-size:14px}dt{co
   <div><h1>Centre d’imagerie médicale</h1><p>Accueil téléphonique : prise de rendez-vous</p></div>
   <div class="sp"></div>
   <label for="modele" style="font-size:13px;color:var(--mute)">Modèle</label>
-  <select id="modele"><option value="gemini:gemini-3.1-flash-lite">Gemini 3.1 Flash-Lite</option><option value="ollama:qwen2.5:3b">Qwen 2.5 3B (local)</option></select>
+  <select id="modele"><option value="groq:openai/gpt-oss-20b>gemini:gemini-3.1-flash-lite">GPT-OSS 20B (Groq) avec secours Gemini</option></select>
   <label style="font-size:13px;color:var(--mute);margin-left:10px"><input type="checkbox" id="barge"> Interruption (casque)</label>
 </header>
 <main>
@@ -199,5 +199,6 @@ const cv=$("cv"),g=cv.getContext("2d");let smooth=0;
     g.moveTo(200+Math.cos(a)*118,200+Math.sin(a)*118);g.lineTo(200+Math.cos(a)*(118+len),200+Math.sin(a)*(118+len));g.stroke()}
   requestAnimationFrame(draw)})();
 </script>
+<script src="/agenda.js"></script>
 </body>
 </html>

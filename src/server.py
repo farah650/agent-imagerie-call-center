@@ -26,7 +26,8 @@ from modules import agenda, audio, tts
 from modules.agent import Agent, nom_examen
 
 # ---------------- réglages ----------------
-BACKEND = os.getenv("AGENT_BACKEND", "gemini:gemini-3.1-flash-lite")    # True = 2e appel LLM par tour pour reformuler (plus lent)
+# « a>b » : b est essayé seulement si a échoue
+BACKEND = os.getenv("AGENT_BACKEND", "groq:openai/gpt-oss-20b")
 MAX_RELANCES = 2           # 1re incompréhension : redemander ; 2e de suite : transfert
 SEUIL_CONFIANCE = 0.5      # audio "dégradé" : on continue si la confiance STT >= seuil
 TMP = RACINE / "data" / "audio_in"
@@ -43,12 +44,15 @@ PHRASES = {
 }
 CACHE = {}                 # (cle, langue) -> (octets, mime)
 
+
 def pour_voix(texte, langue):
     """Texte prononcé : '8 h 30' devient '8 heures 30' ; '24020202' devient '24, 02, 02, 02'."""
     if langue == "fr":
         texte = re.sub(r"\b1 h\b", "1 heure", texte)
         texte = re.sub(r"\b(\d{1,2}) h\b", r"\1 heures", texte)
     return re.sub(r"\b(\d{2})(\d{2})(\d{2})(\d{2})\b", r"\1, \2, \3, \4", texte)
+
+
 # ---------------- outils ----------------
 def synth(texte, langue, nom=None):
     texte = pour_voix(texte, langue)
@@ -87,7 +91,6 @@ def masquer(texte, nom=None):
 def journaliser(sess, **kw):
     LOGS.mkdir(exist_ok=True)
     ligne = {"t": time.strftime("%Y-%m-%d %H:%M:%S"), "appel": sess.id, **kw}
-    backend=sess.agent.backend_actif,
     with open(LOGS / "appels.jsonl", "a", encoding="utf-8") as f:
         f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
 
@@ -95,7 +98,7 @@ def journaliser(sess, **kw):
 class Session:
     def __init__(self, backend):
         self.id = uuid.uuid4().hex[:8]
-        self.agent = Agent(backend=backend, naturel=backend.startswith("gemini"))
+        self.agent = Agent(backend=backend, naturel=False)   # un seul appel LLM par tour
         self.agent.tours = 1          # l'accueil « Allô » a déjà été dit
         self.langue = None            # verrouillée après le 1er tour (évite la détection à chaque tour)
         self.relances = 0
@@ -150,12 +153,13 @@ def tour(sess, wav):
     data, mime = synth(rep["reponse"], sess.agent.etat["langue"] or sess.langue)
     temps["tts"] = round(time.perf_counter() - t2, 2)
     temps["total"] = round(time.perf_counter() - debut, 2)
+    print(f"   temps : {temps}")
 
     fin = "transfert" if rep["escalade"] else ("termine" if sess.agent.etat["etape"] == "termine" else None)
     nom = sess.agent.etat.get("nom")
     journaliser(sess, evt="tour", patient=masquer(r["texte"], nom), agent=masquer(rep["reponse"], nom),
-        etape=rep["etape"], motif=rep["motif"], escalade=rep["escalade"], temps=temps, fin=fin,
-        backend=sess.agent.backend_actif)
+                etape=rep["etape"], motif=rep["motif"], escalade=rep["escalade"], temps=temps, fin=fin,
+                backend=sess.agent.backend_actif)
     return resultat(sess, r["texte"], rep["reponse"], data, mime, fin, temps)
 
 
@@ -173,6 +177,9 @@ async def lifespan(app):
 
 
 app = FastAPI(lifespan=lifespan)
+
+from agenda_api import router as agenda_router
+app.include_router(agenda_router)
 
 
 @app.get("/")

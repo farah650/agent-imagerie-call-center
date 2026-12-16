@@ -61,6 +61,7 @@ def _transcrire_google(chemin, langue):
         tmp = Path(dossier) / "tmp.wav"
         sf.write(str(tmp), y, SR, subtype="PCM_16")
         reco = sr.Recognizer()
+        reco.operation_timeout = 6          # abandonne Google après 6 s et passe à Whisper
         with sr.AudioFile(str(tmp)) as source:
             audio = reco.record(source)
         res = reco.recognize_google(audio, language={"fr": "fr-FR", "en": "en-US"}[langue],

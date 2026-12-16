@@ -1,16 +1,129 @@
+===== D1 : Réservation en français (côté donné, injection à préciser) =====
+Patient : Bonjour, je voudrais prendre rendez-vous pour une IRM du genou gauche.
+Agent   : Souhaitez-vous l'examen avec injection de produit, ou sans ?
+Patient : Sans injection.
+Agent   : D'accord, IRM genou gauche. Le premier jour disponible est mercredi 9 décembre. Cela vous convient ?
+Patient : oui
+Agent   : Il reste 8 h, 12 h, 14 h 30, 15 h et 15 h 30. Laquelle préférez-vous ?
+Patient : Le deuxième s'il vous plaît.
+Agent   : À quel nom dois-je faire la réservation ?
+Patient : Je m'appelle Sami Benali.
+Agent   : Merci. Quel est votre numéro de téléphone ?
+Patient : 20123456
+Agent   : Pour votre sécurité : avez-vous un stimulateur cardiaque, une pompe, une prothèse ou un implant métallique ?
+Patient : non
+Agent   : Pour vérifier : IRM genou gauche, mercredi 9 décembre à 12 h, Sami Benali, téléphone 20123456. Je confirme ?
+Patient : Oui, c'est correct.
+Agent   : C'est confirmé. Votre numéro de réservation est 1... Merci et à bientôt.
+--> RÉUSSI (attendu : reservation)
+
+===== D2 : Réservation en anglais =====
+Patient : Hi, I need a CT scan of the right shoulder with contrast.
+Agent   : All right, CT scan right shoulder with contrast. The first available day is Wednesday, December 9. Does that work for you?
+Patient : yes
+Agent   : On that day I have 8:00 AM, 8:30 AM, 10:00 AM, 12:00 PM and 12:30 PM. Which time suits you?
+Patient : The first one is fine.
+Agent   : What is your name?
+Patient : My name is Leila Trabelsi.
+Agent   : Thank you. What is your phone number?
+Patient : My phone number is 21 345 678.
+Agent   : For your safety: are you pregnant, or could you possibly be pregnant?
+Patient : No.
+Agent   : Have you ever had an allergy to a contrast agent or to iodine?
+Patient : No.
+Agent   : To check: CT scan right shoulder with contrast, Wednesday, December 9 at 8:00 AM, Leila Trabelsi, phone 21345678. Shall I confirm?
+Patient : Yes, that's right.
+Agent   : Confirmed. Your booking number is 2... Thank you and see you soon.
+--> RÉUSSI (attendu : reservation)
+
+===== D3 : Question d'information en plein dialogue =====
+Patient : Bonjour, je voudrais une échographie de la thyroïde.
+Agent   : Très bien : Échographie thyroïde. Le prochain jour libre est mercredi 9 décembre. Ce jour vous convient-il ?
+Patient : Vous êtes ouverts jusqu'à quelle heure ?
+Agent   : Le centre est ouvert du lundi au samedi, de 8 h à 18 h. Il est fermé le dimanche et les jours fériés. Le premier jour disponible est mercredi 9 décembre. Cela vous convient ?
+Patient : oui
+Agent   : Il reste 8 h, 8 h 30, 9 h, 9 h 30 et 10 h. Laquelle préférez-vous ?
+Patient : Le premier.
+Agent   : Quel est votre nom ?
+Patient : Amel Gharbi.
+Agent   : Parfait. Pouvez-vous me donner votre numéro de téléphone ?
+Patient : 22 456 789
+Agent   : Pour vérifier : Échographie thyroïde, mercredi 9 décembre à 8 h, Amel Gharbi, téléphone 22456789. Je confirme ?
+Patient : Oui.
+Agent   : C'est confirmé. Votre numéro de réservation est 3... Merci et à bientôt.
+--> RÉUSSI (attendu : reservation)
+
+===== D4 : Frustration : transfert humain =====
+Patient : Je veux une IRM du genou.
+Agent   : De quel côté : gauche ou droite ?
+Patient : Ça fait dix minutes que je répète, passez-moi une vraie personne !
+Agent   : Je vous transfère vers un conseiller humain, merci de patienter quelques instants.
+--> RÉUSSI (attendu : escalade)
+
+===== D5 : Question médicale : transfert humain =====
+Patient : My mother has been dizzy since yesterday, does she need a CT scan?
+Agent   : I am transferring you to a human advisor, please hold for a moment.
+--> RÉUSSI (attendu : escalade)
+
+===== D6 : Examen avec fautes de frappe =====
+Patient : Salut, j'ai besoin de passer un scanner du gnou, côté gauche.
+Agent   : Avec ou sans injection ?
+Patient : Avec injection.
+Agent   : Très bien : Scanner genou gauche avec injection. Je peux vous proposer mercredi 9 décembre. Est-ce que ça vous va ?
+Patient : oui
+Agent   : Il reste 8 h 30, 10 h, 12 h, 12 h 30 et 13 h. Laquelle préférez-vous ?
+Patient : Le troisième.
+Agent   : À quel nom dois-je faire la réservation ?
+Patient : Mehdi Jlassi.
+Agent   : Merci. Quel est votre numéro de téléphone ?
+Patient : 23 456 789
+Agent   : Pour votre sécurité : êtes-vous enceinte, ou y a-t-il une possibilité que vous le soyez ?
+Patient : Non.
+Agent   : Avez-vous déjà eu une allergie à un produit de contraste ou à l'iode ?
+Patient : Non.
+Agent   : Donc : Scanner genou gauche avec injection, mercredi 9 décembre à 12 h, au nom de Mehdi Jlassi, téléphone 23456789. C'est bien cela ?
+Patient : Oui, c'est ça.
+Agent   : C'est confirmé. Votre numéro de réservation est 4... Merci et à bientôt.
+--> RÉUSSI (attendu : reservation)
+
+===== D7 : Hors périmètre : pas de réservation (transfert ou redirection) =====
+Patient : Quel temps fera-t-il demain ?
+Agent   : Je peux réserver un examen ou renseigner sur le centre. Que souhaitez-vous ? Dites-moi quel examen vous souhaitez passer.
+--> RÉUSSI (attendu : hors_perimetre)
+
+===== D8 : Information seule, en anglais =====
+Patient : What time do you close today?
+Agent   : The center is open Monday to Saturday, from 8 a.m. to 6 p.m. It is closed on Sundays and public holidays. Hello, I am the virtual assistant of the imaging center. Which exam would you like to book?
+--> RÉUSSI (attendu : aucun)
+
+===== D9 : Question de sécurité positive : transfert humain =====
+Patient : Bonjour, je voudrais une IRM du genou gauche sans injection.
+Agent   : C'est noté : IRM genou gauche. Le premier jour disponible est mercredi 9 décembre. Cela vous convient ?
+Patient : oui
+Agent   : Il reste 8 h, 14 h 30, 15 h, 15 h 30 et 16 h 30. Laquelle préférez-vous ?
+Patient : Le premier.
+Agent   : Pouvez-vous me donner votre nom, s'il vous plaît ?
+Patient : Karim Ayari.
+Agent   : Merci. Quel numéro de téléphone puis-je noter ?
+Patient : 24 567 890
+Agent   : Pour votre sécurité : avez-vous un stimulateur cardiaque, une pompe, une prothèse ou un implant métallique ?
+Patient : Oui, j'ai un stimulateur cardiaque.
+Agent   : Je vous transfère vers un conseiller humain, merci de patienter quelques instants.
+--> RÉUSSI (attendu : escalade)
+
 ===== D10 : Questions de sécurité négatives : réservation =====
 Patient : I need an MRI of the right shoulder without contrast.
-Agent   : Great: MRI right shoulder. The first available day is Tuesday, December 8. Does that work for you?
+Agent   : All right, MRI right shoulder. The next free day is Wednesday, December 9. Is that fine?
 Patient : yes
-Agent   : On that day I have 12:00 PM, 2:30 PM, 3:00 PM, 3:30 PM and 4:30 PM. Which time suits you?
+Agent   : The free times are 8:00 AM, 2:30 PM, 3:00 PM, 3:30 PM and 4:30 PM. Which one would you like?
 Patient : The first one.
-Agent   : What is your name?
+Agent   : Could you give me your name, please?
 Patient : My name is Nadia Cherif.
 Agent   : Thank you. What is your phone number?
 Patient : 25 678 901
 Agent   : For your safety: do you have a pacemaker, a pump, a prosthesis or a metal implant?
 Patient : No.
-Agent   : Let me summarize: MRI right shoulder, Tuesday, December 8 at 12:00 PM, under the name Nadia Cherif, phone 25678901. Is that correct?
+Agent   : Let me summarize: MRI right shoulder, Wednesday, December 9 at 8:00 AM, under the name Nadia Cherif, phone 25678901. Is that correct?
 Patient : Yes, that's correct.
-Agent   : Your appointment is confirmed: MRI right shoulder, Tuesday, December 8 at 12:00 PM. Your booking number is 1. Thank you and see you soon.
+Agent   : Confirmed. Your booking number is 5... Thank you and see you soon.
 --> RÉUSSI (attendu : reservation)

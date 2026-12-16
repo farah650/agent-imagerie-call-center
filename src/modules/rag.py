@@ -4,7 +4,10 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parents[2]
 os.environ.setdefault("HF_HOME", str(RACINE / "models" / "hf"))
 
-import faiss
+try:
+    import faiss
+except ImportError:          # DLL bloquée par Windows : repli en NumPy
+    from modules import faiss_np as faiss
 import pandas as pd
 
 SEUIL = 0.842   # seuil de refus trouvé à l'étape 8 pour multilingual-e5-small
